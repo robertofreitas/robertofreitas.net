@@ -1,0 +1,270 @@
+[
+  {
+    "id": "bicicleta",
+    "title": "Bicicleta",
+    "thumbnail": "bicicleta.png",
+    "order": 1,
+    "categories": [
+      "instalacao",
+      "audiovisual",
+      "desenho"
+    ]
+  },
+  {
+    "id": "cadernos-de-danca",
+    "title": "Cadernos de Dança",
+    "thumbnail": "cadernos-de-danca.jpg",
+    "order": 2,
+    "categories": [
+      "desenho"
+    ]
+  },
+  {
+    "id": "canoa",
+    "title": "Canoa",
+    "thumbnail": "canoa.jpg",
+    "order": 3,
+    "categories": [
+      "instalacao",
+      "musica"
+    ]
+  },
+  {
+    "id": "cedro-vs-caxeta",
+    "title": "Cedro vs. Caxeta",
+    "thumbnail": "cedro-vs-caxeta.jpg",
+    "order": 4,
+    "categories": [
+      "instalacao"
+    ]
+  },
+  {
+    "id": "cilindro",
+    "title": "Cilindro",
+    "thumbnail": "cilindro.jpg",
+    "order": 5,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "como-desafinar-o-coro-dos-contentes",
+    "title": "Como Desafinar o Coro dos Content(es)",
+    "thumbnail": "como-desafinar-o-coro-dos-contentes.jpg",
+    "order": 6,
+    "categories": [
+      "instalacao",
+      "musica"
+    ]
+  },
+  {
+    "id": "desejo-de-preto",
+    "title": "Desejo de Preto",
+    "thumbnail": "desejo-de-preto.jpg",
+    "order": 7,
+    "categories": [
+      "pintura"
+    ]
+  },
+  {
+    "id": "dois-corpos",
+    "title": "Dois Corpos",
+    "thumbnail": "dois-corpos.jpg",
+    "order": 8,
+    "categories": [
+      "instalacao"
+    ]
+  },
+  {
+    "id": "dueto-sujo",
+    "title": "Dueto Sujo",
+    "thumbnail": "dueto-sujo.jpg",
+    "order": 9,
+    "categories": [
+      "musica",
+      "instalacao"
+    ]
+  },
+  {
+    "id": "estudos-sobre-empatia",
+    "title": "Estudos sobre Empatia",
+    "thumbnail": "estudos-sobre-empatia.jpg",
+    "order": 10,
+    "categories": [
+      "pintura",
+      "instalacao"
+    ]
+  },
+  {
+    "id": "eu-cachorro",
+    "title": "Eu, Cachorro",
+    "thumbnail": "eu-cachorro.jpg",
+    "order": 11,
+    "categories": [
+      "audiovisual",
+      "pintura"
+    ]
+  },
+  {
+    "id": "jaca",
+    "title": "Jaca",
+    "thumbnail": "jaca.jpg",
+    "order": 12,
+    "categories": [
+      "audiovisual",
+      "instalacao"
+    ]
+  },
+  {
+    "id": "maquina-2",
+    "title": "Máquina 2",
+    "thumbnail": "maquina-2.png",
+    "order": 13,
+    "categories": [
+      "audiovisual",
+      "instalacao"
+    ]
+  },
+  {
+    "id": "mira",
+    "title": "Mira",
+    "thumbnail": "mira.png",
+    "order": 14,
+    "categories": [
+      "audiovisual",
+      "pintura",
+      "instalacao"
+    ]
+  },
+  {
+    "id": "maquina-orquestra",
+    "title": "Máquina Orquestra",
+    "thumbnail": "maquina-orquestra.jpg",
+    "order": 15,
+    "categories": [
+      "instalacao",
+      "musica",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "maquina",
+    "title": "Máquina",
+    "thumbnail": "maquina.jpg",
+    "order": 16,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "noia",
+    "title": "Noia",
+    "thumbnail": "noia.jpg",
+    "order": 17,
+    "categories": [
+      "pintura"
+    ]
+  },
+  {
+    "id": "oco",
+    "title": "Oco",
+    "thumbnail": "oco.jpg",
+    "order": 18,
+    "categories": [
+      "instalacao"
+    ]
+  },
+  {
+    "id": "pintura-e-projecao",
+    "title": "Pintura e Projeção",
+    "thumbnail": "pintura-e-projecao.jpg",
+    "order": 19,
+    "categories": [
+      "pintura",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "psithurism",
+    "title": "Psithurism",
+    "thumbnail": "psithurism.jpg",
+    "order": 20,
+    "categories": [
+      "audiovisual",
+      "pintura",
+      "instalacao"
+    ]
+  },
+  {
+    "id": "rotor",
+    "title": "Rotor",
+    "thumbnail": "rotor.jpg",
+    "order": 21,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "sobre-queda",
+    "title": "Sobre Queda",
+    "thumbnail": "sobre-queda.jpg",
+    "order": 22,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "sonico",
+    "title": "Sônico",
+    "thumbnail": "sonico.jpg",
+    "order": 23,
+    "categories": [
+      "instalacao",
+      "musica"
+    ]
+  },
+  {
+    "id": "sussurros",
+    "title": "Sussurros",
+    "thumbnail": "sussurros.jpg",
+    "order": 24,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "travelling",
+    "title": "Travelling",
+    "thumbnail": "travelling.jpg",
+    "order": 25,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ]
+  },
+  {
+    "id": "tres-disco",
+    "title": "Três Disco",
+    "thumbnail": "tres-disco.jpg",
+    "order": 26,
+    "categories": [
+      "musica"
+    ]
+  },
+  {
+    "id": "tres",
+    "title": "Três",
+    "thumbnail": "tres.jpg",
+    "order": 27,
+    "categories": [
+      "instalacao",
+      "musica",
+      "audiovisual"
+    ]
+  }
+]

@@ -1,16 +1,330 @@
 ---
+import "@fontsource/roboto/400.css";
+import works from "../data/works.json";
+
+const sortedWorks = [...works].sort((a, b) => a.order - b.order);
+
+const categories = [
+  { id: "musica", title: "Música" },
+  { id: "instalacao", title: "Instalação" },
+  { id: "pintura", title: "Pintura" },
+  { id: "desenho", title: "Desenho" },
+  { id: "audiovisual", title: "Audiovisual" },
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roberto Freitas</title>
+    <meta name="description" content="Portfólio de Roberto Freitas" />
+  </head>
+
+  <body>
+    <header class="header" id="header">
+      <a class="brand" href="/">Roberto Freitas</a>
+      <nav class="top-links">
+        <a href="/cv/">CV</a>
+        <a href="/contact/">Contact</a>
+        <a href="/">PT / EN</a>
+      </nav>
+    </header>
+
+    <aside class="menu">
+      <div class="menu-section">
+        <div class="section-title">Trabalhos</div>
+        <nav class="work-list">
+          {sortedWorks.map((work) => (
+            <a href={`/works/#${work.id}`}>{work.title}</a>
+          ))}
+        </nav>
+      </div>
+
+      <div class="menu-section categories">
+        <div class="section-title">Categorias</div>
+
+        {categories.map((category) => {
+          const categoryWorks = sortedWorks.filter((work) =>
+            work.categories.includes(category.id)
+          );
+
+          return (
+            <div class="category">
+              <button
+                class="category-button"
+                data-filter={category.id}
+                data-panel={category.id}
+                aria-expanded="false"
+              >
+                <span class="arrow">+</span>
+                {category.title}
+              </button>
+
+              <nav class="category-list" id={`panel-${category.id}`} hidden>
+                {categoryWorks.map((work) => (
+                  <a href={`/works/#${work.id}`}>{work.title}</a>
+                ))}
+              </nav>
+            </div>
+          );
+        })}
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="thumbnail-grid" id="thumbnail-grid">
+        {sortedWorks.map((work) => (
+          <a
+            class="thumbnail"
+            href={`/works/#${work.id}`}
+            data-work-card
+            data-categories={work.categories.join(" ")}
+            aria-label={work.title}
+          >
+            <img
+              src={`/images/thumbnails/${encodeURI(work.thumbnail)}`}
+              alt={work.title}
+              loading="eager"
+            />
+          </a>
+        ))}
+      </div>
+    </main>
+
+    <script>
+      const buttons = document.querySelectorAll<HTMLButtonElement>("[data-filter]");
+      const cards = document.querySelectorAll<HTMLElement>("[data-work-card]");
+
+      let activeFilter = "";
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const category = button.dataset.filter || "";
+          const panelId = `panel-${button.dataset.panel}`;
+          const panel = document.getElementById(panelId);
+          const isOpen = button.getAttribute("aria-expanded") === "true";
+
+          button.setAttribute("aria-expanded", String(!isOpen));
+
+          if (panel) {
+            panel.toggleAttribute("hidden", isOpen);
+          }
+
+          button.classList.toggle("active", !isOpen);
+
+          activeFilter = activeFilter === category ? "" : category;
+
+          cards.forEach((card) => {
+            const cardCategories = (card.dataset.categories || "").split(" ");
+            card.hidden = Boolean(
+              activeFilter && !cardCategories.includes(activeFilter)
+            );
+          });
+        });
+      });
+
+      const header = document.getElementById("header");
+      let lastScroll = window.scrollY;
+
+      window.addEventListener("scroll", () => {
+        const currentScroll = window.scrollY;
+
+        if (header) {
+          if (currentScroll < 10 || currentScroll < lastScroll) {
+            header.classList.remove("header-hidden");
+          } else if (currentScroll > lastScroll) {
+            header.classList.add("header-hidden");
+          }
+        }
+
+        lastScroll = currentScroll;
+      }, { passive: true });
+    </script>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        background: #000;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: #000;
+        color: #e6e6e6;
+        font-family: Roboto, Arial, sans-serif;
+        font-size: 12px;
+        line-height: 1.4;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .header {
+        position: fixed;
+        z-index: 20;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 40px;
+        padding: 0 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #000;
+        font-size: 13px;
+        transition: transform 220ms ease;
+      }
+
+      .header-hidden {
+        transform: translateY(-100%);
+      }
+
+      .brand,
+      .top-links a {
+        white-space: nowrap;
+      }
+
+      .top-links {
+        display: flex;
+        gap: 20px;
+      }
+
+      .menu {
+        position: fixed;
+        top: 40px;
+        bottom: 0;
+        left: 0;
+        width: 15vw;
+        overflow-y: auto;
+        padding: 12px 10px 24px;
+        color: #e6e6e6;
+        scrollbar-width: thin;
+        scrollbar-color: #444 #000;
+      }
+
+      .section-title {
+        margin-bottom: 7px;
+      }
+
+      .work-list,
+      .category-list {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .work-list a,
+      .category-list a {
+        display: block;
+        max-width: 100%;
+        padding: 1px 0;
+      }
+
+      .work-list a:hover,
+      .category-list a:hover,
+      .top-links a:hover,
+      .brand:hover {
+        color: #fff;
+        opacity: 0.65;
+      }
+
+      .categories {
+        margin-top: 22px;
+      }
+
+      .category-button {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        width: 100%;
+        padding: 2px 0;
+        border: 0;
+        background: transparent;
+        color: #e6e6e6;
+        text-align: left;
+        font: inherit;
+        cursor: pointer;
+      }
+
+      .category-button:hover,
+      .category-button.active {
+        color: #fff;
+      }
+
+      .arrow {
+        display: inline-block;
+        width: 9px;
+        transition: transform 150ms ease;
+      }
+
+      .category-button[aria-expanded="true"] .arrow {
+        transform: rotate(45deg);
+      }
+
+      .category-list {
+        padding: 3px 0 7px 15px;
+      }
+
+      .main {
+        width: 70vw;
+        margin-left: 15vw;
+        padding-top: 40px;
+      }
+
+      .thumbnail-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 3px;
+      }
+
+      .thumbnail {
+        display: block;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+        background: #111;
+      }
+
+      .thumbnail img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .thumbnail[hidden] {
+        display: none;
+      }
+
+      @media (max-width: 600px) {
+        .menu {
+          width: 15vw;
+          padding-left: 5px;
+          padding-right: 5px;
+          font-size: 10px;
+        }
+
+        .main {
+          width: 70vw;
+          margin-left: 15vw;
+        }
+
+        .top-links {
+          gap: 8px;
+        }
+
+        .header {
+          padding: 0 6px;
+          font-size: 11px;
+        }
+      }
+    </style>
+  </body>
 </html>
