@@ -36,7 +36,7 @@ const categories = [
         <div class="section-title">Trabalhos</div>
         <nav class="work-list">
           {sortedWorks.map((work) => (
-            <a href={`/works/#${work.id}`}>{work.title}</a>
+            <a href={`/works/#${work.id}`} title={work.title}>{work.title}</a>
           ))}
         </nav>
       </div>
@@ -57,13 +57,13 @@ const categories = [
                 data-panel={category.id}
                 aria-expanded="false"
               >
-                <span class="arrow">+</span>
+                
                 {category.title}
               </button>
 
               <nav class="category-list" id={`panel-${category.id}`} hidden>
                 {categoryWorks.map((work) => (
-                  <a href={`/works/#${work.id}`}>{work.title}</a>
+                  <a href={`/works/#${work.id}`} title={work.title}>{work.title}</a>
                 ))}
               </nav>
             </div>
@@ -96,29 +96,33 @@ const categories = [
       const buttons = document.querySelectorAll<HTMLButtonElement>("[data-filter]");
       const cards = document.querySelectorAll<HTMLElement>("[data-work-card]");
 
+
       let activeFilter = "";
 
       buttons.forEach((button) => {
         button.addEventListener("click", () => {
           const category = button.dataset.filter || "";
-          const panelId = `panel-${button.dataset.panel}`;
-          const panel = document.getElementById(panelId);
-          const isOpen = button.getAttribute("aria-expanded") === "true";
-
-          button.setAttribute("aria-expanded", String(!isOpen));
-
-          if (panel) {
-            panel.toggleAttribute("hidden", isOpen);
-          }
-
-          button.classList.toggle("active", !isOpen);
 
           activeFilter = activeFilter === category ? "" : category;
 
+          buttons.forEach((b) => {
+            const active = b.dataset.filter === activeFilter;
+            const panel = document.getElementById(
+              `panel-${b.dataset.panel}`
+            );
+
+            b.setAttribute("aria-expanded", String(active));
+            b.classList.toggle("active", active);
+
+            if (panel) {
+              panel.hidden = !active;
+            }
+          });
+
           cards.forEach((card) => {
-            const cardCategories = (card.dataset.categories || "").split(" ");
+            const categories = (card.dataset.categories || "").split(" ");
             card.hidden = Boolean(
-              activeFilter && !cardCategories.includes(activeFilter)
+              activeFilter && !categories.includes(activeFilter)
             );
           });
         });
@@ -324,6 +328,35 @@ const categories = [
           padding: 0 6px;
           font-size: 11px;
         }
+      }
+    
+      .category-list[hidden] {
+        display: none;
+      }
+
+      .category-button {
+        color: #999;
+      }
+
+      .category-button.active,
+      .category-button:hover {
+        color: #fff;
+      }
+    
+      .work-list a,
+      .category-list a {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .work-list,
+      .category-list {
+        min-width: 0;
+        width: 100%;
       }
     </style>
   </body>
