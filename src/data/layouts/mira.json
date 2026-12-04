@@ -1,0 +1,71 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/465e3e05-8adb-4762-bb58-eda1c3cc71fb?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "web/mira1_1.jpeg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira1_2.jpeg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira1_3.jpeg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira2_1.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira2_2.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira2_3.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira3_1.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira3_2.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira3_3.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira4_1.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira4_2.png",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "web/mira4_3.png",
+    "width": 4
+  }
+]

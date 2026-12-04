@@ -1,0 +1,39 @@
+[
+  {
+    "type": "video",
+    "silent": true,
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/4ade0bc6-4331-424c-9d2a-a7e81e5d7939?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "dois-corpos2-web1.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "dois-corpos2-web2.jpg",
+    "width": 6
+  },
+  {
+    "type": "text",
+    "revealFollowing": true,
+    "width": 12
+  },
+  {
+    "type": "video",
+    "silent": true,
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/bd988761-d73c-49fd-a03e-290d91822297?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "dois-corpos1-web1.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "dois-corpos1-web2.jpg",
+    "width": 6
+  }
+]

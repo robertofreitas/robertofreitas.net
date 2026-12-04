@@ -1,0 +1,37 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/69b8d983-5218-4cac-a7ee-2581b5695ece?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "material outro/desenho máquina juntos.jpg",
+    "width": 12
+  },
+  {
+    "type": "editorial-sequence",
+    "width": 12,
+    "photos": "maquina-orquestra-photos",
+    "batchSize": 30,
+    "stages": [
+      {
+        "textStem": "musica-maquina-victor",
+        "previewBlocks": 3
+      },
+      {
+        "textStem": "maquina-orquestra",
+        "previewBlocks": 3
+      },
+      {
+        "textStem": "entre-circuitos",
+        "previewBlocks": 4
+      },
+      {
+        "textStem": "encrenca-sonora",
+        "previewBlocks": 3,
+        "interview": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "type": "video",
+    "silent": true,
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/820710/a61fdb67-87d0-4040-9c0b-71db3b4d286d?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "IMG_6796.jpg",
+    "width": 3
+  },
+  {
+    "type": "image",
+    "file": "IMG_6798.jpg",
+    "width": 3
+  },
+  {
+    "type": "image",
+    "file": "IMG_6802.jpg",
+    "width": 3
+  },
+  {
+    "type": "image",
+    "file": "IMG_6804.jpg",
+    "width": 3
+  }
+]

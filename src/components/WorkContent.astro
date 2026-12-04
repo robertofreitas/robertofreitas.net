@@ -1,0 +1,896 @@
+---
+import captions from "../data/image-captions.json";
+import AudioPlayer from "./AudioPlayer.astro";
+import ExpandableText from "./ExpandableText.astro";
+import EditorialSequence from "./EditorialSequence.astro";
+import dimensions from "../data/image-dimensions.json";
+
+const { work, blocks } = Astro.props;
+
+
+function mosaicColumns(columns) {
+  const gap = 3;
+
+  const stacks = columns.map(files => ({
+    ratio: 1 / files.reduce((sum, file) => {
+      const size = dimensions[`${work.id}/${file}`];
+      return sum + (size ? size.height / size.width : 1);
+    }, 0),
+    gaps: files.length - 1
+  }));
+
+  const total = stacks.reduce((sum, c) => sum + c.ratio, 0);
+  const correction =
+    gap * stacks.reduce((sum, c) => sum + c.ratio * c.gaps, 0)
+    - gap * (columns.length - 1);
+
+  return stacks.map(c => {
+    const percent = 100 * c.ratio / total;
+    const pixels = c.ratio * (correction / total - gap * c.gaps);
+    const sign = pixels < 0 ? "-" : "+";
+    return `minmax(0, calc(${percent}% ${sign} ${Math.abs(pixels)}px))`;
+  }).join(" ");
+}
+
+const rows = [];
+let pending = [];
+let used = 0;
+
+function flush() {
+  if (pending.length) {
+    rows.push({ images: pending });
+    pending = [];
+    used = 0;
+  }
+}
+
+for (const block of blocks) {
+  if (block.type !== "image") {
+    flush();
+    rows.push({ block });
+    continue;
+  }
+
+  if (used + block.width > 12) flush();
+
+  const size = dimensions[`${work.id}/${block.file}`];
+
+  pending.push({
+    ...block,
+    size,
+    ratio: size ? size.width / size.height : 1
+  });
+
+  used += block.width;
+
+  if (used >= 12) flush();
+}
+
+flush();
+
+const revealAfter = rows.findIndex(row => row.block?.type === "text" && row.block.revealFollowing);
+const isHiddenUntilExpansion = (rowIndex) => revealAfter !== -1 && rowIndex > revealAfter;
+const galleryPreview = rows.findIndex(row => row.block?.type === "gallery" && row.block.previewRows);
+const isHiddenUntilGalleryExpansion = (rowIndex) => galleryPreview !== -1 && rowIndex > galleryPreview;
+
+const texts = import.meta.glob(
+  "../content/works/*/*.md",
+  { eager: true }
+);
+const photoArchives = import.meta.glob("../data/*-photos.json", { eager: true, import: "default" });
+
+const textModule =
+  texts[`../content/works/${work.id}/pt.md`];
+
+const TextContent = textModule?.rawContent().trim() ? textModule.Content : undefined;
+const englishTextModule = texts[
+  `../content/works/${work.id}/en.md`
+];
+const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.Content : TextContent;
+
+const creditsModule =
+  texts[`../content/works/${work.id}/credits-pt.md`];
+
+const CreditsContent = creditsModule?.rawContent().trim() ? creditsModule.Content : undefined;
+const englishCreditsModule = texts[
+  `../content/works/${work.id}/credits-en.md`
+];
+const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCreditsModule.Content : CreditsContent;
+---
+
+{CreditsContent && (
+  <div class="work-credits">
+    <div data-content-language="pt">
+      <CreditsContent />
+    </div>
+    {EnglishCredits && (
+      <div data-content-language="en" hidden>
+        <EnglishCredits />
+      </div>
+    )}
+  </div>
+)}
+
+<div class="work-content" data-reveal-following={revealAfter !== -1 ? "" : undefined}>
+  {rows.map((row, rowIndex) => row.images ? (
+    <div
+      class="image-row"
+      hidden={isHiddenUntilExpansion(rowIndex) || isHiddenUntilGalleryExpansion(rowIndex)}
+      data-text-reveal={isHiddenUntilExpansion(rowIndex) ? "" : undefined}
+      data-gallery-reveal={isHiddenUntilGalleryExpansion(rowIndex) ? "" : undefined}
+      style={`grid-template-columns: ${row.images.map(image => `${image.ratio}fr`).join(" ")}`}
+    >
+      {row.images.map(image => (
+        
+      <div class="captioned-image">
+        <img
+          src={`/works/${work.id}/${image.file}`}
+          alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
+          width={image.size?.width}
+          height={image.size?.height}
+          loading="lazy"
+        />
+        {captions[`${work.id}/${image.file}`] && (
+          <div class="painting-caption">
+            <span data-content-language="pt">
+              {captions[`${work.id}/${image.file}`].pt}
+            </span>
+            <span data-content-language="en" hidden>
+              {captions[`${work.id}/${image.file}`].en}
+            </span>
+          </div>
+        )}
+      </div>
+    
+      ))}
+    </div>
+  ) : row.block.type !== "text" || TextContent ? (
+    [row.block].map(block => (
+    <div
+      class:list={["block", block.type, { text: ["expandable-text", "editorial-sequence"].includes(block.type) }]}
+      hidden={isHiddenUntilExpansion(rowIndex) || isHiddenUntilGalleryExpansion(rowIndex)}
+      data-text-reveal={isHiddenUntilExpansion(rowIndex) ? "" : undefined}
+      data-gallery-reveal={isHiddenUntilGalleryExpansion(rowIndex) ? "" : undefined}
+      style="grid-column: 1 / -1"
+    >
+      {block.type === "image" && (
+        <img
+          src={`/works/${work.id}/${block.file}`}
+          alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
+          loading="lazy"
+        />
+      )}
+
+      
+      
+      {block.type === "mosaic" && (
+        <div class="photo-mosaic"
+          style={`grid-template-columns: ${mosaicColumns(block.columns)}`}>
+          {block.columns.map(files => (
+            <div class="mosaic-column">
+              {files.map(file => (
+                <img
+                  src={`/works/${work.id}/${encodeURIComponent(file)}`}
+                  alt={work.title}
+                  width={dimensions[`${work.id}/${file}`]?.width}
+                  height={dimensions[`${work.id}/${file}`]?.height}
+                  loading="lazy"
+                />
+              ))}
+            </div>
+          ))}
+        </div>
+      )}
+
+
+      {block.type === "centered-image" && (
+        <div class="centered-photo" style={block.background ? { background: block.background } : undefined}>
+          <img
+            src={`/works/${work.id}/${encodeURIComponent(block.file)}`}
+            alt={work.title}
+            width={dimensions[`${work.id}/${block.file}`]?.width}
+            height={dimensions[`${work.id}/${block.file}`]?.height}
+            style={`width: ${block.percent || 55}%`}
+            loading="lazy"
+          />
+        </div>
+      )}
+
+      
+{block.type === "expandable-gallery" && (
+  <details class="expandable-gallery">
+    <summary>
+      <span class="gallery-more">
+        <span data-content-language="pt">
+          + Ver outras {block.files.length} pinturas
+        </span>
+        <span data-content-language="en" hidden>
+          + View {block.files.length} more paintings
+        </span>
+      </span>
+      <span class="gallery-less">
+        <span data-content-language="pt">
+          − Recolher galeria
+        </span>
+        <span data-content-language="en" hidden>
+          − Collapse gallery
+        </span>
+      </span>
+    </summary>
+
+    <div class="photo-gallery"
+      style={`--columns: ${block.columns || 4}; --gallery-ratio: ${block.aspectRatio || "3 / 2"}`}>
+      {block.files.map((file, index) => (
+        <button type="button" class="gallery-thumb"
+          data-gallery-index={index}
+          aria-label={`Painting ${index + 1}`}>
+          <img
+            src={`/works/${work.id}/${encodeURIComponent(file)}`}
+            alt={work.title}
+            loading="lazy"
+            decoding="async"
+          />
+        </button>
+      ))}
+    </div>
+  </details>
+)}
+
+
+{block.type === "progressive-gallery" && (
+  <div class="progressive-gallery"
+    data-step={block.step || 4}
+    data-initial={block.initial ?? 4}>
+
+    {block.files.map(file => (
+      <div class="progressive-image" hidden>
+        <img
+          data-src={`/works/${work.id}/${encodeURIComponent(file)}`}
+          alt={work.title}
+          width={dimensions[`${work.id}/${file}`]?.width}
+          height={dimensions[`${work.id}/${file}`]?.height}
+          loading="lazy"
+        />
+        {captions[`${work.id}/${file}`] && (
+          <div class="painting-caption">
+            <span data-content-language="pt">
+              {captions[`${work.id}/${file}`].pt}
+            </span>
+            <span data-content-language="en" hidden>
+              {captions[`${work.id}/${file}`].en}
+            </span>
+          </div>
+        )}
+    
+      </div>
+    ))}
+
+    <div class="progressive-controls">
+      <button class="progressive-more" type="button">
+        <span data-content-language="pt">+ Ver mais pinturas</span>
+        <span data-content-language="en" hidden>+ View more paintings</span>
+      </button>
+
+      <div class="progressive-count">{block.initial ?? 4} / {block.files.length + (block.initial ?? 4)}</div>
+
+      <button class="progressive-less" type="button" hidden>
+        <span data-content-language="pt">− Recolher</span>
+        <span data-content-language="en" hidden>− Collapse</span>
+      </button>
+    </div>
+  </div>
+)}
+
+{block.type === "gallery" && (
+        <div class="photo-gallery"
+          style={`--columns: ${block.columns || 6}; --gallery-ratio: ${block.aspectRatio || "1"}`}>
+          {block.files.map((file, index) => (
+            <button type="button" class="gallery-thumb"
+              data-gallery-index={index}
+              hidden={Boolean(block.previewRows && index >= block.previewRows * (block.columns || 6))}
+              data-gallery-reveal={block.previewRows && index >= block.previewRows * (block.columns || 6) ? "" : undefined}
+              aria-label={`Photo ${index + 1}`}>
+              <img
+                src={`/works/${work.id}/${encodeURIComponent(file)}`}
+                alt={work.title}
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          ))}
+        </div>
+      )}
+      {block.type === "gallery" && block.previewRows && (
+        <button class="work-text-toggle" data-gallery-toggle type="button" aria-expanded="false">
+          <span data-content-language="pt">Ver mais imagens</span>
+          <span data-content-language="en" hidden>View more images</span>
+        </button>
+      )}
+
+      
+{block.type === "audio" && (
+  <AudioPlayer
+    url={`/works/${work.id}/${encodeURIComponent(block.file)}`}
+    title={block.title}
+  />
+)}
+
+
+
+{block.type === "catalog" && (
+  <details class="catalog-expand">
+    <summary>
+      <img
+        src={`/works/${work.id}/${encodeURIComponent(block.file)}`}
+        alt="Catálogo"
+        loading="lazy"
+      />
+      <span class="catalog-more">
+        <span data-content-language="pt">+ Mais informações</span>
+        <span data-content-language="en" hidden>+ More information</span>
+      </span>
+      <span class="catalog-less">
+        <span data-content-language="pt">− Menos informações</span>
+        <span data-content-language="en" hidden>− Less information</span>
+      </span>
+    </summary>
+  </details>
+)}
+
+{block.type === "video" && (
+        <div class="video-player">
+          <iframe
+            src={block.url}
+            title={work.title} data-title-pt={work.title} data-title-en={work.titleEn || work.title}
+            loading="lazy"
+            allow="accelerometer; gyroscope; autoplay; encrypted-media; fullscreen; picture-in-picture 'none'"
+            allowfullscreen
+          ></iframe>
+          {!block.silent && <button
+            type="button"
+            class="sound-toggle"
+            aria-pressed="false"
+          >Ative o som</button>}
+        </div>
+      )}
+
+      {block.type === "expandable-text" && (
+        <ExpandableText
+          id={`${work.id}-${block.textStem}`}
+          Portuguese={texts[`../content/works/${work.id}/${block.textStem}-pt.md`].Content}
+          English={texts[`../content/works/${work.id}/${block.textStem}-en.md`].Content}
+          previewBlocks={block.previewBlocks}
+          interview={block.interview}
+        />
+      )}
+
+      {block.type === "editorial-sequence" && (
+        <EditorialSequence
+          workId={work.id}
+          photos={photoArchives[`../data/${block.photos}.json`]}
+          batchSize={block.batchSize}
+          stages={block.stages.map(stage => ({
+            ...stage,
+            Portuguese: texts[`../content/works/${work.id}/${stage.textStem}-pt.md`].Content,
+            English: texts[`../content/works/${work.id}/${stage.textStem}-en.md`].Content
+          }))}
+        />
+      )}
+
+      {block.type === "text" && TextContent && (
+        <>
+          <div class="work-text-preview" id={`${work.id}-text-${rowIndex}`}>
+            <div data-content-language="pt">
+              <TextContent />
+            </div>
+            {EnglishText && (
+              <div data-content-language="en" hidden>
+                <EnglishText />
+              </div>
+            )}
+          </div>
+          <button
+            class="work-text-toggle"
+            type="button"
+            aria-controls={`${work.id}-text-${rowIndex}`}
+            aria-expanded="false"
+            hidden
+          >
+            <span data-content-language="pt">Continuar lendo</span>
+            <span data-content-language="en" hidden>Read more</span>
+          </button>
+        </>
+      )}
+    </div>
+    ))
+  ) : null)}
+</div>
+
+<style>
+  .work-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+    align-items: start;
+  }
+
+  .block {
+    min-width: 0;
+  }
+
+  .image img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .text {
+    padding: clamp(40px, 8vh, 80px) 0;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .text :global(p) {
+    margin: 0 0 1em;
+  }
+
+  .text :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .work-text-preview.is-collapsed {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 7;
+    overflow: hidden;
+  }
+
+  [data-text-reveal][hidden],
+  [data-gallery-reveal][hidden] {
+    display: none;
+  }
+
+  .work-text-toggle {
+    margin-top: 12px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #999;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .work-text-toggle:hover,
+  .work-text-toggle:focus-visible {
+    color: #e6e6e6;
+  }
+
+  .work-credits {
+    font-size: 12px;
+    color: #999999;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .work-credits :global(p) {
+    margin: 0;
+  }
+
+  .video-player {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    background: #000;
+  }
+
+  .video-player iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .sound-toggle {
+    position: absolute;
+    z-index: 5;
+    right: 16px;
+    bottom: 55px;
+    padding: 8px;
+    background: transparent;
+    color: #e6e6e6;
+    border: none;
+    font: inherit;
+    font-size: 12px;
+    text-shadow: 0 1px 4px #000;
+    cursor: pointer;
+  }
+
+  .sound-toggle:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .sound-toggle[hidden] {
+    display: none;
+  }
+
+  .block.video {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .image-row {
+    display: grid;
+    gap: 3px;
+    align-items: start;
+    min-width: 0;
+  }
+
+  .image-row img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+  }
+
+  .photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+    gap: 3px;
+  }
+
+  .gallery-thumb {
+    display: block;
+    padding: 0;
+    border: 0;
+    background: #000;
+    cursor: zoom-in;
+    aspect-ratio: var(--gallery-ratio, 1);
+    overflow: hidden;
+  }
+
+  .gallery-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+
+  .text :global(p) {
+    text-align: justify;
+    hyphens: none;
+  }
+
+  :global(#dois-corpos) .text :global(p:first-child) {
+    text-align: right;
+    margin-bottom: 2em;
+  }
+
+
+  .photo-mosaic {
+    display: grid;
+    gap: 3px;
+    align-items: start;
+    width: 100%;
+  }
+
+  .mosaic-column {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+  }
+
+  .mosaic-column img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+
+.centered-photo {
+  display: flex;
+  justify-content: center;
+  padding: 32px 0 56px;
+}
+
+.centered-photo img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+.catalog-preview {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.catalog-preview a {
+  display: block;
+  width: 65%;
+  color: #999999;
+  text-decoration: none;
+  text-align: center;
+  font-size: 11px;
+  cursor: zoom-in;
+}
+
+.catalog-preview img {
+  display: block;
+  width: 100%;
+  height: 450px;
+  object-fit: fill;
+  margin-bottom: 12px;
+}
+
+.catalog-preview a:hover {
+  color: #ffffff;
+}
+
+.catalog-expand {
+  width: 65%;
+  margin: 40px auto;
+}
+
+.catalog-expand summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: 11px;
+  color: #999999;
+}
+
+.catalog-expand summary::-webkit-details-marker {
+  display: none;
+}
+
+.catalog-expand img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+  object-position: top;
+  mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  margin-bottom: 16px;
+}
+
+.catalog-expand[open] img {
+  height: auto;
+  max-height: none;
+  mask-image: none;
+}
+
+.catalog-expand .catalog-less {
+  display: none;
+}
+
+.catalog-expand[open] .catalog-more {
+  display: none;
+}
+
+.catalog-expand[open] .catalog-less {
+  display: inline;
+}
+
+.catalog-expand summary:hover {
+  color: #ffffff;
+}
+
+.expandable-gallery {
+  margin: 24px 0;
+}
+
+.expandable-gallery summary {
+  list-style: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: 12px;
+  color: #999999;
+  padding: 20px 0;
+}
+
+.expandable-gallery summary::-webkit-details-marker {
+  display: none;
+}
+
+.expandable-gallery summary:hover {
+  color: #ffffff;
+}
+
+.expandable-gallery .gallery-less {
+  display: none;
+}
+
+.expandable-gallery[open] .gallery-more {
+  display: none;
+}
+
+.expandable-gallery[open] .gallery-less {
+  display: inline;
+}
+
+.expandable-gallery .gallery-thumb {
+  aspect-ratio: 3 / 2;
+}
+
+.expandable-gallery .gallery-thumb img {
+  object-fit: contain;
+}
+
+.progressive-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.progressive-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.progressive-gallery [hidden] {
+  display: none !important;
+}
+
+.progressive-controls {
+  text-align: center;
+  padding: 24px 0;
+}
+
+.progressive-controls button {
+  display: block;
+  margin: 8px auto;
+  padding: 12px;
+  background: none;
+  border: none;
+  color: #999999;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.progressive-controls button:hover {
+  color: #ffffff;
+}
+
+.progressive-count {
+  color: #777777;
+  font-size: 10px;
+}
+
+.captioned-image {
+  min-width: 0;
+}
+
+.painting-caption {
+  font-size: 11px;
+  line-height: 1.4;
+  color: #999999;
+  padding: 8px 0 28px;
+  text-align: left;
+}
+</style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>("[data-gallery-toggle]").forEach(button => {
+    const items = button.closest(".work-content")?.querySelectorAll<HTMLElement>("[data-gallery-reveal]");
+    const labels = {
+      pt: ["Ver mais imagens", "Recolher imagens"],
+      en: ["View more images", "Collapse images"]
+    };
+
+    function setExpanded(expanded: boolean) {
+      items?.forEach(item => item.hidden = !expanded);
+      button.setAttribute("aria-expanded", String(expanded));
+      for (const language of ["pt", "en"] as const) {
+        const label = button.querySelector(`[data-content-language="${language}"]`);
+        if (label) label.textContent = labels[language][Number(expanded)];
+      }
+    }
+
+    button.addEventListener("click", () => {
+      const expanded = button.getAttribute("aria-expanded") === "true";
+      setExpanded(!expanded);
+      if (expanded) button.scrollIntoView({ block: "nearest" });
+    });
+
+    button.closest("article.work")?.addEventListener("collapsework", () => {
+      setExpanded(false);
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>(".work-text-toggle").forEach(button => {
+    const preview = document.getElementById(button.getAttribute("aria-controls") || "");
+    const workContent = button.closest<HTMLElement>(".work-content");
+    if (!preview || !workContent) return;
+
+    const followingRows = workContent.querySelectorAll<HTMLElement>("[data-text-reveal]");
+
+    function updatePreview() {
+      if (!preview || preview.offsetWidth === 0 || button.getAttribute("aria-expanded") === "true") return;
+
+      preview.classList.add("is-collapsed");
+      const textOverflows = preview.scrollHeight > preview.clientHeight;
+      button.hidden = !textOverflows && !followingRows.length;
+      preview.classList.toggle("is-collapsed", textOverflows);
+    }
+
+    button.closest("article.work")?.addEventListener("collapsework", () => {
+      if (button.getAttribute("aria-expanded") !== "true") return;
+      preview.removeAttribute("tabindex");
+      followingRows.forEach(row => row.hidden = true);
+      button.setAttribute("aria-expanded", "false");
+      updatePreview();
+    });
+
+    button.addEventListener("click", () => {
+      preview.classList.remove("is-collapsed");
+      followingRows.forEach(row => row.hidden = false);
+      button.setAttribute("aria-expanded", "true");
+      button.hidden = true;
+      preview.setAttribute("tabindex", "-1");
+      preview.focus({ preventScroll: true });
+    });
+
+    new ResizeObserver(updatePreview).observe(preview);
+    document.addEventListener("languagechange", updatePreview);
+    document.fonts.ready.then(updatePreview);
+    updatePreview();
+  });
+
+  document.querySelectorAll(".progressive-gallery").forEach(gallery => {
+    const images = [...gallery.querySelectorAll(".progressive-image")];
+    const more = gallery.querySelector(".progressive-more");
+    const less = gallery.querySelector(".progressive-less");
+    const counter = gallery.querySelector(".progressive-count");
+    const step = Number(gallery.dataset.step || 4);
+    const initial = Number(gallery.dataset.initial || 4);
+
+    let visible = 0;
+
+    function update() {
+      images.forEach((item, index) => {
+        item.hidden = index >= visible;
+
+        if (!item.hidden) {
+          const img = item.querySelector("img");
+
+          if (!img.hasAttribute("src")) {
+            img.src = img.dataset.src;
+          }
+        }
+      });
+
+      more.hidden = visible >= images.length;
+      less.hidden = visible === 0;
+      counter.textContent =
+        `${initial + visible} / ${initial + images.length}`;
+    }
+
+    more.addEventListener("click", () => {
+      visible = Math.min(images.length, visible + step);
+      update();
+    });
+
+    less.addEventListener("click", () => {
+      visible = 0;
+      update();
+      gallery.scrollIntoView({block: "start"});
+    });
+
+    gallery.closest("article.work")?.addEventListener("collapsework", () => {
+      if (!visible) return;
+      visible = 0;
+      update();
+    });
+
+    update();
+  });
+</script>

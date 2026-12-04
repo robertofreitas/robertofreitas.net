@@ -1,0 +1,31 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/870c84f5-593b-4042-a20c-c1844624d047?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "cilindro-01.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "cilindro-02.jpg",
+    "width": 6
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "desligado.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "referencia-escala.jpg",
+    "width": 6
+  }
+]

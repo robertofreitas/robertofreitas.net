@@ -1,0 +1,85 @@
+---
+const { id, Portuguese, English, previewBlocks, interview } = Astro.props;
+---
+
+<div class="editorial-text" data-preview-blocks={previewBlocks}>
+  <div id={id} class="editorial-body">
+    <div data-content-language="pt" lang="pt-BR"><Portuguese /></div>
+    <div data-content-language="en" lang="en" hidden><English /></div>
+  </div>
+  <button type="button" class="editorial-more" aria-controls={id} aria-expanded="false" hidden>
+    <span data-content-language="pt">{interview ? "+ Ler entrevista completa" : "+ Ler texto completo"}</span>
+    <span data-content-language="en" hidden>{interview ? "+ Read full interview" : "+ Read full text"}</span>
+  </button>
+  <button type="button" class="editorial-less" aria-controls={id} hidden>
+    <span data-content-language="pt">− Recolher texto</span>
+    <span data-content-language="en" hidden>− Collapse text</span>
+  </button>
+</div>
+
+<style>
+  .editorial-body :global(h1),
+  .editorial-body :global(h2) {
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0 0 0.5em;
+  }
+
+  .editorial-text button {
+    margin-top: 12px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #999;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .editorial-text button:hover,
+  .editorial-text button:focus-visible {
+    color: #e6e6e6;
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>(".editorial-text").forEach(section => {
+    const more = section.querySelector<HTMLButtonElement>(".editorial-more");
+    const less = section.querySelector<HTMLButtonElement>(".editorial-less");
+    if (!more || !less) return;
+
+    const previewBlocks = Number(section.dataset.previewBlocks);
+    const continuation = Array.from(section.querySelectorAll(".editorial-body > [data-content-language]"))
+      .flatMap(language => Array.from(language.children).slice(previewBlocks));
+    if (!continuation.length) return;
+
+    function setExpanded(expanded: boolean) {
+      if (!more || !less) return;
+      continuation.forEach(element => element.toggleAttribute("hidden", !expanded));
+      more.setAttribute("aria-expanded", String(expanded));
+      more.hidden = expanded;
+      less.hidden = !expanded;
+      section.dispatchEvent(new CustomEvent("editorialchange", { bubbles: true, detail: expanded }));
+    }
+
+    more.addEventListener("click", () => {
+      setExpanded(true);
+      const firstVisible = continuation.find(element => !element.parentElement?.hidden);
+      if (firstVisible instanceof HTMLElement) {
+        firstVisible.tabIndex = -1;
+        firstVisible.focus({ preventScroll: true });
+      }
+    });
+
+    less.addEventListener("click", () => {
+      setExpanded(false);
+      more.focus({ preventScroll: true });
+      section.scrollIntoView({ block: "start" });
+    });
+
+    section.closest("article.work")?.addEventListener("collapsework", () => setExpanded(false));
+    section.addEventListener("editorialopen", () => setExpanded(true));
+    section.addEventListener("editorialclose", () => setExpanded(false));
+    setExpanded(false);
+  });
+</script>

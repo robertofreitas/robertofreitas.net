@@ -1,0 +1,1 @@
+Madeira, sistema óptico de animação, mecanismos eletromecânicos, componentes eletrônicos e sensor de presença.

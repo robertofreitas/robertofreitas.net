@@ -1,0 +1,1 @@
+Escultura cinética, madeira de cedro e caxeta, mecanismos eletromecânicos e componentes eletrônicos.

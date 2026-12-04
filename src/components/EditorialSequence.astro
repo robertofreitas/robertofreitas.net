@@ -1,0 +1,186 @@
+---
+import ExpandableText from "./ExpandableText.astro";
+
+const { workId, stages, photos, batchSize = 30 } = Astro.props;
+const mediaUrl = (file: string) => `/works/${workId}/${file.split("/").map(encodeURIComponent).join("/")}`;
+const galleryPhotos = photos.map(photo => ({
+  thumbnail: mediaUrl(photo.thumbnail),
+  source: mediaUrl(photo.file),
+  location: photo.location
+}));
+---
+
+<div class="editorial-sequence" data-editorial-photos={JSON.stringify(galleryPhotos)} data-batch-size={batchSize}>
+  {stages.map((stage, index) => (
+    <section class="editorial-stage" hidden={index > 0}>
+      <ExpandableText
+        id={`${workId}-${stage.textStem}`}
+        Portuguese={stage.Portuguese}
+        English={stage.English}
+        previewBlocks={stage.previewBlocks}
+        interview={stage.interview}
+      />
+      <div class="editorial-contacts" hidden>
+        <div class="photo-gallery"></div>
+        <button type="button" class="editorial-next">
+          <span data-content-language="pt">{index < stages.length - 1 ? "+ Mais" : "+ Ver mais fotos"}</span>
+          <span data-content-language="en" hidden>{index < stages.length - 1 ? "+ More" : "+ View more photos"}</span>
+        </button>
+      </div>
+    </section>
+  ))}
+</div>
+
+<style>
+  .editorial-stage {
+    padding-bottom: 32px;
+  }
+
+  .editorial-stage[hidden],
+  .editorial-contacts[hidden],
+  .editorial-next[hidden] {
+    display: none;
+  }
+
+  .photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 3px;
+    margin-top: 20px;
+  }
+
+  .photo-gallery :global(.gallery-thumb) {
+    position: relative;
+    display: block;
+    padding: 0;
+    border: 0;
+    background: #000;
+    aspect-ratio: 1;
+    overflow: hidden;
+    cursor: zoom-in;
+  }
+
+  .photo-gallery :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .photo-gallery :global(.photo-location) {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 4px;
+    background: rgb(0 0 0 / 80%);
+    color: #e6e6e6;
+    font: 11px/1.3 Roboto, sans-serif;
+    text-align: left;
+    opacity: 0;
+  }
+
+  .photo-gallery :global(.gallery-thumb:hover .photo-location),
+  .photo-gallery :global(.gallery-thumb:focus-visible .photo-location) {
+    opacity: 1;
+  }
+
+  .editorial-next {
+    margin-top: 12px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #999;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .editorial-next:hover,
+  .editorial-next:focus-visible {
+    color: #e6e6e6;
+  }
+</style>
+
+<script>
+  interface GalleryPhoto {
+    thumbnail: string;
+    source: string;
+    location: string;
+  }
+
+  document.querySelectorAll<HTMLElement>(".editorial-sequence").forEach(sequence => {
+    const photos: GalleryPhoto[] = JSON.parse(sequence.dataset.editorialPhotos || "[]");
+    const batchSize = Number(sequence.dataset.batchSize);
+    const stages = [...sequence.querySelectorAll<HTMLElement>(".editorial-stage")];
+
+    for (let index = photos.length - 1; index > 0; index--) {
+      const swap = Math.floor(Math.random() * (index + 1));
+      [photos[index], photos[swap]] = [photos[swap], photos[index]];
+    }
+
+    function appendBatch(gallery: HTMLElement, start: number) {
+      const fragment = document.createDocumentFragment();
+      photos.slice(start, start + batchSize).forEach(photo => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "gallery-thumb";
+        button.setAttribute("aria-label", photo.location);
+        const img = document.createElement("img");
+        img.dataset.fullSrc = photo.source;
+        img.dataset.galleryCaption = photo.location;
+        img.alt = photo.location;
+        img.loading = "lazy";
+        img.src = photo.thumbnail;
+        const label = document.createElement("span");
+        label.className = "photo-location";
+        label.textContent = photo.location;
+        button.append(img, label);
+        fragment.append(button);
+      });
+      gallery.append(fragment);
+    }
+
+    stages.forEach((stage, index) => {
+      const contacts = stage.querySelector<HTMLElement>(".editorial-contacts");
+      const gallery = stage.querySelector<HTMLElement>(".photo-gallery");
+      const more = stage.querySelector<HTMLButtonElement>(".editorial-next");
+      const next = stages[index + 1];
+      if (!contacts || !gallery || !more) return;
+
+      stage.addEventListener("editorialchange", event => {
+        if (stage.hidden) return;
+        const expanded = (event as CustomEvent<boolean>).detail;
+        contacts.hidden = !expanded;
+
+        if (expanded) {
+          if (!gallery.childElementCount) appendBatch(gallery, index * batchSize);
+          more.hidden = next ? !next.hidden : index * batchSize + gallery.childElementCount >= photos.length;
+          return;
+        }
+
+        gallery.replaceChildren();
+        stages.slice(index + 1).forEach(later => {
+          later.hidden = true;
+          const text = later.querySelector(".editorial-text");
+          text?.dispatchEvent(new Event("editorialclose"));
+          const laterContacts = later.querySelector<HTMLElement>(".editorial-contacts");
+          if (laterContacts) laterContacts.hidden = true;
+          later.querySelector(".photo-gallery")?.replaceChildren();
+        });
+      });
+
+      more.addEventListener("click", () => {
+        if (next) {
+          next.hidden = false;
+          next.querySelector(".editorial-text")?.dispatchEvent(new Event("editorialopen"));
+          more.hidden = true;
+          next.tabIndex = -1;
+          next.focus({ preventScroll: true });
+          next.scrollIntoView({ block: "start" });
+        } else {
+          appendBatch(gallery, index * batchSize + gallery.childElementCount);
+          more.hidden = index * batchSize + gallery.childElementCount >= photos.length;
+        }
+      });
+    });
+  });
+</script>

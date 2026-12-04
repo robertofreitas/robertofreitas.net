@@ -1,0 +1,41 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/d0ad204d-18c3-425b-9fb7-15281bc8a7e6?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "travelling1.jpg",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "travelling2.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "travelling3.jpg",
+    "width": 6
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "travelling4.jpg",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "travelling5.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "travelling6.jpg",
+    "width": 6
+  }
+]

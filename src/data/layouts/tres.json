@@ -1,0 +1,75 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/99a8f6ce-a1af-41c0-853f-816e1dfcc3f3?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-1.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-2.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-3.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-4.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-5.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-6.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-8.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "tres-vers1-9.jpg",
+    "width": 6
+  },
+  {
+    "type": "text",
+    "revealFollowing": true,
+    "width": 12
+  },
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/2e9960e6-a8e2-4510-9f21-5ce2d1a5c60b?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "gallery",
+    "width": 12,
+    "columns": 5,
+    "aspectRatio": "800 / 534",
+    "files": [
+      "tres-vers0-1.jpg",
+      "tres-vers0-2.jpg",
+      "tres-vers0-3.jpg",
+      "tres-vers0-4.jpg",
+      "tres-vers0-5.jpg",
+      "tres-vers0-6.jpg",
+      "tres-vers0-7.jpg",
+      "tres-vers0-8.jpg",
+      "tres-vers0-9.jpg",
+      "tres-vers0-10.jpg"
+    ]
+  }
+]

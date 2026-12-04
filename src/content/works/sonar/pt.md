@@ -1,0 +1,1 @@
+Realizado em parceria com o coletivo de artistas O Grivo, Sonar é um grande gabinete de sons e movimentos, entre o equilíbrio precário e as sonoridades graves de três flautas de 3,5 metros.

@@ -1,0 +1,1 @@
+Developed in partnership with the artist collective O Grivo, Sonar is a large cabinet of sounds and movements, between precarious balance and the low tones of three 3.5-metre flutes.

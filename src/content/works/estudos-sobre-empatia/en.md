@@ -1,0 +1,3 @@
+The work is part of a series of experiments that seek to establish relationships of empathy between objects and paintings. Placed side by side, a mechanical animation device and an oil painting come to constitute a field of relations between two seemingly independent structures.
+
+What initially appears to have no relation to the other gradually becomes indispensable to it. The interest here lies in exploring how the presence of one body can transform the ways in which another is perceived, and how, through the construction of this relationship, each comes to carry something of the other's existence.

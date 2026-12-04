@@ -1,0 +1,21 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/1b385a36-8253-419c-a89e-484b5764ac1c?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "psithurism1.jpg",
+    "width": 12
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/2aaa5949-2321-40b1-977d-8a330d7b0684?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/6cf9d2c1-7935-405a-8658-0ce416c102c6?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "canoa1.jpg",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "canoa2.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "canoa3.jpg",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "canoa4.jpg",
+    "width": 4
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "canoa 5.jpg",
+    "width": 12
+  }
+]

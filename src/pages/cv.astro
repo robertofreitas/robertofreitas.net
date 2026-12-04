@@ -1,0 +1,175 @@
+---
+import InfoLayout from "../components/InfoLayout.astro";
+import { Content as PortugueseBio } from "../content/cv/bio-pt.md";
+import { Content as EnglishBio } from "../content/cv/bio-en.md";
+import { Content as PortugueseCV } from "../content/cv/pt.md";
+import { Content as EnglishCV } from "../content/cv/en.md";
+---
+
+<InfoLayout title="CV" current="cv">
+  <div class="cv-download">
+    <a href="/cv/roberto-freitas-cv-pt.pdf" download data-content-language="pt">Baixar CV (PDF)</a>
+    <a href="/cv/roberto-freitas-cv-en.pdf" download data-content-language="en" hidden>Download CV (PDF)</a>
+  </div>
+  <h1 class="cv-print-name">Roberto Freitas</h1>
+  <div class="cv-intro">
+    <div class="cv-bio" data-content-language="pt" lang="pt-BR"><PortugueseBio /></div>
+    <div class="cv-bio" data-content-language="en" lang="en" hidden><EnglishBio /></div>
+    <div class="portrait-frame">
+      <img
+        class="portrait"
+        src="/images/cv/retrato.jpg"
+        width="960"
+        height="720"
+        alt="Retrato de Roberto Freitas"
+        data-alt-pt="Retrato de Roberto Freitas"
+        data-alt-en="Portrait of Roberto Freitas"
+        decoding="async"
+      />
+    </div>
+  </div>
+  <div class="cv-text" data-content-language="pt" lang="pt-BR"><PortugueseCV /></div>
+  <div class="cv-text" data-content-language="en" lang="en" hidden><EnglishCV /></div>
+</InfoLayout>
+
+<style>
+  .cv-download {
+    margin-bottom: 20px;
+  }
+
+  .cv-download a {
+    color: #e6e6e6;
+  }
+
+  .cv-print-name {
+    display: none;
+  }
+
+  .cv-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 57fr) minmax(0, 43fr);
+    gap: 24px;
+  }
+
+  .cv-bio :global(p) {
+    margin: 0 0 0.55em;
+    text-align: justify;
+    hyphens: none;
+  }
+
+  .cv-bio :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .portrait-frame {
+    position: relative;
+  }
+
+  .portrait {
+    position: absolute;
+    inset: 0 auto 0 0;
+    display: block;
+    width: auto;
+    height: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
+  .cv-text :global(h2) {
+    margin: 36px 0 12px;
+  }
+
+  .cv-text :global(h3) {
+    margin: 20px 0 4px;
+    color: #999;
+    font-size: 13px;
+  }
+
+  .cv-text :global(p) {
+    margin: 0 0 0.55em;
+  }
+
+  @media (max-width: 1199px) {
+    .cv-intro {
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 16px;
+    }
+
+    .portrait-frame {
+      align-self: flex-end;
+      width: min(60%, 320px);
+    }
+
+    .portrait {
+      position: static;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .cv-intro,
+    .cv-text {
+      margin-right: 40px;
+    }
+  }
+
+  @media print {
+    :global(html) {
+      background: #fff;
+      color: #000;
+    }
+
+    :global(body > header),
+    :global(body > footer),
+    :global(.return-button),
+    .cv-download {
+      display: none !important;
+    }
+
+    :global(main) {
+      width: auto !important;
+      max-width: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .cv-print-name {
+      display: block;
+      margin: 0 0 12px;
+      font-size: 19px;
+      font-weight: normal;
+    }
+
+    .cv-intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 34mm;
+      gap: 16px;
+      margin: 0;
+      break-inside: avoid;
+    }
+
+    .portrait-frame {
+      align-self: start;
+      width: 100%;
+    }
+
+    .portrait {
+      position: static;
+      width: 100%;
+      height: auto;
+    }
+
+    .cv-text {
+      margin: 0;
+    }
+
+    .cv-text :global(h2),
+    .cv-text :global(h3) {
+      break-after: avoid;
+      font-weight: normal;
+      color: #000;
+    }
+  }
+</style>

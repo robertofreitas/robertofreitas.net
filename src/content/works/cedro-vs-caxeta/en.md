@@ -1,0 +1,3 @@
+Cedro vs. Caxeta is a behavioural, choreographic and sculptural study of combat, taking the form of a mechanical confrontation between two wooden boxes.
+Evoking early twentieth-century box cameras, the two sculptures attack and defend themselves in a comical manner. Their movements recall those of two fighters in the opening moments of a match, when the outcome remains uncertain.
+The fight unfolds cyclically, in rounds, throughout the exhibition or until one opponent completely destroys the other.

@@ -3,6 +3,9 @@ dist/
 # generated types
 .astro/
 
+# local source media kept outside the published site
+/media-originals/
+
 # dependencies
 node_modules/
 

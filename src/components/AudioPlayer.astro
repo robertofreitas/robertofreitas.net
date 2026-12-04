@@ -1,0 +1,140 @@
+---
+const { url, title } = Astro.props;
+---
+
+<div class="audio-player" data-url={url}>
+  <div class="track-title">{title}</div>
+
+  <div class="audio-controls">
+    <button class="audio-play" aria-label="Play">
+      <svg viewBox="0 0 24 24" width="22" height="22">
+        <path d="M7 4L21 12L7 20Z" fill="currentColor"/>
+      </svg>
+    </button>
+
+    <div class="audio-main">
+      <div class="waveform"></div>
+      <div class="audio-time">
+        <span class="current-time">0:00</span>
+        <span class="duration">--:--</span>
+      </div>
+    </div>
+
+    <input class="audio-volume"
+      type="range" min="0" max="1" step="0.01"
+      value="0.75" aria-label="Volume"/>
+  </div>
+</div>
+
+<script>
+  import WaveSurfer from 'wavesurfer.js';
+
+  const players = [];
+
+  function formatTime(seconds) {
+    return Math.floor(seconds / 60) + ':' +
+      String(Math.floor(seconds % 60)).padStart(2, '0');
+  }
+
+  document.querySelectorAll('.audio-player').forEach(el => {
+    const button = el.querySelector('.audio-play');
+    const volume = el.querySelector('.audio-volume');
+
+    const wave = WaveSurfer.create({
+      container: el.querySelector('.waveform'),
+      url: el.dataset.url,
+      waveColor: '#777777',
+      progressColor: '#e6e6e6',
+      cursorColor: '#cccccc',
+      cursorWidth: 1,
+      barWidth: 1,
+      barGap: 1,
+      height: 64,
+      normalize: true,
+      dragToSeek: true
+    });
+
+    players.push(wave);
+    wave.setVolume(0.75);
+
+    button.addEventListener('click', () => {
+      wave.playPause().catch(console.error);
+    });
+
+    volume.addEventListener('input', () => {
+      wave.setVolume(Number(volume.value));
+    });
+
+    wave.on('ready', duration => {
+      el.querySelector('.duration').textContent =
+        formatTime(duration);
+    });
+
+    wave.on('timeupdate', time => {
+      el.querySelector('.current-time').textContent =
+        formatTime(time);
+    });
+
+    wave.on('play', () => {
+      players.forEach(other => {
+        if (other !== wave) other.pause();
+      });
+
+      button.innerHTML =
+        '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 4H10V20H7ZM14 4H17V20H14Z" fill="currentColor"/></svg>';
+      button.setAttribute('aria-label', 'Pause');
+    });
+
+    wave.on('pause', () => {
+      button.innerHTML =
+        '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 4L21 12L7 20Z" fill="currentColor"/></svg>';
+      button.setAttribute('aria-label', 'Play');
+    });
+  });
+</script>
+
+<style>
+  .audio-player {
+    padding: 20px 0;
+    color: #e6e6e6;
+    font-size: 12px;
+  }
+
+  .track-title {
+    margin-bottom: 12px;
+  }
+
+  .audio-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .audio-play {
+    background: none;
+    border: none;
+    color: #e6e6e6;
+    cursor: pointer;
+    padding: 4px;
+    flex-shrink: 0;
+  }
+
+  .audio-main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .audio-time {
+    display: flex;
+    justify-content: space-between;
+    color: #999999;
+    font-size: 10px;
+    margin-top: 6px;
+  }
+
+  .audio-volume {
+    width: 65px;
+    accent-color: #aaaaaa;
+    cursor: pointer;
+  }
+</style>

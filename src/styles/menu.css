@@ -1,0 +1,20 @@
+.menu a,
+.menu button,
+.menu .section-title {
+  color: #e6e6e6;
+  opacity: 0.5;
+  transition: opacity 300ms ease;
+}
+
+.menu:hover a,
+.menu:hover button,
+.menu:hover .section-title,
+.menu:focus-within a,
+.menu:focus-within button,
+.menu:focus-within .section-title,
+.menu a.active,
+.menu button.active,
+.menu button.selected {
+  color: #e6e6e6;
+  opacity: 1;
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/8dc277c9-1db0-4a4d-9ca9-871664cf285c?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "mosaic",
+    "width": 12,
+    "columns": [
+      [
+        "sobe-queda1.jpg"
+      ],
+      [
+        "sobe-queda2.jpg",
+        "sobe-queda3.jpg",
+        "sobe-queda4.jpg"
+      ]
+    ]
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "sobe-queda5.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "sobe-queda6.jpg",
+    "width": 6
+  }
+]

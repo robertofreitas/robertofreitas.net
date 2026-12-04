@@ -1,0 +1,5 @@
+In 2010, I began developing a series of oil paintings on rotating surfaces, exploring the possibilities of movement as a pictorial element. The introduction of speed transforms the perception of painting, giving rise to an image that vibrates in perpetual flight. The painting no longer fully offers itself to the gaze as an object, but begins to suggest a condition of subjecthood, concealed within an opacity that escapes our capacity for sensory apprehension.
+
+Since the beginning of this research, I have been exploring how this painting, concealed within its own opacity, can radiate an impression throughout the space, altering the perception of its surroundings. Its presence is not confined to the pictorial surface but also manifests itself at the edges of the visual field, like fleeting shapes emerging in peripheral vision.
+
+The title of the series refers to the first work in this group, produced in 2020, in which a target painted in primary colours rotates continuously, alternating speeds at random, sometimes slowly, sometimes rapidly, without ever coming to a stop.

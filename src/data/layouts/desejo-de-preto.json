@@ -1,0 +1,43 @@
+[
+  {
+    "type": "image",
+    "file": "IMG_1122.JPG",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "IMG_1125.JPG",
+    "width": 12
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "progressive-gallery",
+    "width": 12,
+    "initial": 2,
+    "step": 10,
+    "files": [
+      "IMG_1127.JPG",
+      "IMG_1132.JPG",
+      "IMG_1134.JPG",
+      "IMG_1146.JPG",
+      "IMG_1149.JPG",
+      "IMG_1153.JPG",
+      "IMG_1157.JPG",
+      "IMG_1159.JPG",
+      "IMG_1160.JPG",
+      "IMG_1168.JPG",
+      "IMG_1172.JPG",
+      "IMG_1183.JPG",
+      "IMG_1184.JPG",
+      "IMG_1190.JPG",
+      "IMG_1228.JPG",
+      "IMG_1235.JPG",
+      "IMG_1251.JPG",
+      "IMG_1252.JPG",
+      "IMG_1268.JPG"
+    ]
+  }
+]

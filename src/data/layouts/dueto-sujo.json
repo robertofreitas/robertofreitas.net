@@ -1,0 +1,31 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/d6f5931d-c612-4e90-824a-ca517f3971d7?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "dueto sujo radbull.jpeg",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "IMG_2285.JPG",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "IMG_2298.JPG",
+    "width": 4
+  },
+  {
+    "type": "image",
+    "file": "dueto sujo .jpg",
+    "width": 4
+  }
+]

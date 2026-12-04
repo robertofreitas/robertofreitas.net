@@ -1,0 +1,1 @@
+A little animated character runs for 6m, to complete the journey he, who is tiny, takes seven minutes and thirty seconds. This is the narrative of Trevelling, a machine that moves for seven and a half minutes projecting this character on this journey, when it reaches the end it closes and returns without projecting anything for another seven and a half minutes.

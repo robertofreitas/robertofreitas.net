@@ -1,0 +1,78 @@
+[
+  {
+    "id": "bicicleta",
+    "title": "Bicicleta",
+    "thumbnail": "bicicleta.png",
+    "order": 1,
+    "categories": [
+      "instalacao",
+      "audiovisual",
+      "desenho"
+    ],
+    "titleEn": "Bicycle"
+  },
+  {
+    "id": "cadernos-de-danca",
+    "title": "Cadernos de Dança",
+    "thumbnail": "cadernos-de-danca.jpg",
+    "order": 2,
+    "categories": [
+      "desenho"
+    ],
+    "titleEn": "Dance Notebooks"
+  },
+  {
+    "id": "jaca",
+    "title": "Jaca",
+    "thumbnail": "jaca.jpg",
+    "order": 12,
+    "categories": [
+      "audiovisual",
+      "instalacao"
+    ],
+    "titleEn": "Jaca"
+  },
+  {
+    "id": "maquina-2",
+    "title": "Máquina 2",
+    "thumbnail": "maquina-2.png",
+    "order": 13,
+    "categories": [
+      "audiovisual",
+      "instalacao"
+    ],
+    "titleEn": "Machine 2"
+  },
+  {
+    "id": "maquina",
+    "title": "Máquina",
+    "thumbnail": "maquina.jpg",
+    "order": 16,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ],
+    "titleEn": "Machine"
+  },
+  {
+    "id": "noia",
+    "title": "#nóia",
+    "thumbnail": "noia.jpg",
+    "order": 17,
+    "categories": [
+      "pintura"
+    ],
+    "titleEn": "#nóia"
+  },
+  {
+    "id": "sussurros",
+    "title": "Sussurros",
+    "thumbnail": "sussurros.jpg",
+    "order": 24,
+    "categories": [
+      "instalacao",
+      "audiovisual"
+    ],
+    "titleEn": "Whispers"
+  }
+]

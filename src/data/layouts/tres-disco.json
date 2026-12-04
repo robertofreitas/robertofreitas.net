@@ -1,0 +1,50 @@
+[
+  {
+    "type": "image",
+    "file": "tres-disco-1.jpg",
+    "width": 12
+  },
+  {
+    "type": "audio",
+    "file": "10-25.mp3",
+    "title": "10-25",
+    "width": 12
+  },
+  {
+    "type": "audio",
+    "file": "11-25.mp3",
+    "title": "11-25",
+    "width": 12
+  },
+  {
+    "type": "audio",
+    "file": "16-07.mp3",
+    "title": "16-07",
+    "width": 12
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "tres-disco-2.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "tres-disco-3.jpg",
+    "width": 6
+  },
+  {
+    "type": "centered-image",
+    "file": "tres-disco-4.jpg",
+    "percent": 50,
+    "width": 12
+  },
+  {
+    "type": "catalog",
+    "file": "catalogo.jpg",
+    "width": 12
+  }
+]

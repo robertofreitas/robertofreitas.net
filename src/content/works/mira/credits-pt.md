@@ -1,0 +1,1 @@
+Série de pinturas a óleo em movimento circular. 2020–2025.

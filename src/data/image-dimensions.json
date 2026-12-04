@@ -1,0 +1,590 @@
+{
+  "travelling/travelling1.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "travelling/travelling3.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "travelling/travelling2.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "travelling/travelling6.jpg": {
+    "width": 2100,
+    "height": 1500
+  },
+  "travelling/travelling5.jpg": {
+    "width": 2100,
+    "height": 1500
+  },
+  "travelling/travelling4.jpg": {
+    "width": 1031,
+    "height": 605
+  },
+  "oco/oco9.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco14.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco1.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco3.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco2.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco6.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco13.jpg": {
+    "width": 682,
+    "height": 1024
+  },
+  "oco/oco12.jpg": {
+    "width": 683,
+    "height": 1024
+  },
+  "oco/oco7.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco10.jpg": {
+    "width": 683,
+    "height": 1024
+  },
+  "oco/oco11.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "oco/oco4.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "canoa/canoa 5.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "canoa/canoa4.jpg": {
+    "width": 683,
+    "height": 1024
+  },
+  "canoa/canoa1.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "canoa/canoa3.jpg": {
+    "width": 683,
+    "height": 1024
+  },
+  "canoa/canoa2.jpg": {
+    "width": 683,
+    "height": 1024
+  },
+  "psithurism/psithurism1.jpg": {
+    "width": 1024,
+    "height": 683
+  },
+  "estudos-sobre-empatia/estudo-sobre-empatia.gif": {
+    "width": 1920,
+    "height": 1080
+  },
+  "estudos-sobre-empatia/estudo-sobre-empatia0.jpg": {
+    "width": 2182,
+    "height": 2807
+  },
+  "estudos-sobre-empatia/estudo-sobre-empatia1.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "dois-corpos/dois-corpos1-web1.jpg": {
+    "width": 1659,
+    "height": 1106
+  },
+  "dois-corpos/dois-corpos1-web2.jpg": {
+    "width": 1659,
+    "height": 1106
+  },
+  "dois-corpos/dois-corpos2-web1.jpg": {
+    "width": 927,
+    "height": 730
+  },
+  "dois-corpos/dois-corpos2-web2.jpg": {
+    "width": 1120,
+    "height": 699
+  },
+  "sobre-queda/sobe-queda1.jpg": {
+    "width": 992,
+    "height": 1882
+  },
+  "sobre-queda/sobe-queda2.jpg": {
+    "width": 992,
+    "height": 661
+  },
+  "sobre-queda/sobe-queda3.jpg": {
+    "width": 992,
+    "height": 661
+  },
+  "sobre-queda/sobe-queda4.jpg": {
+    "width": 992,
+    "height": 661
+  },
+  "sobre-queda/sobe-queda5.jpg": {
+    "width": 992,
+    "height": 661
+  },
+  "sobre-queda/sobe-queda6.jpg": {
+    "width": 992,
+    "height": 661
+  },
+  "como-desafinar-o-coro-dos-contentes/como-desafinar1.jpg": {
+    "width": 1190,
+    "height": 831
+  },
+  "como-desafinar-o-coro-dos-contentes/como-desafinar2.jpg": {
+    "width": 1190,
+    "height": 831
+  },
+  "como-desafinar-o-coro-dos-contentes/como-desafinar3.jpg": {
+    "width": 1190,
+    "height": 831
+  },
+  "como-desafinar-o-coro-dos-contentes/como-desafinar4.jpg": {
+    "width": 1190,
+    "height": 831
+  },
+  "tres/tres-vers1-1.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "tres/tres-vers1-2.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "tres/tres-vers1-3.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "tres/tres-vers1-4.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "tres/tres-vers1-5.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "tres/tres-vers1-6.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "tres/tres-vers1-8.jpg": {
+    "width": 752,
+    "height": 502
+  },
+  "tres/tres-vers1-9.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "tres/tres-vers0-1.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-2.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-3.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-4.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-5.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-6.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-7.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-8.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-9.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "tres/tres-vers0-10.jpg": {
+    "width": 800,
+    "height": 534
+  },
+  "cedro-vs-caxeta/cvrsc1.jpg": {
+    "width": 702,
+    "height": 1083
+  },
+  "cedro-vs-caxeta/cvrsc2.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "cedro-vs-caxeta/cvrsc3.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "cedro-vs-caxeta/cvrsc4.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "cedro-vs-caxeta/cvrsc5.jpg": {
+    "width": 685,
+    "height": 1086
+  },
+  "cilindro/cilindro-01.jpg": {
+    "width": 2100,
+    "height": 1500
+  },
+  "cilindro/cilindro-02.jpg": {
+    "width": 2100,
+    "height": 1500
+  },
+  "cilindro/desligado.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "cilindro/referencia-escala.jpg": {
+    "width": 1117,
+    "height": 829
+  },
+  "rotor/rotor01.jpg": {
+    "width": 1915,
+    "height": 1500
+  },
+  "rotor/rotor02.jpg": {
+    "width": 1915,
+    "height": 1500
+  },
+  "rotor/pintura-amarela.jpg": {
+    "width": 569,
+    "height": 850
+  },
+  "rotor/detalhe.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "rotor/detalhe2.jpg": {
+    "width": 1244,
+    "height": 829
+  },
+  "rotor/geral.jpg": {
+    "width": 1146,
+    "height": 829
+  },
+  "rotor/geral-desligado.jpg": {
+    "width": 904,
+    "height": 829
+  },
+  "tres-disco/tres-disco-1.jpg": {
+    "width": 2186,
+    "height": 1228
+  },
+  "tres-disco/tres-disco-2.jpg": {
+    "width": 2186,
+    "height": 1236
+  },
+  "tres-disco/tres-disco-3.jpg": {
+    "width": 2281,
+    "height": 1243
+  },
+  "tres-disco/tres-disco-4.jpg": {
+    "width": 1058,
+    "height": 1024
+  },
+  "tres-disco/catalogo.jpg": {
+    "width": 1984,
+    "height": 13890
+  },
+  "desejo-de-preto/IMG_1122.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1125.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1127.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1132.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1134.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1146.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1149.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1153.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1157.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1159.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1160.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1164.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1168.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1172.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1173.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1179.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1183.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1184.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1189.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1190.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1194.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1196.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1202.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1204.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1207.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1210.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1214.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1217.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1221.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1225.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1228.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1234.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1235.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1239.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1243.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1246.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1250.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1251.JPG": {
+    "width": 5184,
+    "height": 3456
+  },
+  "desejo-de-preto/IMG_1252.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1256.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1261.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1265.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "desejo-de-preto/IMG_1268.JPG": {
+    "width": 1134,
+    "height": 756
+  },
+  "eu-cachorro/IMG_6796.jpg": {
+    "width": 3024,
+    "height": 4032
+  },
+  "eu-cachorro/IMG_6798.jpg": {
+    "width": 3024,
+    "height": 4032
+  },
+  "eu-cachorro/IMG_6802.jpg": {
+    "width": 3024,
+    "height": 4032
+  },
+  "eu-cachorro/IMG_6804.jpg": {
+    "width": 3024,
+    "height": 4032
+  },
+  "mira/web/mira1_1.jpeg": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira1_2.jpeg": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira1_3.jpeg": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira2_1.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira2_2.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira2_3.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira3_1.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira3_2.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira3_3.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira4_1.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira4_2.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "mira/web/mira4_3.png": {
+    "width": 1440,
+    "height": 1080
+  },
+  "dueto-sujo/IMG_2285.JPG": {
+    "width": 1620,
+    "height": 1080
+  },
+  "dueto-sujo/IMG_2298.JPG": {
+    "width": 1620,
+    "height": 1080
+  },
+  "dueto-sujo/dueto sujo .jpg": {
+    "width": 1506,
+    "height": 1080
+  },
+  "dueto-sujo/dueto sujo radbull.jpeg": {
+    "width": 2592,
+    "height": 1936
+  },
+  "maquina-orquestra/material outro/desenho máquina juntos.jpg": {
+    "width": 5047,
+    "height": 821
+  },
+  "maquina-orquestra/concervatorio mineiro_2014 /IMG_0616.jpg": {
+    "width": 2188,
+    "height": 1459
+  },
+  "maquina-orquestra/pivo São Paulo_2015 /MaqOrq_Pivo_ (1 of 5).jpg": {
+    "width": 1600,
+    "height": 1200
+  },
+  "maquina-orquestra/teatro da reitoria ufmg_2014/foto comparini tocando.jpg": {
+    "width": 1702,
+    "height": 1132
+  }
+}

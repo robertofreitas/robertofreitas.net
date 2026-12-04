@@ -1,0 +1,1 @@
+Uma personagem em desenho animado corre por 6m, para completar o percurso ela, que é minúscula, leva sete minutos e trinta segundos. Essa é a narrativa do Trevelling, uma máquina que se desloca por sete minutos e meio projetando essa personagem nessa jornada, quando chega no final ela se fecha e retorna sem projetar nada por mais sete minutos e meio.

@@ -1,5 +1,6 @@
 ---
 import "@fontsource/roboto/400.css";
+import "../styles/menu.css";
 import works from "../data/works.json";
 
 const sortedWorks = [...works].sort((a, b) => a.order - b.order);
@@ -19,6 +20,7 @@ const categories = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Roberto Freitas</title>
     <meta name="description" content="Portfólio de Roberto Freitas" />
+  <script is:inline defer src="/scripts/language.js"></script>
   </head>
 
   <body>
@@ -26,23 +28,28 @@ const categories = [
       <a class="brand" href="/">Roberto Freitas</a>
       <nav class="top-links">
         <a href="/cv/">CV</a>
-        <a href="/contact/">Contact</a>
-        <a href="/">PT / EN</a>
+        <a href="/contact/" data-i18n="contact">Contato</a>
+        <div class="language-switch">
+          <button type="button" data-language="pt" aria-pressed="true">PT</button>
+          <span>/</span>
+          <button type="button" data-language="en" aria-pressed="false">EN</button>
+        </div>
       </nav>
     </header>
 
     <aside class="menu">
       <div class="menu-section">
-        <div class="section-title">Trabalhos</div>
+        <a href="/" class="section-title index-link" data-i18n="works">Trabalhos</a>
         <nav class="work-list">
           {sortedWorks.map((work) => (
-            <a href={`/works/#${work.id}`} title={work.title}>{work.title}</a>
+            <a href={`/works/#${work.id}`} title={work.title} data-title-pt={work.title} data-title-en={work.titleEn || work.title}><span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span></a>
           ))}
         </nav>
       </div>
 
       <div class="menu-section categories">
-        <div class="section-title">Categorias</div>
+        <div class="section-title" data-i18n="categories">Categorias</div>
+        <button class="all-works" id="all-works" data-i18n="all">Todos</button>
 
         {categories.map((category) => {
           const categoryWorks = sortedWorks.filter((work) =>
@@ -58,12 +65,12 @@ const categories = [
                 aria-expanded="false"
               >
                 
-                {category.title}
+                <span data-i18n={category.id}>{category.title}</span>
               </button>
 
               <nav class="category-list" id={`panel-${category.id}`} hidden>
                 {categoryWorks.map((work) => (
-                  <a href={`/works/#${work.id}`} title={work.title}>{work.title}</a>
+                  <a href={`/works/#${work.id}`} title={work.title} data-title-pt={work.title} data-title-en={work.titleEn || work.title}><span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span></a>
                 ))}
               </nav>
             </div>
@@ -80,11 +87,11 @@ const categories = [
             href={`/works/#${work.id}`}
             data-work-card
             data-categories={work.categories.join(" ")}
-            aria-label={work.title}
+            aria-label={work.title} data-aria-label-pt={work.title} data-aria-label-en={work.titleEn || work.title}
           >
             <img
               src={`/images/thumbnails/${encodeURI(work.thumbnail)}`}
-              alt={work.title}
+              alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
               loading="eager"
             />
           </a>
@@ -136,9 +143,9 @@ const categories = [
 
         if (header) {
           if (currentScroll < 10 || currentScroll < lastScroll) {
-            header.classList.remove("header-hidden");
+            
           } else if (currentScroll > lastScroll) {
-            header.classList.add("header-hidden");
+            
           }
         }
 
@@ -186,9 +193,7 @@ const categories = [
         transition: transform 220ms ease;
       }
 
-      .header-hidden {
-        transform: translateY(-100%);
-      }
+
 
       .brand,
       .top-links a {
@@ -231,8 +236,6 @@ const categories = [
         padding: 1px 0;
       }
 
-      .work-list a:hover,
-      .category-list a:hover,
       .top-links a:hover,
       .brand:hover {
         color: #fff;
@@ -358,6 +361,281 @@ const categories = [
         min-width: 0;
         width: 100%;
       }
-    </style>
-  </body>
+    
+      .all-works {
+        display: block;
+        border: 0;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        padding: 2px 0;
+        cursor: pointer;
+      }
+
+      .work[hidden] {
+        display: none;
+      }
+
+      .all-works.selected {
+        color: #fff;
+        opacity: 1;
+      }
+    
+      .menu a,
+      .menu button,
+      .menu .section-title {
+        color: #e6e6e6;
+        opacity: 0.5;
+        transition: opacity 300ms ease;
+      }
+
+      .menu:hover a,
+      .menu:hover button,
+      .menu:hover .section-title,
+      .menu:focus-within a,
+      .menu:focus-within button,
+      .menu:focus-within .section-title,
+      .menu a.active,
+      .menu button.active,
+      .menu button.selected {
+        color: #e6e6e6;
+        opacity: 1;
+      }
+    
+      .language-switch {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .language-switch button {
+        border: 0;
+        padding: 0;
+        background: transparent;
+        color: #e6e6e6;
+        font: inherit;
+        cursor: pointer;
+        opacity: 0.5;
+        transition: opacity 300ms ease;
+      }
+
+      .language-switch button[aria-pressed="true"],
+      .language-switch button:hover {
+        opacity: 1;
+      }
+
+      .language-switch span {
+        opacity: 0.5;
+      }
+
+      :global([data-content-language][hidden]) {
+        display: none !important;
+      }
+    
+
+.index-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.index-link:hover {
+  color: #ffffff;
+}
+
+
+
+
+
+
+
+.header,
+.header.header-hidden,
+
+
+      .header {
+        position: fixed;
+        top: 0;
+        background: #000000 !important;
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .header .brand,
+      .header .top-links a {
+        opacity: 1 !important;
+      }
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: #000000;
+  z-index: 20;
+  pointer-events: none;
+}
+
+body {
+  padding-bottom: 40px;
+}
+</style>
+  
+    <script>
+      const isIndex = location.pathname === "/";
+      const categoryButtons =
+        document.querySelectorAll<HTMLButtonElement>(
+          "[data-filter], [data-category]"
+        );
+
+      const allButton = document.getElementById("all-works");
+      let selected = "";
+
+      function applyCategory(category: string) {
+        selected = category;
+
+        const url = new URL(location.href);
+
+        if (category) {
+          url.searchParams.set("categoria", category);
+        } else {
+          url.searchParams.delete("categoria");
+        }
+
+        history.replaceState(null, "", url);
+
+        categoryButtons.forEach(button => {
+          const id = button.dataset.filter ||
+                     button.dataset.category;
+
+          const active = id === category;
+          button.setAttribute("aria-expanded", String(active));
+          button.classList.toggle("active", active);
+
+          const panel = document.getElementById(`panel-${id}`);
+          if (panel) panel.hidden = !active;
+        });
+
+        document.querySelectorAll<HTMLElement>(
+          "[data-work-card], article.work"
+        ).forEach(item => {
+          const cats = (item.dataset.categories || "").split(" ");
+          item.hidden = Boolean(category && !cats.includes(category));
+        });
+
+        allButton?.classList.toggle("selected", !category);
+
+        document.querySelectorAll<HTMLAnchorElement>(
+          ".menu a, .thumbnail, .return-button"
+        ).forEach(link => {
+          const target = new URL(link.href);
+
+          if (target.origin !== location.origin) return;
+
+          if (category) {
+            target.searchParams.set("categoria", category);
+          } else {
+            target.searchParams.delete("categoria");
+          }
+
+          link.href = target.pathname + target.search + target.hash;
+        });
+      }
+
+      categoryButtons.forEach(button => {
+        button.addEventListener("click", event => {
+          event.stopImmediatePropagation();
+
+          const id = button.dataset.filter ||
+                     button.dataset.category || "";
+
+          applyCategory(selected === id ? "" : id);
+
+          if (!isIndex) {
+            const first = document.querySelector<HTMLElement>(
+              "article.work:not([hidden])"
+            );
+
+            if (first) {
+              history.replaceState(
+                null, "", location.pathname +
+                location.search + "#" + first.id
+              );
+              first.scrollIntoView();
+            }
+          } else {
+            window.scrollTo(0, 0);
+          }
+        }, true);
+      });
+
+      allButton?.addEventListener("click", () => {
+        applyCategory("");
+        window.scrollTo(0, 0);
+      });
+
+
+      document.querySelectorAll<HTMLAnchorElement>(
+        ".work-list a"
+      ).forEach(link => {
+        link.addEventListener("click", event => {
+          if (!selected) return;
+
+          const target = new URL(link.href);
+          const id = decodeURIComponent(target.hash.slice(1));
+
+          const items = document.querySelectorAll<HTMLElement>(
+            "[data-work-card], article.work"
+          );
+
+          const work = [...items].find(item => {
+            if (item.id === id) return true;
+
+            if (item instanceof HTMLAnchorElement) {
+              return decodeURIComponent(
+                new URL(item.href).hash.slice(1)
+              ) === id;
+            }
+
+            return false;
+          });
+
+          if (!work) return;
+
+          const cats = (work.dataset.categories || "").split(" ");
+
+          if (!cats.includes(selected)) {
+            event.preventDefault();
+
+            applyCategory("");
+
+            target.searchParams.delete("categoria");
+
+            if (isIndex) {
+              location.href = target.href;
+            } else {
+              history.pushState(null, "", target);
+              document.getElementById(id)?.scrollIntoView();
+            }
+          }
+        });
+      });
+
+      applyCategory(
+        new URLSearchParams(location.search).get("categoria") || ""
+      );
+
+      if (location.hash) {
+        requestAnimationFrame(() => {
+          document.getElementById(
+            decodeURIComponent(location.hash.slice(1))
+          )?.scrollIntoView();
+        });
+      }
+    </script>
+    <footer class="bottom-bar" aria-hidden="true"></footer>
+</body>
 </html>

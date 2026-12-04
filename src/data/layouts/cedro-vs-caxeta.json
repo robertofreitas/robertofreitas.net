@@ -1,0 +1,28 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/19c26e83-e24f-4363-a81c-67388706d7c6?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "mosaic",
+    "width": 12,
+    "columns": [
+      [
+        "cvrsc1.jpg"
+      ],
+      [
+        "cvrsc2.jpg",
+        "cvrsc3.jpg",
+        "cvrsc4.jpg"
+      ],
+      [
+        "cvrsc5.jpg"
+      ]
+    ]
+  },
+  {
+    "type": "text",
+    "width": 12
+  }
+]

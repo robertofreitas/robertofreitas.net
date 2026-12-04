@@ -1,0 +1,142 @@
+---
+import "@fontsource/roboto/400.css";
+import IndexLink from "./IndexLink.astro";
+
+const { title, current } = Astro.props;
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} — Roberto Freitas</title>
+    <script is:inline defer src="/scripts/language.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="/">Roberto Freitas</a>
+      <nav class="top-links">
+        <a href="/cv/" aria-current={current === "cv" ? "page" : undefined}>CV</a>
+        <a href="/contact/" aria-current={current === "contact" ? "page" : undefined} data-i18n="contact">Contato</a>
+        <div class="language-switch">
+          <button type="button" lang="pt-BR" data-language="pt" aria-pressed="true">PT</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+    <IndexLink />
+    <footer aria-hidden="true"></footer>
+  </body>
+</html>
+
+<style>
+  html {
+    background: #000;
+    color: #e6e6e6;
+    font: 13px/1.6 Roboto, Arial, sans-serif;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  header,
+  footer {
+    position: fixed;
+    z-index: 20;
+    inset-inline: 0;
+    height: 40px;
+    background: #000;
+  }
+
+  header {
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+  }
+
+  footer {
+    bottom: 0;
+    pointer-events: none;
+  }
+
+  header a {
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .top-links,
+  .language-switch {
+    display: flex;
+    align-items: center;
+  }
+
+  .top-links {
+    gap: 20px;
+  }
+
+  .language-switch {
+    gap: 5px;
+  }
+
+  .language-switch button {
+    border: 0;
+    padding: 0;
+    color: inherit;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+    opacity: 0.5;
+  }
+
+  .language-switch span {
+    opacity: 0.5;
+  }
+
+  .language-switch button[aria-pressed="true"],
+  .language-switch button:hover,
+  .language-switch button:focus-visible {
+    opacity: 1;
+  }
+
+  main {
+    width: 70vw;
+    max-width: 760px;
+    margin-inline: auto;
+    padding-block: 72px 80px;
+  }
+
+  .cv-text :global(h2),
+  .cv-text :global(h3) {
+    font-weight: normal;
+  }
+
+  .cv-text :global(h2) {
+    font-size: 14px;
+  }
+
+  @media (max-width: 600px) {
+    header {
+      font-size: 11px;
+    }
+
+    .top-links {
+      gap: 12px;
+    }
+
+    main {
+      width: auto;
+      margin-inline: 20px;
+      padding-top: 60px;
+    }
+  }
+</style>

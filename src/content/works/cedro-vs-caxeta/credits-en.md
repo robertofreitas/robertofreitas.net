@@ -1,0 +1,1 @@
+Kinetic sculpture, cedar and caxeta wood, electromechanical mechanisms and electronic components.

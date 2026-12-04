@@ -1,0 +1,26 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/d1e709a3-9d7a-4f1d-a189-e82cb34c6394?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "estudo-sobre-empatia.gif",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "estudo-sobre-empatia0.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "estudo-sobre-empatia1.jpg",
+    "width": 12
+  },
+  {
+    "type": "text",
+    "width": 12
+  }
+]

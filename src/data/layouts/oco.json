@@ -1,0 +1,66 @@
+[
+  {
+    "type": "video",
+    "width": 12,
+    "url": "https://player.mediadelivery.net/embed/807618/df37c30a-cfbc-424d-90b0-b9510e8a2ca6?autoplay=false&loop=false&muted=true&preload=false&responsive=true"
+  },
+  {
+    "type": "image",
+    "file": "oco1.jpg",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "oco2.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "oco3.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "oco4.jpg",
+    "width": 12
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "oco6.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "oco7.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "oco9.jpg",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "oco10.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "oco11.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "oco12.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "oco14.jpg",
+    "width": 6
+  }
+]

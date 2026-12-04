@@ -1,0 +1,7 @@
+I called the body of paintings I produced between 2016 and 2018 *Desire for Black*, presented in the exhibition *Desire for Black or How to Detune the Chorus of the Contented* (Dotart, 2018). It was my first exhibition of paintings. Although painting had always been part of my artistic practice, until then it had occupied an intermediate place in my working processes.
+
+The period in which these paintings were produced coincided with the beginning of the institutional crisis that led to the rise of the far right in Brazil. What drew me to painting, however, was the birth of my daughter and the death of my partner, the artist Raquel Schembri.
+
+Unable to continue working in my studio, I devoted myself to painting in the early hours of the morning and during the brief periods of sleep of my newborn daughter, who needed my full presence. As much as I try to keep my private life out of the discourse surrounding my work, I recognise that one of the many ways of thinking about the relationship between art and life is to acknowledge the impossibility of separating them.
+
+Over the course of those two years, the series gradually transformed. The early paintings, marked by architectural forms and landscapes, gave way to more complex compositions, large nocturnal landscapes and explosions. Black gradually gained substance without the colours ceasing to exist.

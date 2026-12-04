@@ -1,0 +1,5 @@
+*Dirty Duet* is a sound installation in which a monochord and a cymbal are brought into relation through automated mechanisms. An algorithm randomly determines the actions of the two instruments, producing music that never repeats itself.
+
+Through this elementary instrumental structure, I explore the boundaries between harmony and dissonance, regularity and instability. The precision of the mechanisms coexists with the unpredictability of the sonic relationships that emerge between the instruments.
+
+The music oscillates between fleeting melodic and rhythmic convergences, divergences and collisions. I am interested in this unstable condition of composition, in which the relationships between sounds dissolve and reconstitute themselves at every moment, bringing the very notion of a duet into question.

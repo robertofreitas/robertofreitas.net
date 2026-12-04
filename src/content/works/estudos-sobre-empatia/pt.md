@@ -1,0 +1,3 @@
+O trabalho integra uma série de experimentações que buscam instaurar relações de empatia entre objetos e pinturas. Colocados lado a lado, um dispositivo mecânico de animação e uma pintura a óleo passam a constituir um campo de relações entre duas estruturas aparentemente independentes.
+
+O que a princípio não teria qualquer relação começa, pouco a pouco, a se fazer imprescindível ao outro. Interessa aqui investigar como a presença de um corpo pode transformar os modos de perceber outro, e como, na construção dessa relação, cada um passa a carregar algo da existência do outro.

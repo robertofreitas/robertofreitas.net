@@ -1,0 +1,3 @@
+The series originated in the process of creating painted animations for the projection machines. Initially conceived as source material for these devices, the paintings gradually acquired autonomy as I began experimenting with projecting the animations directly onto the canvases from which they originated. This research developed into an extensive series of works, of which Pass and Jump, produced in 2012, is one example.
+
+The superimposition of these two images, one still and the other in motion, establishes a relationship between different temporalities of painting. The painted surface also becomes a projection surface, allowing the materiality of painting and the fleeting nature of the projected image to coexist.

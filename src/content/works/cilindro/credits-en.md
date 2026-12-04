@@ -1,0 +1,1 @@
+Wood, optical animation system, electromechanical mechanisms, electronic components and presence sensor.

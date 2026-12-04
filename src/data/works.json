@@ -1,25 +1,5 @@
 [
   {
-    "id": "bicicleta",
-    "title": "Bicicleta",
-    "thumbnail": "bicicleta.png",
-    "order": 1,
-    "categories": [
-      "instalacao",
-      "audiovisual",
-      "desenho"
-    ]
-  },
-  {
-    "id": "cadernos-de-danca",
-    "title": "Cadernos de Dança",
-    "thumbnail": "cadernos-de-danca.jpg",
-    "order": 2,
-    "categories": [
-      "desenho"
-    ]
-  },
-  {
     "id": "canoa",
     "title": "Canoa",
     "thumbnail": "canoa.jpg",
@@ -27,7 +7,9 @@
     "categories": [
       "instalacao",
       "musica"
-    ]
+    ],
+    "year": "2025–2026",
+    "titleEn": "Canoe"
   },
   {
     "id": "cedro-vs-caxeta",
@@ -36,7 +18,9 @@
     "order": 4,
     "categories": [
       "instalacao"
-    ]
+    ],
+    "titleEn": "Cedro vs. Caxeta",
+    "year": "2015"
   },
   {
     "id": "cilindro",
@@ -46,7 +30,9 @@
     "categories": [
       "instalacao",
       "audiovisual"
-    ]
+    ],
+    "titleEn": "Cylinder",
+    "year": "2013"
   },
   {
     "id": "como-desafinar-o-coro-dos-contentes",
@@ -56,7 +42,9 @@
     "categories": [
       "instalacao",
       "musica"
-    ]
+    ],
+    "titleEn": "How to Detune the Chorus of the Contented",
+    "year": 2018
   },
   {
     "id": "desejo-de-preto",
@@ -65,7 +53,8 @@
     "order": 7,
     "categories": [
       "pintura"
-    ]
+    ],
+    "titleEn": "Desire for Black"
   },
   {
     "id": "dois-corpos",
@@ -74,7 +63,8 @@
     "order": 8,
     "categories": [
       "instalacao"
-    ]
+    ],
+    "titleEn": "Two Bodies"
   },
   {
     "id": "dueto-sujo",
@@ -84,7 +74,8 @@
     "categories": [
       "musica",
       "instalacao"
-    ]
+    ],
+    "titleEn": "Dirty Duet"
   },
   {
     "id": "estudos-sobre-empatia",
@@ -94,37 +85,20 @@
     "categories": [
       "pintura",
       "instalacao"
-    ]
+    ],
+    "titleEn": "Studies on Empathy",
+    "year": 2017
   },
   {
     "id": "eu-cachorro",
-    "title": "Eu, Cachorro",
+    "title": "Eu Cachorro",
     "thumbnail": "eu-cachorro.jpg",
     "order": 11,
     "categories": [
       "audiovisual",
       "pintura"
-    ]
-  },
-  {
-    "id": "jaca",
-    "title": "Jaca",
-    "thumbnail": "jaca.jpg",
-    "order": 12,
-    "categories": [
-      "audiovisual",
-      "instalacao"
-    ]
-  },
-  {
-    "id": "maquina-2",
-    "title": "Máquina 2",
-    "thumbnail": "maquina-2.png",
-    "order": 13,
-    "categories": [
-      "audiovisual",
-      "instalacao"
-    ]
+    ],
+    "titleEn": "I Dog"
   },
   {
     "id": "mira",
@@ -135,7 +109,8 @@
       "audiovisual",
       "pintura",
       "instalacao"
-    ]
+    ],
+    "titleEn": "Mira"
   },
   {
     "id": "maquina-orquestra",
@@ -146,26 +121,8 @@
       "instalacao",
       "musica",
       "audiovisual"
-    ]
-  },
-  {
-    "id": "maquina",
-    "title": "Máquina",
-    "thumbnail": "maquina.jpg",
-    "order": 16,
-    "categories": [
-      "instalacao",
-      "audiovisual"
-    ]
-  },
-  {
-    "id": "noia",
-    "title": "#nóia",
-    "thumbnail": "noia.jpg",
-    "order": 17,
-    "categories": [
-      "pintura"
-    ]
+    ],
+    "titleEn": "Orchestra Machine"
   },
   {
     "id": "oco",
@@ -174,7 +131,8 @@
     "order": 18,
     "categories": [
       "instalacao"
-    ]
+    ],
+    "titleEn": "Oco (Hollow)"
   },
   {
     "id": "pintura-e-projecao",
@@ -184,7 +142,8 @@
     "categories": [
       "pintura",
       "audiovisual"
-    ]
+    ],
+    "titleEn": "Painting and Projection"
   },
   {
     "id": "psithurism",
@@ -195,7 +154,8 @@
       "audiovisual",
       "pintura",
       "instalacao"
-    ]
+    ],
+    "titleEn": "Psithurism"
   },
   {
     "id": "rotor",
@@ -205,37 +165,33 @@
     "categories": [
       "instalacao",
       "audiovisual"
-    ]
+    ],
+    "titleEn": "Rotor",
+    "year": "2013"
   },
   {
     "id": "sobre-queda",
-    "title": "Sobre Queda",
+    "title": "Sobre Queda ou Desejo de Flutuação",
     "thumbnail": "sobre-queda.jpg",
     "order": 22,
     "categories": [
       "instalacao",
       "audiovisual"
-    ]
+    ],
+    "titleEn": "On Falling or the Desire to Float",
+    "year": 2014
   },
   {
-    "id": "sonico",
-    "title": "Sônico",
-    "thumbnail": "sonico.jpg",
+    "id": "sonar",
+    "title": "Sonar",
+    "thumbnail": "sonar.jpg",
     "order": 23,
     "categories": [
       "instalacao",
       "musica"
-    ]
-  },
-  {
-    "id": "sussurros",
-    "title": "Sussurros",
-    "thumbnail": "sussurros.jpg",
-    "order": 24,
-    "categories": [
-      "instalacao",
-      "audiovisual"
-    ]
+    ],
+    "titleEn": "Sonar",
+    "year": 2016
   },
   {
     "id": "travelling",
@@ -245,16 +201,19 @@
     "categories": [
       "instalacao",
       "audiovisual"
-    ]
+    ],
+    "year": 2013,
+    "titleEn": "Travelling"
   },
   {
     "id": "tres-disco",
-    "title": "Três Disco",
+    "title": "Três (gravação)",
     "thumbnail": "tres-disco.jpg",
     "order": 26,
     "categories": [
       "musica"
-    ]
+    ],
+    "titleEn": "Três (recording)"
   },
   {
     "id": "tres",
@@ -265,6 +224,8 @@
       "instalacao",
       "musica",
       "audiovisual"
-    ]
+    ],
+    "titleEn": "Três",
+    "year": "2011–2016"
   }
 ]
