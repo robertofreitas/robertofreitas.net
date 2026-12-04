@@ -120,14 +120,27 @@ const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCredit
       data-gallery-reveal={isHiddenUntilGalleryExpansion(rowIndex) ? "" : undefined}
       style={`grid-template-columns: ${row.images.map(image => `${image.ratio}fr`).join(" ")}`}
     >
-      {row.images.map(image => (
+      {row.images.map((image, imageIndex) => {
+        const filterId = image.whiteBalance ? `${work.id}-white-balance-${rowIndex}-${imageIndex}` : undefined;
+        return (
         
       <div class="captioned-image">
+        {filterId && (
+          <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+            <filter id={filterId} color-interpolation-filters="sRGB">
+              <feColorMatrix values={`${image.whiteBalance[0]} 0 0 0 0
+                0 ${image.whiteBalance[1]} 0 0 0
+                0 0 ${image.whiteBalance[2]} 0 0
+                0 0 0 1 0`} />
+            </filter>
+          </svg>
+        )}
         <img
           src={`/works/${work.id}/${image.file}`}
           alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
           width={image.size?.width}
           height={image.size?.height}
+          style={filterId ? { filter: `url(#${filterId})` } : undefined}
           loading="lazy"
         />
         {captions[`${work.id}/${image.file}`] && (
@@ -142,7 +155,8 @@ const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCredit
         )}
       </div>
     
-      ))}
+        );
+      })}
     </div>
   ) : row.block.type !== "text" || TextContent ? (
     [row.block].map(block => (

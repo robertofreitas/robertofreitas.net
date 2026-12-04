@@ -7,6 +7,7 @@
   {
     "type": "image",
     "file": "estudo-sobre-empatia.webp",
+    "whiteBalance": [0.94, 0.97, 1.2],
     "width": 6
   },
   {
