@@ -3,6 +3,7 @@
     "id": "canoa",
     "title": "Canoa",
     "thumbnail": "canoa.jpg",
+    "thumbnailWeb": "web/canoa.webp",
     "order": 3,
     "categories": [
       "instalacao",
@@ -15,6 +16,7 @@
     "id": "cedro-vs-caxeta",
     "title": "Cedro vs. Caxeta",
     "thumbnail": "cedro-vs-caxeta.jpg",
+    "thumbnailWeb": "web/cedro-vs-caxeta.webp",
     "order": 4,
     "categories": [
       "instalacao"
@@ -26,6 +28,7 @@
     "id": "cilindro",
     "title": "Cilindro",
     "thumbnail": "cilindro.jpg",
+    "thumbnailWeb": "web/cilindro.webp",
     "order": 5,
     "categories": [
       "instalacao",
@@ -38,6 +41,7 @@
     "id": "como-desafinar-o-coro-dos-contentes",
     "title": "Como Desafinar o Coro dos Contentes",
     "thumbnail": "como-desafinar-o-coro-dos-contentes.jpg",
+    "thumbnailWeb": "web/como-desafinar-o-coro-dos-contentes.webp",
     "order": 6,
     "categories": [
       "instalacao",
@@ -50,6 +54,7 @@
     "id": "desejo-de-preto",
     "title": "Desejo de Preto",
     "thumbnail": "desejo-de-preto.jpg",
+    "thumbnailWeb": "web/desejo-de-preto.webp",
     "order": 7,
     "categories": [
       "pintura"
@@ -60,6 +65,7 @@
     "id": "dois-corpos",
     "title": "Dois Corpos",
     "thumbnail": "dois-corpos.jpg",
+    "thumbnailWeb": "web/dois-corpos.webp",
     "order": 8,
     "categories": [
       "instalacao"
@@ -70,6 +76,7 @@
     "id": "dueto-sujo",
     "title": "Dueto Sujo",
     "thumbnail": "dueto-sujo.jpg",
+    "thumbnailWeb": "web/dueto-sujo.webp",
     "order": 9,
     "categories": [
       "musica",
@@ -81,6 +88,7 @@
     "id": "estudos-sobre-empatia",
     "title": "Estudos sobre Empatia",
     "thumbnail": "estudos-sobre-empatia.jpg",
+    "thumbnailWeb": "web/estudos-sobre-empatia.webp",
     "order": 10,
     "categories": [
       "pintura",
@@ -93,6 +101,7 @@
     "id": "eu-cachorro",
     "title": "Eu Cachorro",
     "thumbnail": "eu-cachorro.jpg",
+    "thumbnailWeb": "web/eu-cachorro.webp",
     "order": 11,
     "categories": [
       "audiovisual",
@@ -104,6 +113,7 @@
     "id": "mira",
     "title": "Mira",
     "thumbnail": "mira.png",
+    "thumbnailWeb": "web/mira.webp",
     "order": 14,
     "categories": [
       "audiovisual",
@@ -116,6 +126,7 @@
     "id": "maquina-orquestra",
     "title": "Máquina Orquestra",
     "thumbnail": "maquina-orquestra.jpg",
+    "thumbnailWeb": "web/maquina-orquestra.webp",
     "order": 15,
     "categories": [
       "instalacao",
@@ -128,6 +139,7 @@
     "id": "oco",
     "title": "Oco",
     "thumbnail": "oco.jpg",
+    "thumbnailWeb": "web/oco.webp",
     "order": 18,
     "categories": [
       "instalacao"
@@ -138,6 +150,7 @@
     "id": "pintura-e-projecao",
     "title": "Pintura e Projeção",
     "thumbnail": "pintura-e-projecao.jpg",
+    "thumbnailWeb": "web/pintura-e-projecao.webp",
     "order": 19,
     "categories": [
       "pintura",
@@ -149,6 +162,7 @@
     "id": "psithurism",
     "title": "Psithurism",
     "thumbnail": "psithurism.jpg",
+    "thumbnailWeb": "web/psithurism.webp",
     "order": 20,
     "categories": [
       "audiovisual",
@@ -161,6 +175,7 @@
     "id": "rotor",
     "title": "Rotor",
     "thumbnail": "rotor.jpg",
+    "thumbnailWeb": "web/rotor.webp",
     "order": 21,
     "categories": [
       "instalacao",
@@ -173,6 +188,7 @@
     "id": "sobre-queda",
     "title": "Sobre Queda ou Desejo de Flutuação",
     "thumbnail": "sobre-queda.jpg",
+    "thumbnailWeb": "web/sobre-queda.webp",
     "order": 22,
     "categories": [
       "instalacao",
@@ -185,6 +201,7 @@
     "id": "sonar",
     "title": "Sonar",
     "thumbnail": "sonar.jpg",
+    "thumbnailWeb": "web/sonar.webp",
     "order": 23,
     "categories": [
       "instalacao",
@@ -197,6 +214,7 @@
     "id": "travelling",
     "title": "Travelling",
     "thumbnail": "travelling.jpg",
+    "thumbnailWeb": "web/travelling.webp",
     "order": 25,
     "categories": [
       "instalacao",
@@ -209,6 +227,7 @@
     "id": "tres-disco",
     "title": "Três (gravação)",
     "thumbnail": "tres-disco.jpg",
+    "thumbnailWeb": "web/tres-disco.webp",
     "order": 26,
     "categories": [
       "musica"
@@ -219,6 +238,7 @@
     "id": "tres",
     "title": "Três",
     "thumbnail": "tres.jpg",
+    "thumbnailWeb": "web/tres.webp",
     "order": 27,
     "categories": [
       "instalacao",

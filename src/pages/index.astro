@@ -90,7 +90,7 @@ const categories = [
             aria-label={work.title} data-aria-label-pt={work.title} data-aria-label-en={work.titleEn || work.title}
           >
             <img
-              src={`/images/thumbnails/${encodeURI(work.thumbnail)}`}
+              src={`/images/thumbnails/${encodeURI(work.thumbnailWeb || work.thumbnail)}`}
               alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
               loading="eager"
             />

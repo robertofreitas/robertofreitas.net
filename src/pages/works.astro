@@ -121,7 +121,7 @@ const categories = [
             />
           ) : (
             <img
-              src={`/images/thumbnails/${encodeURI(work.thumbnail)}`}
+              src={`/images/thumbnails/${encodeURI(work.thumbnailWeb || work.thumbnail)}`}
               alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
               width="800"
               height="800"
