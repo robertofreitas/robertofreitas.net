@@ -95,13 +95,9 @@
     "width": 1024,
     "height": 683
   },
-  "estudos-sobre-empatia/estudo-sobre-empatia.gif": {
-    "width": 1920,
-    "height": 1080
-  },
   "estudos-sobre-empatia/estudo-sobre-empatia0.jpg": {
-    "width": 2182,
-    "height": 2807
+    "width": 1990,
+    "height": 2560
   },
   "estudos-sobre-empatia/estudo-sobre-empatia1.jpg": {
     "width": 1244,
@@ -568,12 +564,12 @@
     "height": 1080
   },
   "dueto-sujo/dueto sujo radbull.jpeg": {
-    "width": 2592,
-    "height": 1936
+    "width": 2560,
+    "height": 1912
   },
   "maquina-orquestra/material outro/desenho máquina juntos.jpg": {
-    "width": 5047,
-    "height": 821
+    "width": 2560,
+    "height": 416
   },
   "maquina-orquestra/concervatorio mineiro_2014 /IMG_0616.jpg": {
     "width": 2188,
@@ -586,5 +582,9 @@
   "maquina-orquestra/teatro da reitoria ufmg_2014/foto comparini tocando.jpg": {
     "width": 1702,
     "height": 1132
+  },
+  "estudos-sobre-empatia/estudo-sobre-empatia.webp": {
+    "width": 1920,
+    "height": 1080
   }
 }
