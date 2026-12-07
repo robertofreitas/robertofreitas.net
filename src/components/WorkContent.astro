@@ -784,14 +784,20 @@ const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCredit
 }
 
 :global(#galaxia) .work-content {
-  --image-row-columns: repeat(2, minmax(0, 1fr));
+  --image-row-columns: repeat(2, minmax(0, 50%));
   gap: 0;
+}
+
+:global(#galaxia) .image-row,
+:global(#galaxia) .progressive-gallery {
+  column-gap: 6%;
+  justify-content: center;
 }
 
 :global(#galaxia) .progressive-gallery {
   display: grid;
   grid-template-columns: var(--image-row-columns);
-  gap: 0 3px;
+  row-gap: 0;
   align-items: start;
 }
 
