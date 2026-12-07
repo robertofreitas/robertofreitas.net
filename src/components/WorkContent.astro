@@ -783,25 +783,24 @@ const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCredit
   min-width: 0;
 }
 
-:global(#galaxia) .work-content,
+:global(#galaxia) .work-content {
+  width: 50%;
+  margin-inline: auto;
+  gap: 0;
+}
+
 :global(#galaxia) .progressive-gallery {
   gap: 0;
 }
 
-:global(#galaxia) .captioned-image,
-:global(#galaxia) .progressive-image {
-  width: 50%;
-  margin-inline: auto;
-}
-
-/* 15% of the content width is 30% of the painting width. */
 :global(#galaxia) .image-row + .image-row,
 :global(#galaxia) .progressive-image {
-  margin-block-start: 15%;
+  margin-block-start: 30%;
 }
 
 :global(#galaxia) .painting-caption {
   padding-bottom: 0;
+  text-align: center;
 }
 
 .painting-caption {
