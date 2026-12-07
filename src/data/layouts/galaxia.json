@@ -1,6 +1,50 @@
 [
   {
+    "type": "image",
+    "file": "galaxia 1.jpg",
+    "width": 12
+  },
+  {
+    "type": "image",
+    "file": "galaxia 2.jpg",
+    "width": 12
+  },
+  {
     "type": "text",
     "width": 12
+  },
+  {
+    "type": "progressive-gallery",
+    "width": 12,
+    "initial": 2,
+    "step": 26,
+    "files": [
+      "galaxia 3.jpg",
+      "galaxia 4.jpg",
+      "galaxia 5.jpg",
+      "galaxia 6.jpg",
+      "galaxia 7.jpg",
+      "galaxia 8.jpg",
+      "galaxia 9.jpg",
+      "galaxia 10.jpg",
+      "galaxia 11.jpg",
+      "galaxia 12.jpg",
+      "galaxia 13.jpg",
+      "galaxia 14.jpg",
+      "galaxia 15.jpg",
+      "galaxia 16.jpg",
+      "galaxia 17.jpg",
+      "galaxia 18.jpg",
+      "galaxia 19.jpg",
+      "galaxia 20.jpg",
+      "galaxia 21.jpg",
+      "galaxia 22.jpg",
+      "galaxia 23.jpg",
+      "galaxia 24.jpg",
+      "galaxia g1.jpg",
+      "galaxia g2.jpg",
+      "galaxia g3.jpg",
+      "galaxia g4.jpg"
+    ]
   }
 ]
