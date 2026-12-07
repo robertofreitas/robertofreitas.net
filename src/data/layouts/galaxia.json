@@ -6,17 +6,17 @@
   },
   {
     "type": "image",
+    "file": "galaxia g1.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
     "file": "galaxia 2.jpg",
     "width": 6
   },
   {
     "type": "image",
     "file": "galaxia 3.jpg",
-    "width": 6
-  },
-  {
-    "type": "image",
-    "file": "galaxia 4.jpg",
     "width": 6
   },
   {
@@ -29,6 +29,7 @@
     "initial": 4,
     "step": 24,
     "files": [
+      "galaxia 4.jpg",
       "galaxia 5.jpg",
       "galaxia 6.jpg",
       "galaxia 7.jpg",
@@ -49,7 +50,6 @@
       "galaxia 22.jpg",
       "galaxia 23.jpg",
       "galaxia 24.jpg",
-      "galaxia g1.jpg",
       "galaxia g2.jpg",
       "galaxia g3.jpg",
       "galaxia g4.jpg"
