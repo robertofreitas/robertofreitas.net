@@ -91,7 +91,7 @@ const categories = [
           >
             {work.thumbnailWeb || work.thumbnail ? (
               <img
-                src={`/images/thumbnails/${encodeURI(work.thumbnailWeb || work.thumbnail)}`}
+                src={`/images/thumbnails/${encodeURI(work.thumbnailWeb || work.thumbnail)}${work.thumbnailVersion ? `?v=${work.thumbnailVersion}` : ""}`}
                 alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
                 loading="eager"
               />
