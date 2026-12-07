@@ -2,12 +2,22 @@
   {
     "type": "image",
     "file": "galaxia 1.jpg",
-    "width": 12
+    "width": 6
   },
   {
     "type": "image",
     "file": "galaxia 2.jpg",
-    "width": 12
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "galaxia 3.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "galaxia 4.jpg",
+    "width": 6
   },
   {
     "type": "text",
@@ -16,11 +26,9 @@
   {
     "type": "progressive-gallery",
     "width": 12,
-    "initial": 2,
-    "step": 26,
+    "initial": 4,
+    "step": 24,
     "files": [
-      "galaxia 3.jpg",
-      "galaxia 4.jpg",
       "galaxia 5.jpg",
       "galaxia 6.jpg",
       "galaxia 7.jpg",
