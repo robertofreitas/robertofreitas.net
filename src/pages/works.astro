@@ -119,7 +119,7 @@ const categories = [
               work={work}
               blocks={layouts[work.id]}
             />
-          ) : (
+          ) : (work.thumbnailWeb || work.thumbnail) && (
             <img
               src={`/images/thumbnails/${encodeURI(work.thumbnailWeb || work.thumbnail)}`}
               alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}

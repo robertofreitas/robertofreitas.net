@@ -89,11 +89,15 @@ const categories = [
             data-categories={work.categories.join(" ")}
             aria-label={work.title} data-aria-label-pt={work.title} data-aria-label-en={work.titleEn || work.title}
           >
-            <img
-              src={`/images/thumbnails/${encodeURI(work.thumbnailWeb || work.thumbnail)}`}
-              alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
-              loading="eager"
-            />
+            {work.thumbnailWeb || work.thumbnail ? (
+              <img
+                src={`/images/thumbnails/${encodeURI(work.thumbnailWeb || work.thumbnail)}`}
+                alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
+                loading="eager"
+              />
+            ) : (
+              <span class="thumbnail-placeholder" aria-hidden="true">{work.title}</span>
+            )}
           </a>
         ))}
       </div>
@@ -297,6 +301,13 @@ const categories = [
         aspect-ratio: 1 / 1;
         overflow: hidden;
         background: #111;
+      }
+
+      .thumbnail-placeholder {
+        display: grid;
+        height: 100%;
+        place-items: center;
+        color: #e6e6e6;
       }
 
       .thumbnail img {
