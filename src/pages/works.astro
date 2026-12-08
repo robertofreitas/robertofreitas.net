@@ -559,26 +559,12 @@ body {
         button.addEventListener("click", event => {
           event.stopImmediatePropagation();
 
-          const id = button.dataset.filter ||
-                     button.dataset.category || "";
+          const category = button.dataset.category;
+          if (!category) return;
 
-          applyCategory(selected === id ? "" : id);
-
-          if (!isIndex) {
-            const first = document.querySelector<HTMLElement>(
-              "article.work:not([hidden])"
-            );
-
-            if (first) {
-              history.replaceState(
-                null, "", location.pathname +
-                location.search + "#" + first.id
-              );
-              first.scrollIntoView();
-            }
-          } else {
-            window.scrollTo(0, 0);
-          }
+          const target = new URL("/", location.origin);
+          target.searchParams.set("categoria", category);
+          location.assign(target);
         }, true);
       });
 
