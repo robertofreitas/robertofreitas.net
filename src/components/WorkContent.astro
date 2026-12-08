@@ -789,12 +789,12 @@ const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCredit
 }
 
 :global(#galaxia) .image-row,
-:global(#galaxia) .progressive-gallery {
+:global(#galaxia) .block > .progressive-gallery {
   column-gap: 6%;
   justify-content: center;
 }
 
-:global(#galaxia) .progressive-gallery {
+:global(#galaxia) .block > .progressive-gallery {
   display: grid;
   grid-template-columns: var(--image-row-columns);
   row-gap: 0;
