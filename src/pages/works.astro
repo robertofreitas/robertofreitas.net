@@ -539,7 +539,7 @@ body {
         allButton?.classList.toggle("selected", !category);
 
         document.querySelectorAll<HTMLAnchorElement>(
-          ".menu a, .thumbnail, .return-button"
+          ".menu a:not(.index-link), .thumbnail, .return-button"
         ).forEach(link => {
           const target = new URL(link.href);
 

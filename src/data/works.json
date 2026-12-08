@@ -140,7 +140,7 @@
     "title": "Oco",
     "thumbnail": "oco.jpg",
     "thumbnailWeb": "web/oco.webp",
-    "order": 3,
+    "order": 2,
     "categories": [
       "instalacao"
     ],
@@ -163,7 +163,7 @@
     "title": "Psithurism",
     "thumbnail": "psithurism.jpg",
     "thumbnailWeb": "web/psithurism.webp",
-    "order": 4,
+    "order": 3,
     "categories": [
       "audiovisual",
       "pintura",
@@ -252,7 +252,7 @@
     "id": "galaxia",
     "title": "Galaxia",
     "thumbnail": "galaxia-g1.jpg",
-    "order": 2,
+    "order": 4,
     "year": "2024–2025",
     "categories": [
       "pintura"
