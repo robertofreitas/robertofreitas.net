@@ -1,9 +1,9 @@
-Brazilian artist, born in Buenos Aires, Argentina, in 1977. Lives and works in Brussels.
+Roberto Freitas is a Brazilian artist born in Buenos Aires, Argentina, in 1977. He lives and works in Brussels.
 
-Through instruments, mechanisms and cultural technologies, the artist investigates the subtle devices that condition our perception, seeking ways to make them permeable and thus to produce shifts in the ways we perceive, experience and build relations of presence.
+Since 2002, he has developed an artistic practice at the boundaries of painting, sculpture, cinema, music and the construction of devices. He is interested in how things become present to the senses, exploring the intervals between different artistic languages, temporalities and modes of existence.
 
-Since 2002, he has developed an artistic practice at the borders between different languages, exploring their porosity as a field of encounter, transformation and the emergence of the unpredictable in sensory experience.
+Much of his work consists in creating conditions for events whose form is not fully determined to emerge. Building mechanisms, devising painting procedures and shaping relationships between bodies and materials are ways for him to investigate the subtle structures that shape our perception and explore how they might become more permeable.
 
-He holds a Bachelor's degree in Fine Arts and a Master's degree in Art Theory from the Santa Catarina State University (UDESC). He taught drawing at the university and art theory in postgraduate courses. From 2003 to 2008, he directed the independent space ARCO in Florianópolis, dedicated to research and exhibition of contemporary art.
+He holds a bachelor's degree in Fine Arts and a master's degree in Art Theory from the State University of Santa Catarina (UDESC). He taught drawing in higher education and art theory in postgraduate courses. From 2003 to 2008, he directed ARCO, an independent space in Florianópolis dedicated to research and exhibitions in contemporary art.
 
-He has had solo exhibitions at Funarte, Sesc Pompeia, Galeria Dotart, Galeria Virgílio, Museu Victor Meirelles, MIS Florianópolis, MIS Campinas and Memorial Mayer Filho, among other venues. He has taken part in exhibitions, residencies and artistic projects in Brazil, South America, North America and Europe.
+He has held solo exhibitions at Funarte, Sesc Pompeia, Galeria Dotart, Galeria Virgílio, Museu Victor Meirelles, MIS Florianópolis, MIS Campinas and Memorial Mayer Filho, among other venues. He has participated in exhibitions, residencies and art projects in Brazil, elsewhere in South America, in North America and in Europe.
