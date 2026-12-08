@@ -1,11 +1,9 @@
 3
 
-Roberto Freitas e O Grivo.
-
 Registro de performances musicais realizadas em 2019.
 
-01 — 10-25 (7min 01s)
-02 — 11-25 (11min 26s)
-03 — 16-07 (9min 40s)
+01 — 10-25 (7 min 01 s)\
+02 — 11-25 (11 min 26 s)\
+03 — 16-07 (9 min 40 s)\
 
-Duração total: 28min 07s.
+Duração total: 28 min 07 s.

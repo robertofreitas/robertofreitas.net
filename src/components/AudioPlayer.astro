@@ -6,7 +6,7 @@ const { url, title } = Astro.props;
   <div class="track-title">{title}</div>
 
   <div class="audio-controls">
-    <button class="audio-play" aria-label="Play">
+    <button class="audio-play" aria-label="Reproduzir">
       <svg viewBox="0 0 24 24" width="22" height="22">
         <path d="M7 4L21 12L7 20Z" fill="currentColor"/>
       </svg>
@@ -54,6 +54,17 @@ const { url, title } = Astro.props;
       dragToSeek: true
     });
 
+    function updatePlayLabel() {
+      const english = document.documentElement.lang === 'en';
+      const label = wave.isPlaying()
+        ? (english ? 'Pause' : 'Pausar')
+        : (english ? 'Play' : 'Reproduzir');
+      button.setAttribute('aria-label', label);
+    }
+
+    document.addEventListener('languagechange', updatePlayLabel);
+    updatePlayLabel();
+
     players.push(wave);
     wave.setVolume(0.75);
 
@@ -82,13 +93,13 @@ const { url, title } = Astro.props;
 
       button.innerHTML =
         '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 4H10V20H7ZM14 4H17V20H14Z" fill="currentColor"/></svg>';
-      button.setAttribute('aria-label', 'Pause');
+      updatePlayLabel();
     });
 
     wave.on('pause', () => {
       button.innerHTML =
         '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 4L21 12L7 20Z" fill="currentColor"/></svg>';
-      button.setAttribute('aria-label', 'Play');
+      updatePlayLabel();
     });
   });
 </script>

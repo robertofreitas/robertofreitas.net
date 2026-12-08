@@ -10,6 +10,10 @@
     "width": 12
   },
   {
+    "type": "text",
+    "width": 12
+  },
+  {
     "type": "editorial-sequence",
     "width": 12,
     "photos": "maquina-orquestra-photos",

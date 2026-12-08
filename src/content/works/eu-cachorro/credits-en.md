@@ -1,3 +1,3 @@
-I Dog, 2024
+I Dog, 2024.
 
-Guache on 22 wooden painel
+Gouache on 22 wooden panels.

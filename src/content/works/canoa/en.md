@@ -1,4 +1,5 @@
-Fossilized tree trunk. Geological time.
-The original wood has been entirely replaced by silica and other minerals over millions of years. A vertical excavation of its interior converts it into a natural resonance chamber. Time and again, a drumstick strikes the external surface of the trunk, activating a vibration within the fossil and releasing a sound that carries a broad spectrum of immemorial frequencies determined by the density of the silica, the internal tensions of the fossil, and its newly excavated form. The sound of its being.
-Where the collagen sculptures of Oco operate in present time capturing live influxes from the environment and creating a loop between matter and the world around it  Canoe opens a dialogue with deep time.
-The exhibition approaches Earths matter as an archive in which duration is compressed, fractured, and still active aiming to make visible its gaps, its metamorphoses, and its long  term processes.
+Fossilised tree trunk. Geological time.
+
+The original wood was entirely replaced by silica and other minerals over millions of years. A vertical hollow carved into it turns the trunk into a natural resonating chamber. From time to time, a drumstick strikes its outer surface, setting off a vibration inside the fossil and releasing a sound that carries a broad spectrum of immemorial frequencies, determined by the density of the silica, the internal stresses of the fossil and its newly hollowed form. The sound of its being.
+
+I am interested in thinking of the matter of the Earth as an archive in which duration is compressed, fractured and still active. The wood is no longer there, but something of its structure remains in the matter that replaced it.

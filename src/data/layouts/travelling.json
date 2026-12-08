@@ -7,17 +7,29 @@
   {
     "type": "image",
     "file": "travelling1.jpg",
-    "width": 12
+    "width": 12,
+    "alt": {
+      "pt": "Estrutura treliçada comprida com um projetor, diante de uma parede clara.",
+      "en": "A long truss with a projector in front of a light-coloured wall."
+    }
   },
   {
     "type": "image",
     "file": "travelling2.jpg",
-    "width": 6
+    "width": 6,
+    "alt": {
+      "pt": "Projetor montado no trilho, com um feixe de luz na parede.",
+      "en": "A projector mounted on the track, with a beam of light on the wall."
+    }
   },
   {
     "type": "image",
     "file": "travelling3.jpg",
-    "width": 6
+    "width": 6,
+    "alt": {
+      "pt": "Detalhe do projetor de madeira sobre a estrutura treliçada.",
+      "en": "Detail of the wooden projector on the truss."
+    }
   },
   {
     "type": "text",
@@ -26,16 +38,28 @@
   {
     "type": "image",
     "file": "travelling4.jpg",
-    "width": 12
+    "width": 12,
+    "alt": {
+      "pt": "Pequena figura luminosa acima do projetor de madeira.",
+      "en": "A small figure of light above the wooden projector."
+    }
   },
   {
     "type": "image",
     "file": "travelling5.jpg",
-    "width": 6
+    "width": 6,
+    "alt": {
+      "pt": "Detalhe da pequena figura projetada na parede, acima do aparelho.",
+      "en": "Detail of the small figure projected on the wall above the device."
+    }
   },
   {
     "type": "image",
     "file": "travelling6.jpg",
-    "width": 6
+    "width": 6,
+    "alt": {
+      "pt": "Vista lateral do trilho e do projetor, com um cabo no chão.",
+      "en": "Side view of the track and projector, with a cable on the floor."
+    }
   }
 ]

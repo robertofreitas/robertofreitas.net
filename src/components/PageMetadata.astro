@@ -1,0 +1,18 @@
+---
+interface Props {
+  title: string;
+  titleEn?: string;
+  description: string;
+  descriptionEn: string;
+}
+
+const { title, titleEn = title, description, descriptionEn } = Astro.props;
+---
+
+<title data-title-pt={title} data-title-en={titleEn}>{title}</title>
+<meta name="description" content={description} data-description-pt={description} data-description-en={descriptionEn} />
+<meta property="og:type" content="website" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:locale:alternate" content="en_GB" />

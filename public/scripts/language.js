@@ -31,8 +31,12 @@
   function setLanguage(lang) {
     const suffix = lang === "en" ? "en" : "pt";
 
-    document.querySelectorAll("span[data-title-pt]").forEach(el => {
+    document.querySelectorAll("span[data-title-pt], title[data-title-pt]").forEach(el => {
       el.textContent = el.getAttribute("data-title-" + suffix);
+    });
+
+    document.querySelectorAll("meta[data-description-pt]").forEach(el => {
+      el.content = el.getAttribute(`data-description-${suffix}`);
     });
 
     ["title", "alt", "aria-label"].forEach(attr => {

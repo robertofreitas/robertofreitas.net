@@ -1,2 +1,3 @@
-Dois corpos, 2016
-madeira e circuito eletrônico
+Dois Corpos, 2016.
+
+Madeira e circuito eletrônico.

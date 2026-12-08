@@ -1,8 +1,10 @@
 ---
 import "@fontsource/roboto/400.css";
+import PageMetadata from "./PageMetadata.astro";
 import IndexLink from "./IndexLink.astro";
 
 const { title, current } = Astro.props;
+const isContact = current === "contact";
 ---
 
 <!doctype html>
@@ -10,7 +12,12 @@ const { title, current } = Astro.props;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{title} — Roberto Freitas</title>
+    <PageMetadata
+      title={`${title} — Roberto Freitas`}
+      titleEn={isContact ? "Contact — Roberto Freitas" : undefined}
+      description={isContact ? "Formulário de contato de Roberto Freitas." : "Biografia e currículo de Roberto Freitas."}
+      descriptionEn={isContact ? "Roberto Freitas’s contact form." : "Roberto Freitas’s biography and CV."}
+    />
     <script is:inline defer src="/scripts/language.js"></script>
   </head>
   <body>

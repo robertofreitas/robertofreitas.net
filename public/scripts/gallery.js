@@ -2,7 +2,7 @@
 (() => {
   const dialog = document.createElement("dialog");
 
-  dialog.setAttribute("aria-label", "Gallery");
+  dialog.setAttribute("aria-label", "Galeria de imagens");
   dialog.style.cssText = `
     position:fixed; inset:0; margin:0;
     width:100%; height:100%;
@@ -19,11 +19,11 @@
       style="max-width:90vw;max-height:88vh;
         object-fit:contain;display:block">
     </div>
-    <button data-close aria-label="Close"
+    <button data-close aria-label="Fechar"
       style="position:absolute;top:20px;right:24px">×</button>
-    <button data-prev aria-label="Previous"
+    <button data-prev aria-label="Anterior"
       style="position:absolute;left:16px;top:50%">‹</button>
-    <button data-next aria-label="Next"
+    <button data-next aria-label="Próxima"
       style="position:absolute;right:16px;top:50%">›</button>
     <div style="position:absolute;bottom:20px;left:50%;
       transform:translateX(-50%);max-width:90vw;text-align:center;
@@ -61,6 +61,18 @@
     dialog.querySelector("[data-counter]").textContent =
       `${index + 1} / ${photos.length}`;
   }
+
+  function updateLanguage() {
+    const english = document.documentElement.lang === "en";
+    dialog.setAttribute("aria-label", english ? "Image gallery" : "Galeria de imagens");
+    dialog.querySelector("[data-close]").setAttribute("aria-label", english ? "Close" : "Fechar");
+    dialog.querySelector("[data-prev]").setAttribute("aria-label", english ? "Previous" : "Anterior");
+    dialog.querySelector("[data-next]").setAttribute("aria-label", english ? "Next" : "Próxima");
+    if (dialog.open) show(index);
+  }
+
+  document.addEventListener("languagechange", updateLanguage);
+  updateLanguage();
 
   document.addEventListener("click", event => {
     const button = event.target.closest(".gallery-thumb");

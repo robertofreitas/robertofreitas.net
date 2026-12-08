@@ -1,5 +1,9 @@
-The result of recordings of musical performances held in 2019, the album *3* emerges from a long-standing collaboration between the musicians of the collective O Grivo and the artist Roberto Freitas, whose practices converge in an exploration of the relationships between sound, matter and movement.
+3
 
-Through the construction of instruments, mechanisms and automated systems, this collaboration explores possibilities for musical composition in which the precision of the devices coexists with the emergence of the unpredictable.
+Recordings of musical performances in 2019.
 
-Displaced from its visual and spatial dimensions, the music finds another field of experience in the recording. Listening comes to the foreground, revealing relationships, rhythms and sonic textures that, in the installation, coexist with the movements and materiality of the devices.
+01 — 10-25 (7 min 01 s)\
+02 — 11-25 (11 min 26 s)\
+03 — 16-07 (9 min 40 s)
+
+Total duration: 28 min 07 s.

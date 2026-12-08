@@ -29,7 +29,7 @@
     "title": "Cilindro",
     "thumbnail": "cilindro.jpg",
     "thumbnailWeb": "web/cilindro.webp",
-    "order": 18,
+    "order": 8,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -42,7 +42,7 @@
     "title": "Como Desafinar o Coro dos Contentes",
     "thumbnail": "como-desafinar-o-coro-dos-contentes.jpg",
     "thumbnailWeb": "web/como-desafinar-o-coro-dos-contentes.webp",
-    "order": 8,
+    "order": 18,
     "categories": [
       "instalacao",
       "musica"
@@ -55,7 +55,7 @@
     "title": "Desejo de Preto",
     "thumbnail": "desejo-de-preto.jpg",
     "thumbnailWeb": "web/desejo-de-preto.webp",
-    "order": 9,
+    "order": 19,
     "categories": [
       "pintura"
     ],
@@ -66,7 +66,7 @@
     "title": "Dois Corpos",
     "thumbnail": "dois-corpos.jpg",
     "thumbnailWeb": "web/dois-corpos.webp",
-    "order": 12,
+    "order": 21,
     "categories": [
       "instalacao"
     ],
@@ -77,7 +77,7 @@
     "title": "Dueto Sujo",
     "thumbnail": "dueto-sujo.jpg",
     "thumbnailWeb": "web/dueto-sujo.webp",
-    "order": 16,
+    "order": 14,
     "categories": [
       "musica",
       "instalacao"
@@ -89,7 +89,7 @@
     "title": "Estudos sobre Empatia",
     "thumbnail": "estudos-sobre-empatia.jpg",
     "thumbnailWeb": "web/estudos-sobre-empatia.webp",
-    "order": 11,
+    "order": 17,
     "categories": [
       "pintura",
       "instalacao"
@@ -102,7 +102,7 @@
     "title": "Eu Cachorro",
     "thumbnail": "eu-cachorro.jpg",
     "thumbnailWeb": "web/eu-cachorro.webp",
-    "order": 6,
+    "order": 16,
     "categories": [
       "audiovisual",
       "pintura"
@@ -114,7 +114,7 @@
     "title": "Mira",
     "thumbnail": "mira.png",
     "thumbnailWeb": "web/mira.webp",
-    "order": 5,
+    "order": 6,
     "categories": [
       "audiovisual",
       "pintura",
@@ -127,13 +127,18 @@
     "title": "Máquina Orquestra",
     "thumbnail": "maquina-orquestra.jpg",
     "thumbnailWeb": "web/maquina-orquestra.webp",
-    "order": 10,
+    "order": 5,
     "categories": [
       "instalacao",
       "musica",
       "audiovisual"
     ],
-    "titleEn": "Orchestra Machine"
+    "titleEn": "Orchestra Machine",
+    "authors": [
+      "Roberto Freitas",
+      "Marcelo Comparini",
+      "O Grivo"
+    ]
   },
   {
     "id": "oco",
@@ -151,7 +156,7 @@
     "title": "Pintura e Projeção",
     "thumbnail": "pintura-e-projecao.jpg",
     "thumbnailWeb": "web/pintura-e-projecao.webp",
-    "order": 21,
+    "order": 9,
     "categories": [
       "pintura",
       "audiovisual"
@@ -176,7 +181,7 @@
     "title": "Rotor",
     "thumbnail": "rotor.jpg",
     "thumbnailWeb": "web/rotor.webp",
-    "order": 19,
+    "order": 7,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -189,7 +194,7 @@
     "title": "Sobre Queda ou Desejo de Flutuação",
     "thumbnail": "sobre-queda.jpg",
     "thumbnailWeb": "web/sobre-queda.webp",
-    "order": 17,
+    "order": 20,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -202,20 +207,24 @@
     "title": "Sonar",
     "thumbnail": "sonar.jpg",
     "thumbnailWeb": "web/sonar.webp",
-    "order": 13,
+    "order": 12,
     "categories": [
       "instalacao",
       "musica"
     ],
     "titleEn": "Sonar",
-    "year": 2016
+    "year": 2016,
+    "authors": [
+      "Roberto Freitas",
+      "O Grivo"
+    ]
   },
   {
     "id": "travelling",
     "title": "Travelling",
     "thumbnail": "travelling.jpg",
     "thumbnailWeb": "web/travelling.webp",
-    "order": 20,
+    "order": 10,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -228,18 +237,22 @@
     "title": "Três (gravação)",
     "thumbnail": "tres-disco.jpg",
     "thumbnailWeb": "web/tres-disco.webp",
-    "order": 7,
+    "order": 13,
     "categories": [
       "musica"
     ],
-    "titleEn": "Três (recording)"
+    "titleEn": "Três (recording)",
+    "authors": [
+      "Roberto Freitas",
+      "O Grivo"
+    ]
   },
   {
     "id": "tres",
     "title": "Três",
     "thumbnail": "tres.jpg",
     "thumbnailWeb": "web/tres.webp",
-    "order": 14,
+    "order": 11,
     "categories": [
       "instalacao",
       "musica",

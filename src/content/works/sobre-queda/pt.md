@@ -2,7 +2,7 @@ Durante a residência que realizei no Red Bull Station, no centro de São Paulo,
 
 Depois de um mês de convivência com aquela paisagem, abordar o acontecimento me parecia inevitável. A presença do edifício era muito forte para mim, meus sonhos estavam tomados pelo desastre e dificilmente conseguia pensar em outra coisa.
 
-No segundo mês de residência, comecei a desenvolver a escultura que ganhou o nome de *Sobre Queda ou Desejo de Flutuação*. O trabalho nasce de uma reflexão sobre a tensão entre a queda e o desejo de flutuar, entre a iminência da morte e a possibilidade de resistência diante de uma situação extrema.
+No segundo mês de residência, comecei a desenvolver a escultura que ganhou o nome de Sobre Queda ou Desejo de Flutuação. O trabalho nasce de uma reflexão sobre a tensão entre a queda e o desejo de flutuar, entre a iminência da morte e a possibilidade de resistência diante de uma situação extrema.
 
 De alguma maneira, aquele acontecimento me fazia pensar sobre o desconhecido e sobre a possibilidade de transformação de nossa perspectiva diante daquilo que não conseguimos compreender. Havia se passado ali, em frente à minha janela, algo cuja dimensão trágica e dolorosa me afetava profundamente.
 

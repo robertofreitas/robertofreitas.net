@@ -1,5 +1,7 @@
-In 2010, I began developing a series of oil paintings on rotating surfaces, exploring the possibilities of movement as a pictorial element. The introduction of speed transforms the perception of painting, giving rise to an image that vibrates in perpetual flight. The painting no longer fully offers itself to the gaze as an object, but begins to suggest a condition of subjecthood, concealed within an opacity that escapes our capacity for sensory apprehension.
+In 2010, I began developing a series of oil paintings on rotating surfaces, investigating the possibilities of movement as a pictorial element.
 
-Since the beginning of this research, I have been exploring how this painting, concealed within its own opacity, can radiate an impression throughout the space, altering the perception of its surroundings. Its presence is not confined to the pictorial surface but also manifests itself at the edges of the visual field, like fleeting shapes emerging in peripheral vision.
+Introducing speed transforms the perception of the painting, giving rise to an image that vibrates in perpetual flight. The painting ceases to offer itself fully to the gaze as an object and begins to intimate a condition as a subject, sheltered by an opacity that eludes our capacity for sensory apprehension.
 
-The title of the series refers to the first work in this group, produced in 2020, in which a target painted in primary colours rotates continuously, alternating speeds at random, sometimes slowly, sometimes rapidly, without ever coming to a stop.
+The title of the series alludes to the first work in the group, made in 2020, in which a target painted in primary colours spins continuously, changing speed at random, now slowly, now fast, without ever stopping.
+
+Since the beginning of this enquiry, I have been exploring how this painting, concealed within its own opacity, can radiate an impression through space and affect how we perceive our surroundings. Its presence is not confined to the painted surface, but also makes itself felt at the edges of the visual field, like shadowy figures glimpsed out of the corner of the eye.

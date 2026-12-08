@@ -6,4 +6,6 @@ Cada uma das cinco peças que compõem Oco é um corpo híbrido: uma escultura d
 
 Um sistema desenvolvido especialmente para esta instalação capta ondas de rádio, ruídos eletromagnéticos urbanos e outros sinais imperceptíveis, processando-os por meio de um algoritmo que transforma os dados em pulsos elétricos transmitidos aos elementos de ferro e cobre, gerando um campo magnético ao redor das tigelas.
 
-Os ímãs de terras raras no interior dos ovos interagem com esse campo magnético, colocando as esculturas em movimento. Seu comportamento é moldado pelas frequências captadas ao longo do dia. Dessa maneira, Oco atua como um sismógrafo da paisagem eletromagnética humana.
+Os ímãs de terras raras no interior dos ovos interagem com esse campo magnético, colocando as esculturas em movimento. Seu comportamento é moldado pelas frequências captadas ao longo do dia.
+
+Oco atua como um sismógrafo da paisagem eletromagnética humana, tornando sensíveis, pelo movimento de seus corpos, acontecimentos que escapam à nossa percepção.

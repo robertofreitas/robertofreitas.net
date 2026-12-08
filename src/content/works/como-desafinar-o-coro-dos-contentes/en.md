@@ -1,7 +1,7 @@
-The sea of history is turbulent. There is an atmosphere of war in the streets. Amidst this context, the work proposes a space for contemplation.
+The sea of history is rough. There is an air of war in the streets. In the midst of this, the work proposes a space for quiet reflection.
 
-Seven totemic structures, built on a human scale, house seven bells. Their sounds travel through the space and find a place of resonance in the body of the viewer.
+Seven human-scale totemic structures house seven bells. Their sounds travel through the space and find a place to resonate in the viewer's body.
 
-The musical composition develops around the tritone, an interval of three whole tones characterised by its strong dissonance. The interest here lies in considering dissonance not as something to be resolved, but as a condition to be experienced.
+The musical composition unfolds around the tritone, an interval of three whole tones marked by its strong dissonance. What interests me here is thinking of dissonance as a condition to be experienced rather than something to be resolved.
 
-The space for contemplation proposed by the installation emerges not from the suspension of tensions, but from the possibility of remaining sensitive to them.
+The quiet the installation proposes comes from the possibility of remaining sensitive to tensions without suspending them.

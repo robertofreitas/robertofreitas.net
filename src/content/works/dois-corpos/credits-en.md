@@ -1,2 +1,3 @@
-Two Bodies, 2016
-wood and electronic circuit
+Two Bodies, 2016.
+
+Wood and electronic circuit.
