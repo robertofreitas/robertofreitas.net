@@ -10,6 +10,10 @@
     "width": 6
   },
   {
+    "type": "text",
+    "width": 12
+  },
+  {
     "type": "image",
     "file": "galaxias 1.jpg",
     "width": 6
@@ -18,10 +22,6 @@
     "type": "image",
     "file": "galaxias 2.jpg",
     "width": 6
-  },
-  {
-    "type": "text",
-    "width": 12
   },
   {
     "type": "progressive-gallery",
