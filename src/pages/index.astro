@@ -3,12 +3,12 @@ import PageMetadata from "../components/PageMetadata.astro";
 import "@fontsource/roboto/400.css";
 import "../styles/menu.css";
 import works from "../data/works.json";
-import categoryCatalog from "../data/categories.json";
+import { categoryCatalog, matchesCategory, workFilterIds } from "../lib/work-categories";
 
 const sortedWorks = [...works].sort((a, b) => a.order - b.order);
 
 const categories = categoryCatalog.filter(category =>
-  sortedWorks.some(work => work.categories.includes(category.id))
+  sortedWorks.some(work => matchesCategory(work.categories, category))
 );
 ---
 
@@ -54,7 +54,7 @@ const categories = categoryCatalog.filter(category =>
 
         {categories.map((category) => {
           const categoryWorks = sortedWorks.filter((work) =>
-            work.categories.includes(category.id)
+            matchesCategory(work.categories, category)
           );
 
           return (
@@ -62,6 +62,7 @@ const categories = categoryCatalog.filter(category =>
               <button
                 class="category-button"
                 data-filter={category.id}
+                data-category-members={category.members?.join(" ") ?? category.id}
                 data-panel={category.id}
                 aria-expanded="false"
               >
@@ -87,7 +88,7 @@ const categories = categoryCatalog.filter(category =>
             class="thumbnail"
             href={`/works/#${work.id}`}
             data-work-card
-            data-categories={work.categories.join(" ")}
+            data-categories={workFilterIds(work.categories).join(" ")}
             aria-label={work.title} data-aria-label-pt={work.title} data-aria-label-en={work.titleEn || work.title}
           >
             {work.thumbnailWeb || work.thumbnail ? (
@@ -637,8 +638,11 @@ body {
       });
 
       const requestedCategory = new URLSearchParams(location.search).get("categoria");
-      const hasCategory = [...categoryButtons].some(button => button.dataset.filter === requestedCategory);
-      applyCategory(hasCategory ? requestedCategory ?? "" : "");
+      const categoryButton = [...categoryButtons].find(button =>
+        button.dataset.categoryMembers?.split(" ").includes(requestedCategory ?? "")
+      );
+      const category = categoryButton?.dataset.filter ?? "";
+      applyCategory(category);
 
       if (location.hash) {
         requestAnimationFrame(() => {

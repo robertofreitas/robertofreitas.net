@@ -5,19 +5,19 @@
   },
   {
     "id": "instalacao",
-    "title": "Instalação"
+    "title": "Escultura e Instalação",
+    "members": [
+      "instalacao",
+      "escultura"
+    ]
   },
   {
     "id": "pintura",
-    "title": "Pintura"
-  },
-  {
-    "id": "escultura",
-    "title": "Escultura"
-  },
-  {
-    "id": "desenho",
-    "title": "Desenho"
+    "title": "Pintura e Desenho",
+    "members": [
+      "pintura",
+      "desenho"
+    ]
   },
   {
     "id": "audiovisual",
