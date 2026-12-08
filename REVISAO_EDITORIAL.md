@@ -146,3 +146,7 @@ Branch local `revisao-editorial`. Prévia em [127.0.0.1:4321](http://127.0.0.1:4
 - `src/pages/contact.astro`
 - `src/pages/index.astro`
 - `src/pages/works.astro`
+
+## Atualização documental posterior
+
+Para Pintura e Projeção, o artista confirmou 2013–2018 como período de desenvolvimento da série. Passa e pula permanece datada de 2012 na ficha, conforme orientação do artista. Essa data antecede o período da série e aguarda confirmação antes de qualquer alteração. As demais confirmações estão em [REVISAO_DOCUMENTAL.md](REVISAO_DOCUMENTAL.md).

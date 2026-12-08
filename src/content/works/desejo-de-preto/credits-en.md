@@ -1,1 +1,1 @@
-Paintings from the series *Desire for Black*. Oil on canvas, various dimensions. 2016–2018.
+Paintings from the series *Desire for Black*. Oil on canvas, various dimensions.

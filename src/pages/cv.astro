@@ -1,9 +1,12 @@
 ---
 import InfoLayout from "../components/InfoLayout.astro";
-import { Content as PortugueseBio } from "../content/cv/bio-pt.md";
-import { Content as EnglishBio } from "../content/cv/bio-en.md";
+import { Content as PortugueseBio, rawContent as portugueseBioText } from "../content/cv/bio-pt.md";
+import { Content as EnglishBio, rawContent as englishBioText } from "../content/cv/bio-en.md";
 import { Content as PortugueseCV } from "../content/cv/pt.md";
 import { Content as EnglishCV } from "../content/cv/en.md";
+
+const hasPortugueseBio = Boolean(portugueseBioText().trim());
+const hasEnglishBio = Boolean(englishBioText().trim());
 ---
 
 <InfoLayout title="CV" current="cv">
@@ -13,8 +16,8 @@ import { Content as EnglishCV } from "../content/cv/en.md";
   </div>
   <h1 class="cv-print-name">Roberto Freitas</h1>
   <div class="cv-intro">
-    <div class="cv-bio" data-content-language="pt" lang="pt-BR"><PortugueseBio /></div>
-    <div class="cv-bio" data-content-language="en" lang="en" hidden><EnglishBio /></div>
+    {hasPortugueseBio && <div class="cv-bio" data-content-language="pt" lang="pt-BR"><PortugueseBio /></div>}
+    {hasEnglishBio && <div class="cv-bio" data-content-language="en" lang="en" hidden><EnglishBio /></div>}
     <div class="portrait-frame">
       <img
         class="portrait"

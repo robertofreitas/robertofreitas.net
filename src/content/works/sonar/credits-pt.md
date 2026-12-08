@@ -1,3 +1,1 @@
-Projeto comissionado pelo Itaú Cultural.
-
-Três flautas de 3,5 metros, motor de 1 CV, foles de acordeão automatizados, hélices, esculturas em equilíbrio, componentes eletrônicos e algoritmo de composição musical em tempo real.
+Três flautas de 3,5 m, motor de 1 CV, foles de acordeão automatizados, hélices, esculturas em equilíbrio, componentes eletrônicos e algoritmo de composição musical em tempo real.

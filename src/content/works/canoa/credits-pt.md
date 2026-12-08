@@ -1,3 +1,1 @@
-Em colaboração com Paloma Bosquê.
-
-Componentes eletrônicos, sensores e amplificação sonora.
+Tronco de árvore fossilizado. Tempo geológico. Componentes eletrônicos, sensores e amplificação sonora.

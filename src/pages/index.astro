@@ -3,16 +3,13 @@ import PageMetadata from "../components/PageMetadata.astro";
 import "@fontsource/roboto/400.css";
 import "../styles/menu.css";
 import works from "../data/works.json";
+import categoryCatalog from "../data/categories.json";
 
 const sortedWorks = [...works].sort((a, b) => a.order - b.order);
 
-const categories = [
-  { id: "musica", title: "Música" },
-  { id: "instalacao", title: "Instalação" },
-  { id: "pintura", title: "Pintura" },
-  { id: "desenho", title: "Desenho" },
-  { id: "audiovisual", title: "Audiovisual" },
-];
+const categories = categoryCatalog.filter(category =>
+  sortedWorks.some(work => work.categories.includes(category.id))
+);
 ---
 
 <html lang="pt-BR">
@@ -639,9 +636,9 @@ body {
         });
       });
 
-      applyCategory(
-        new URLSearchParams(location.search).get("categoria") || ""
-      );
+      const requestedCategory = new URLSearchParams(location.search).get("categoria");
+      const hasCategory = [...categoryButtons].some(button => button.dataset.filter === requestedCategory);
+      applyCategory(hasCategory ? requestedCategory ?? "" : "");
 
       if (location.hash) {
         requestAnimationFrame(() => {

@@ -1,0 +1,114 @@
+---
+import documentation from "../data/work-documentation.json";
+
+const { workId } = Astro.props;
+
+const credits = import.meta.glob("../content/works/*/credits-*.md", { eager: true });
+const portuguese = credits[`../content/works/${workId}/credits-pt.md`];
+const english = credits[`../content/works/${workId}/credits-en.md`];
+const Portuguese = portuguese?.rawContent().trim() ? portuguese.Content : undefined;
+const English = english?.rawContent().trim() ? english.Content : Portuguese;
+
+const labels = {
+  exhibition: { pt: "Exposição", en: "Exhibition" },
+  soloExhibition: { pt: "Exposição individual", en: "Solo exhibition" },
+  presentation: { pt: "Apresentação", en: "Presentation" },
+  performance: { pt: "Performance", en: "Performance" },
+  residency: { pt: "Residência artística", en: "Artist residency" },
+  releaseConcert: { pt: "Concerto de lançamento do CD", en: "CD launch concert" },
+  commission: { pt: "Comissionamento", en: "Commission" },
+  support: { pt: "Apoio", en: "Support" },
+  funding: { pt: "Financiamento", en: "Funding" },
+  collection: { pt: "Acervo", en: "Collection" },
+  photography: { pt: "Fotografia", en: "Photography" },
+  production: { pt: "Produção", en: "Production" },
+  dimensions: { pt: "Dimensões", en: "Dimensions" },
+  duration: { pt: "Duração", en: "Duration" },
+};
+
+interface Record {
+  kind: keyof typeof labels;
+  year?: number;
+  name?: string;
+  nameEn?: string;
+  institution?: string;
+  institutionEn?: string;
+  place?: string;
+  placeEn?: string;
+}
+
+const records: Record[] = documentation[workId] ?? [];
+const collapseRecords = records.length > 4;
+const RecordsContainer = collapseRecords ? "details" : "div";
+---
+
+{(Portuguese || English || records.length > 0) && (
+  <section class="work-documentation">
+    <h3>
+      <span data-content-language="pt">Histórico e documentação</span>
+      <span data-content-language="en" hidden>Exhibition history and documentation</span>
+    </h3>
+    {Portuguese && <div class="work-credits" data-content-language="pt"><Portuguese /></div>}
+    {English && <div class="work-credits" data-content-language="en" hidden><English /></div>}
+
+    {records.length > 0 && (
+      <RecordsContainer class="documentation-records">
+        {collapseRecords && (
+          <summary>
+            <span data-content-language="pt">Registros e créditos</span>
+            <span data-content-language="en" hidden>Records and credits</span>
+          </summary>
+        )}
+        <ul>
+          {records.map(record => (
+            <li>
+              <span data-content-language="pt">
+                {[record.year, labels[record.kind].pt, record.name, record.institution, record.place].filter(Boolean).join(" · ")}
+              </span>
+              <span data-content-language="en" hidden>
+                {[record.year, labels[record.kind].en, record.nameEn ?? record.name, record.institutionEn ?? record.institution, record.placeEn ?? record.place].filter(Boolean).join(" · ")}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </RecordsContainer>
+    )}
+  </section>
+)}
+
+<style>
+  .work-documentation {
+    margin-top: 36px;
+    color: #999;
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    font: inherit;
+  }
+
+  .work-credits :global(p) {
+    margin: 0;
+  }
+
+  .documentation-records {
+    margin-top: 12px;
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  ul {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+  }
+
+  li + li {
+    margin-top: 4px;
+  }
+</style>

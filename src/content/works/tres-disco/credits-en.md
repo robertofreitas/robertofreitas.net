@@ -7,3 +7,5 @@ Recordings of musical performances in 2019.
 03 — 16-07 (9 min 40 s)
 
 Total duration: 28 min 07 s.
+
+Recording and music production: O Grivo.

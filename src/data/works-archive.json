@@ -62,7 +62,11 @@
     "categories": [
       "pintura"
     ],
-    "titleEn": "#nóia"
+    "titleEn": "#nóia",
+    "authors": [
+      "Manuel Carvalho",
+      "Roberto Freitas"
+    ]
   },
   {
     "id": "sussurros",

@@ -1,0 +1,43 @@
+{
+  "psithurism": [
+    { "kind": "soloExhibition", "year": 2026, "institution": "Fondation CAB", "place": "Bruxelas, Bélgica", "placeEn": "Brussels, Belgium" }
+  ],
+  "maquina-orquestra": [
+    { "kind": "exhibition", "year": 2017, "institution": "Museu de Arte de Santa Catarina (MASC)", "place": "Florianópolis, Brasil", "placeEn": "Florianópolis, Brazil" },
+    { "kind": "performance", "year": 2017, "institution": "Museu de Arte de Santa Catarina (MASC)", "place": "Florianópolis, Brasil", "placeEn": "Florianópolis, Brazil" },
+    { "kind": "performance", "year": 2015, "institution": "Galeria Nara Roesler", "place": "São Paulo, Brasil", "placeEn": "São Paulo, Brazil" },
+    { "kind": "performance", "year": 2015, "institution": "Sesc Ipiranga", "place": "São Paulo, Brasil", "placeEn": "São Paulo, Brazil" },
+    { "kind": "performance", "year": 2014, "institution": "Pivô", "place": "São Paulo, Brasil", "placeEn": "São Paulo, Brazil" },
+    { "kind": "performance", "year": 2014, "institution": "Teatro da Reitoria, UFMG", "place": "Belo Horizonte, Brasil", "placeEn": "Belo Horizonte, Brazil" },
+    { "kind": "performance", "year": 2014, "institution": "Conservatório Mineiro", "place": "Belo Horizonte, Brasil", "placeEn": "Belo Horizonte, Brazil" },
+    { "kind": "performance", "year": 2014, "institution": "Célula Cultural", "place": "Florianópolis, Brasil", "placeEn": "Florianópolis, Brazil" },
+    { "kind": "residency", "year": 2014, "place": "Belo Horizonte, Brasil", "placeEn": "Belo Horizonte, Brazil" }
+  ],
+  "tres": [
+    { "kind": "presentation", "year": 2016, "institution": "Sesc Palladium", "place": "Belo Horizonte, Minas Gerais, Brasil", "placeEn": "Belo Horizonte, Minas Gerais, Brazil" },
+    { "kind": "presentation", "year": 2015, "institution": "MIS, Bienal Sesc de Dança", "institutionEn": "MIS, Sesc Dance Biennial", "place": "Campinas, São Paulo, Brasil", "placeEn": "Campinas, São Paulo, Brazil" },
+    { "kind": "soloExhibition", "year": 2013, "institution": "Sesc Pompeia", "place": "São Paulo, Brasil", "placeEn": "São Paulo, Brazil" }
+  ],
+  "sonar": [
+    { "kind": "presentation", "year": 2017, "institution": "Funarte", "place": "Belo Horizonte, Minas Gerais, Brasil", "placeEn": "Belo Horizonte, Minas Gerais, Brazil" },
+    { "kind": "commission", "institution": "Itaú Cultural" }
+  ],
+  "tres-disco": [
+    { "kind": "releaseConcert", "year": 2019, "institution": "Teatro Marília", "place": "Belo Horizonte, Minas Gerais, Brasil", "placeEn": "Belo Horizonte, Minas Gerais, Brazil" }
+  ],
+  "dueto-sujo": [
+    { "kind": "presentation", "year": 2018, "institution": "MIS Santa Tereza", "place": "Belo Horizonte, Minas Gerais, Brasil", "placeEn": "Belo Horizonte, Minas Gerais, Brazil" }
+  ],
+  "cedro-vs-caxeta": [
+    { "kind": "presentation", "year": 2015, "institution": "Sesc Jundiaí", "place": "São Paulo, Brasil", "placeEn": "São Paulo, Brazil" }
+  ],
+  "como-desafinar-o-coro-dos-contentes": [
+    { "kind": "exhibition", "year": 2018, "name": "Desejo de Preto ou Como Desafinar o Coro dos Contentes", "nameEn": "Desire for Black or How to Detune the Chorus of the Contented", "institution": "Galeria Dotart", "place": "Belo Horizonte, Minas Gerais, Brasil", "placeEn": "Belo Horizonte, Minas Gerais, Brazil" }
+  ],
+  "desejo-de-preto": [
+    { "kind": "exhibition", "year": 2018, "name": "Desejo de Preto ou Como Desafinar o Coro dos Contentes", "nameEn": "Desire for Black or How to Detune the Chorus of the Contented", "institution": "Galeria Dotart", "place": "Belo Horizonte, Minas Gerais, Brasil", "placeEn": "Belo Horizonte, Minas Gerais, Brazil" }
+  ],
+  "sobre-queda": [
+    { "kind": "residency", "institution": "Red Bull Station", "place": "São Paulo", "placeEn": "São Paulo" }
+  ]
+}

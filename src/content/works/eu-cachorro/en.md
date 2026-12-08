@@ -1,4 +1,4 @@
-There are twenty-two gouache paintings on wood. Each painting is a frame, and the frames form an animation. Eleven show a dog walking, and eleven show a man walking on all fours, who is me. Each set is a loop: the dog walks until it walks again, the man walks until he walks again. The paintings are on the wall; the animation, which is what the paintings do together, is linked in the description of the work.
+There are twenty-two gouache paintings on wood. Each painting is a frame, and the frames form an animation. Eleven show a dog walking, and eleven show a man walking on all fours, who is me. Each set is a loop: the dog walks until it walks again, the man walks until he walks again. The paintings are on the wall; the animation, which is what the paintings do together, can be viewed on this page.
 
 If the dog and the man walk in the same way, the difference between them ceases to be apparent. We tend to think of our movements in terms of a distinction between instinct and will. Here, however, neither of them gets anywhere.
 

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "musica",
+    "title": "Música"
+  },
+  {
+    "id": "instalacao",
+    "title": "Instalação"
+  },
+  {
+    "id": "pintura",
+    "title": "Pintura"
+  },
+  {
+    "id": "escultura",
+    "title": "Escultura"
+  },
+  {
+    "id": "desenho",
+    "title": "Desenho"
+  },
+  {
+    "id": "audiovisual",
+    "title": "Audiovisual"
+  }
+]

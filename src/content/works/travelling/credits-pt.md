@@ -1,1 +1,1 @@
-Madeira, componentes eletrônicos e instalação elétrica, projeção sobre parede.
+Madeira, componentes eletrônicos e instalação elétrica e projeção sobre parede.

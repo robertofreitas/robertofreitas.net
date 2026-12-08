@@ -1,1 +1,1 @@
-Pinturas da série *Desejo de Preto*. Óleo sobre tela, dimensões variadas. 2016–2018.
+Pinturas da série *Desejo de Preto*. Óleo sobre tela, dimensões variadas.

@@ -1,1 +1,1 @@
-Sound installation. Monochord, cymbal, electromechanical mechanisms and electronic components. 2014.
+Sound installation. Monochord, cymbal, electromechanical mechanisms and electronic components.

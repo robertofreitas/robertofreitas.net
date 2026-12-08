@@ -3,7 +3,9 @@ import PageMetadata from "../components/PageMetadata.astro";
 import "@fontsource/roboto/400.css";
 import "../styles/menu.css";
 import works from "../data/works.json";
+import categoryCatalog from "../data/categories.json";
 import WorkContent from "../components/WorkContent.astro";
+import WorkDocumentation from "../components/WorkDocumentation.astro";
 import IndexLink from "../components/IndexLink.astro";
 const layoutFiles = import.meta.glob(
   "../data/layouts/*.json",
@@ -19,13 +21,9 @@ const layouts = Object.fromEntries(
 
 const sortedWorks = [...works].sort((a, b) => a.order - b.order);
 
-const categories = [
-  { id: "musica", title: "Música" },
-  { id: "instalacao", title: "Instalação" },
-  { id: "pintura", title: "Pintura" },
-  { id: "desenho", title: "Desenho" },
-  { id: "audiovisual", title: "Audiovisual" },
-];
+const categories = categoryCatalog.filter(category =>
+  sortedWorks.some(work => work.categories.includes(category.id))
+);
 ---
 
 <html lang="pt-BR">
@@ -117,10 +115,15 @@ const categories = [
         <article id={work.id} class="work" data-categories={work.categories.join(" ")}>
           {work.id === "galaxias" && <span id="galaxia" aria-hidden="true"></span>}
           <h2>
-            <span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span>{work.year && (
-              <span class="work-year">, {work.year}</span>
-            )}
+            <span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span>
           </h2>
+
+          {work.year && (
+            <p class="work-year">
+              <span data-content-language="pt">{work.year}</span>
+              <span data-content-language="en" hidden>{work.yearEn ?? work.year}</span>
+            </p>
+          )}
 
           {work.authors?.length && (
             <p class="work-authors">
@@ -143,6 +146,15 @@ const categories = [
               loading="lazy"
             />
           )}
+          {work.relatedWork && (
+            <p class="work-related">
+              <a href={`/works/#${work.relatedWork}`}>
+                <span data-content-language="pt">{work.relatedWork === "tres" ? "Ver a instalação Três" : "Ouvir Três (gravação)"}</span>
+                <span data-content-language="en" hidden>{work.relatedWork === "tres" ? "View the installation Três" : "Listen to Três (recording)"}</span>
+              </a>
+            </p>
+          )}
+          <WorkDocumentation workId={work.id} />
         </article>
       ))}
     </main>
@@ -368,6 +380,16 @@ const categories = [
         padding: 8px 0;
       }
 
+      .work-related {
+        margin: 12px 0 0;
+        color: #999;
+        font-size: 12px;
+      }
+
+      .work-related a {
+        text-decoration: underline;
+      }
+
       .work-authors {
         margin: 0 0 12px;
         color: #999;
@@ -417,6 +439,7 @@ const categories = [
       }
     
       .work-year {
+        margin: 0 0 8px;
         font-size: 13px;
         font-weight: 400;
       }
@@ -650,16 +673,17 @@ body {
         });
       });
 
-      applyCategory(
-        new URLSearchParams(location.search).get("categoria") || ""
-      );
+      const target = location.hash
+        ? document.getElementById(decodeURIComponent(location.hash.slice(1)))?.closest<HTMLElement>("article.work")
+        : undefined;
+      const requestedCategory = new URLSearchParams(location.search).get("categoria");
+      const hasCategory = [...categoryButtons].some(button => button.dataset.category === requestedCategory);
+      const targetMatches = !target || target.dataset.categories?.split(" ").includes(requestedCategory || "");
 
-      if (location.hash) {
-        requestAnimationFrame(() => {
-          document.getElementById(
-            decodeURIComponent(location.hash.slice(1))
-          )?.scrollIntoView();
-        });
+      applyCategory(hasCategory && targetMatches ? requestedCategory ?? "" : "");
+
+      if (target) {
+        requestAnimationFrame(() => target.scrollIntoView());
       }
     </script>
     <footer class="bottom-bar" aria-hidden="true"></footer>

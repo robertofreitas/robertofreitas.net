@@ -1,4 +1,4 @@
-São vinte e duas pinturas em guache sobre madeira. Cada pintura é um frame, e os frames formam uma animação. Onze mostram um cachorro andando, e onze mostram um homem andando de quatro, que sou eu. Cada conjunto é um loop: o cachorro anda até voltar a andar, o homem anda até voltar a andar. Na parede estão os quadros; a animação, que é o que os quadros fazem juntos, está num link na descrição do trabalho.
+São vinte e duas pinturas em guache sobre madeira. Cada pintura é um frame, e os frames formam uma animação. Onze mostram um cachorro andando, e onze mostram um homem andando de quatro, que sou eu. Cada conjunto é um loop: o cachorro anda até voltar a andar, o homem anda até voltar a andar. Na parede estão os quadros; a animação, que é o que os quadros fazem juntos, pode ser vista nesta página.
 
 Se o cachorro anda e o homem anda do mesmo modo, a diferença entre eles deixa de ser evidente. Costumamos pensar nossos movimentos a partir de uma distinção entre o instinto e a vontade. Aqui, entretanto, nenhum dos dois chega a lugar algum.
 

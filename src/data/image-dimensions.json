@@ -698,5 +698,13 @@
   "galaxias/galaxias g4.jpg": {
     "width": 1196,
     "height": 1600
+  },
+  "sonar/capa1.jpg": {
+    "width": 2560,
+    "height": 1816
+  },
+  "sonar/folheto sonar 2.jpg": {
+    "width": 2560,
+    "height": 1810
   }
 }

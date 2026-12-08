@@ -7,10 +7,15 @@
     "order": 1,
     "categories": [
       "instalacao",
-      "musica"
+      "musica",
+      "escultura"
     ],
     "year": "2025–2026",
-    "titleEn": "Canoe"
+    "titleEn": "Canoe",
+    "authors": [
+      "Paloma Bosquê",
+      "Roberto Freitas"
+    ]
   },
   {
     "id": "cedro-vs-caxeta",
@@ -59,7 +64,8 @@
     "categories": [
       "pintura"
     ],
-    "titleEn": "Desire for Black"
+    "titleEn": "Desire for Black",
+    "year": "2016–2018"
   },
   {
     "id": "dois-corpos",
@@ -70,7 +76,8 @@
     "categories": [
       "instalacao"
     ],
-    "titleEn": "Two Bodies"
+    "titleEn": "Two Bodies",
+    "year": 2016
   },
   {
     "id": "dueto-sujo",
@@ -82,7 +89,8 @@
       "musica",
       "instalacao"
     ],
-    "titleEn": "Dirty Duet"
+    "titleEn": "Dirty Duet",
+    "year": 2014
   },
   {
     "id": "estudos-sobre-empatia",
@@ -107,7 +115,8 @@
       "audiovisual",
       "pintura"
     ],
-    "titleEn": "I Dog"
+    "titleEn": "I Dog",
+    "year": 2024
   },
   {
     "id": "mira",
@@ -120,7 +129,8 @@
       "pintura",
       "instalacao"
     ],
-    "titleEn": "Mira"
+    "titleEn": "Mira",
+    "year": "2020–2025"
   },
   {
     "id": "maquina-orquestra",
@@ -138,7 +148,8 @@
       "Roberto Freitas",
       "Marcelo Comparini",
       "O Grivo"
-    ]
+    ],
+    "year": "2014–2018"
   },
   {
     "id": "oco",
@@ -147,9 +158,15 @@
     "thumbnailWeb": "web/oco.webp",
     "order": 2,
     "categories": [
-      "instalacao"
+      "instalacao",
+      "escultura"
     ],
-    "titleEn": "Oco (Hollow)"
+    "titleEn": "Oco (Hollow)",
+    "year": "2025–2026",
+    "authors": [
+      "Paloma Bosquê",
+      "Roberto Freitas"
+    ]
   },
   {
     "id": "pintura-e-projecao",
@@ -161,7 +178,8 @@
       "pintura",
       "audiovisual"
     ],
-    "titleEn": "Painting and Projection"
+    "titleEn": "Painting and Projection",
+    "year": "2013–2018"
   },
   {
     "id": "psithurism",
@@ -174,7 +192,8 @@
       "pintura",
       "instalacao"
     ],
-    "titleEn": "Psithurism"
+    "titleEn": "Psithurism",
+    "year": "2024–2026"
   },
   {
     "id": "rotor",
@@ -210,10 +229,11 @@
     "order": 12,
     "categories": [
       "instalacao",
-      "musica"
+      "musica",
+      "escultura"
     ],
     "titleEn": "Sonar",
-    "year": 2016,
+    "year": "2016–2018",
     "authors": [
       "Roberto Freitas",
       "O Grivo"
@@ -245,7 +265,9 @@
     "authors": [
       "Roberto Freitas",
       "O Grivo"
-    ]
+    ],
+    "year": "2019",
+    "relatedWork": "tres"
   },
   {
     "id": "tres",
@@ -259,7 +281,8 @@
       "audiovisual"
     ],
     "titleEn": "Três",
-    "year": "2011–2016"
+    "year": "2011–2016",
+    "relatedWork": "tres-disco"
   },
   {
     "id": "galaxias",
@@ -267,9 +290,10 @@
     "titleEn": "Galaxies",
     "thumbnail": "galaxias-g1.jpg",
     "order": 4,
-    "year": "2024–2025",
+    "year": "2023–presente",
     "categories": [
       "pintura"
-    ]
+    ],
+    "yearEn": "2023–present"
   }
 ]
