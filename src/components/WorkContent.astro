@@ -260,7 +260,7 @@ const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCredit
       <div class="progressive-image" hidden>
         <img
           data-src={`/works/${work.id}/${encodeURIComponent(file)}`}
-          alt={work.title}
+          alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
           width={dimensions[`${work.id}/${file}`]?.width}
           height={dimensions[`${work.id}/${file}`]?.height}
           loading="lazy"
@@ -783,37 +783,37 @@ const EnglishCredits = englishCreditsModule?.rawContent().trim() ? englishCredit
   min-width: 0;
 }
 
-:global(#galaxia) .work-content {
+:global(#galaxias) .work-content {
   --image-row-columns: repeat(2, minmax(0, 50%));
   gap: 0;
 }
 
-:global(#galaxia) .image-row,
-:global(#galaxia) .block > .progressive-gallery {
+:global(#galaxias) .image-row,
+:global(#galaxias) .block > .progressive-gallery {
   column-gap: 6%;
   justify-content: center;
 }
 
-:global(#galaxia) .block > .progressive-gallery {
+:global(#galaxias) .block > .progressive-gallery {
   display: grid;
   grid-template-columns: var(--image-row-columns);
   row-gap: 0;
   align-items: start;
 }
 
-:global(#galaxia) .progressive-controls {
+:global(#galaxias) .progressive-controls {
   grid-column: 1 / -1;
 }
 
-:global(#galaxia) .image-row + .image-row {
+:global(#galaxias) .image-row + .image-row {
   margin-block-start: 15%;
 }
 
-:global(#galaxia) .progressive-image {
+:global(#galaxias) .progressive-image {
   margin-block-start: 30%;
 }
 
-:global(#galaxia) .painting-caption {
+:global(#galaxias) .painting-caption {
   padding-bottom: 0;
   text-align: center;
 }

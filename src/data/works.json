@@ -249,9 +249,10 @@
     "year": "2011–2016"
   },
   {
-    "id": "galaxia",
-    "title": "Galaxia",
-    "thumbnail": "galaxia-g1.jpg",
+    "id": "galaxias",
+    "title": "Galáxias",
+    "titleEn": "Galaxies",
+    "thumbnail": "galaxias-g1.jpg",
     "order": 4,
     "year": "2024–2025",
     "categories": [

@@ -108,6 +108,7 @@ const categories = [
     <main>
       {sortedWorks.map(work => (
         <article id={work.id} class="work" data-categories={work.categories.join(" ")}>
+          {work.id === "galaxias" && <span id="galaxia" aria-hidden="true"></span>}
           <h1>
             <span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span>{work.year && (
               <span class="work-year">, {work.year}</span>

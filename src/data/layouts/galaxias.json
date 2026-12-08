@@ -1,0 +1,58 @@
+[
+  {
+    "type": "image",
+    "file": "galaxias g1.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "galaxias g2.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "galaxias 1.jpg",
+    "width": 6
+  },
+  {
+    "type": "image",
+    "file": "galaxias 2.jpg",
+    "width": 6
+  },
+  {
+    "type": "text",
+    "width": 12
+  },
+  {
+    "type": "progressive-gallery",
+    "width": 12,
+    "initial": 4,
+    "step": 24,
+    "files": [
+      "galaxias 3.jpg",
+      "galaxias 4.jpg",
+      "galaxias 5.jpg",
+      "galaxias 6.jpg",
+      "galaxias 7.jpg",
+      "galaxias 8.jpg",
+      "galaxias 9.jpg",
+      "galaxias 10.jpg",
+      "galaxias 11.jpg",
+      "galaxias 12.jpg",
+      "galaxias 13.jpg",
+      "galaxias 14.jpg",
+      "galaxias 15.jpg",
+      "galaxias 16.jpg",
+      "galaxias 17.jpg",
+      "galaxias 18.jpg",
+      "galaxias 19.jpg",
+      "galaxias 20.jpg",
+      "galaxias 21.jpg",
+      "galaxias 22.jpg",
+      "galaxias 23.jpg",
+      "galaxias 24.jpg",
+      "galaxias g3.jpg",
+      "galaxias g4.jpg"
+    ]
+  }
+]
