@@ -73,7 +73,7 @@ const essays = await Promise.all(languages.map(async language => {
   }
 
   .essay-cover h1,
-  .essay :global(h2) {
+  .essay :global(.essay-bibliography > summary) {
     font-weight: normal;
     line-height: 1.15;
   }
@@ -93,12 +93,17 @@ const essays = await Promise.all(languages.map(async language => {
     text-align: left;
   }
 
-  .essay :global(h2) {
-    margin: 62px 0 14px;
+  .essay :global(.essay-bibliography > summary) {
+    margin-bottom: 14px;
     font-size: 30px;
+    cursor: pointer;
   }
 
-  .essay :global(h2 + p),
+  .essay :global(.essay-bibliography) {
+    margin-top: 62px;
+  }
+
+  .essay :global(.essay-bibliography > summary + p),
   .essay :global(.essay-image-note) {
     color: #555;
     font-size: 13px;
@@ -118,7 +123,7 @@ const essays = await Promise.all(languages.map(async language => {
       font-size: 17px;
     }
 
-    .essay :global(h2) {
+    .essay :global(.essay-bibliography > summary) {
       font-size: 25px;
     }
   }

@@ -173,7 +173,8 @@ Talvez resida aí uma dimensão ética dessa produção: na disposição de reco
 
 Não se trata necessariamente de tornar o mundo mais visível. Talvez se trate de aprender a conviver com aquilo que, mesmo permanecendo invisível, participa continuamente de nossa existência.
 
-## Bibliografia de referência
+<details class="essay-bibliography">
+<summary>Bibliografia de referência</summary>
 
 *Horizonte teórico do ensaio. Datas de publicação original; edições e traduções a definir antes da publicação.*
 
@@ -192,3 +193,5 @@ Maurice Merleau-Ponty. *A estrutura do comportamento* (1942); *Fenomenologia da 
 Eduardo Viveiros de Castro. *Os pronomes cosmológicos e o perspectivismo ameríndio* (1996); *A inconstância da alma selvagem e outros ensaios de antropologia* (2002); *Metafísicas canibais* (2009).
 
 <div class="essay-image-note">Nota sobre as imagens: fotografias do portfólio do artista e da documentação das instalações. Os créditos fotográficos individuais e as autorizações de reprodução ainda precisam ser confirmados antes da publicação.</div>
+
+</details>

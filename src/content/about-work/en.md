@@ -173,7 +173,8 @@ Perhaps an ethical dimension of this artistic practice resides here: in the will
 
 It is not necessarily a matter of making the world more visible. Perhaps it is a matter of learning to live with that which, even while remaining invisible, continually participates in our existence.
 
-## Reference bibliography
+<details class="essay-bibliography">
+<summary>Reference bibliography</summary>
 
 *Theoretical horizon of the essay. Original publication dates; specific editions and translations to be determined prior to publication.*
 
@@ -192,3 +193,5 @@ It is not necessarily a matter of making the world more visible. Perhaps it is a
 **Eduardo Viveiros de Castro.** *Cosmological Pronouns and Amerindian Perspectivism* (1996); *A inconstância da alma selvagem e outros ensaios de antropologia* (2002); *Cannibal Metaphysics* (2009).
 
 <div class="essay-image-note">Image note: photographs supplied from the artist’s portfolio and installation documentation. Individual photographic credits and reproduction permissions remain to be confirmed before publication.</div>
+
+</details>
