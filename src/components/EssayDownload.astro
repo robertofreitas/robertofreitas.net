@@ -1,0 +1,47 @@
+---
+import { essayPdfNames, type EssayLanguage } from "../lib/about-work";
+
+interface Props {
+  lang: EssayLanguage;
+}
+
+const { lang } = Astro.props;
+const label = lang === "pt"
+  ? "Baixar ensaio, mini bio e CV em PDF"
+  : "Download essay, short biography and CV as a PDF";
+---
+
+<a
+  class="essay-download"
+  href={`/sobre-o-trabalho-do-artista/${essayPdfNames[lang]}.pdf`}
+  download
+  aria-label={label}
+  title={label}
+>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+    <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+  </svg>
+  <span>{lang === "pt" ? "Baixar PDF" : "Download PDF"}</span>
+</a>
+
+<style>
+  .essay-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex: none;
+    min-height: 28px;
+    color: inherit;
+    font-size: 12px;
+    line-height: 1.3;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .essay-download:hover,
+  .essay-download:focus-visible {
+    color: #555;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>

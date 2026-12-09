@@ -2,8 +2,9 @@
 import { createSatteriMarkdownProcessor } from "@astrojs/markdown-satteri";
 import InfoLayout from "../components/InfoLayout.astro";
 import EssayFigure from "../components/EssayFigure.astro";
+import EssayDownload from "../components/EssayDownload.astro";
 import EssayWorkMenu from "../components/EssayWorkMenu.astro";
-import figures from "../data/about-work-figures.json";
+import { coverFigure, parseEssay } from "../lib/about-work";
 import { rawContent as portugueseText } from "../content/about-work/pt.md";
 import { rawContent as englishText } from "../content/about-work/en.md";
 
@@ -14,18 +15,13 @@ const languages = [
 ] as const;
 
 const essays = await Promise.all(languages.map(async language => {
-  const titleEnd = language.source.indexOf("\n");
-  const title = language.source.slice(0, titleEnd).replace(/^#\s+/, "");
-  const parts = language.source.slice(titleEnd).trim().split(/^<!-- figure:([a-z-]+) -->$/m);
-  const blocks = await Promise.all(parts.map(async (part, index) => {
-    if (index % 2 === 0) {
-      return { html: (await markdown.render(part.trim())).code };
-    }
-    const group = figures[part as keyof typeof figures];
-    if (!group) throw new Error(`Figura do ensaio sem dados: ${part}`);
-    return { group };
-  }));
-  return { ...language, title, blocks };
+  const essay = parseEssay(language.source);
+  const blocks = await Promise.all(essay.blocks.map(async block => block.type === "figure"
+    ? block
+    : { type: "text" as const, html: (await markdown.render(block.markdown)).code }
+  ));
+  const bibliographyHtml = (await markdown.render(essay.bibliography.markdown)).code;
+  return { ...language, ...essay, blocks, bibliographyHtml };
 }));
 ---
 
@@ -41,12 +37,19 @@ const essays = await Promise.all(languages.map(async language => {
     <article class="essay" data-content-language={essay.lang} lang={essay.locale} hidden={essay.lang === "en"}>
       <div class="essay-cover">
         <h1>{essay.title}</h1>
-        <EssayFigure lang={essay.lang} group={figures.cover} />
+        <EssayFigure lang={essay.lang} group={coverFigure} />
       </div>
-      {essay.blocks.map(block => block.group
+      {essay.blocks.map(block => block.type === "figure"
         ? <EssayFigure lang={essay.lang} group={block.group} />
         : <Fragment set:html={block.html} />
       )}
+      <div class="essay-bibliography">
+        <details>
+          <summary>{essay.bibliography.title}</summary>
+          <Fragment set:html={essay.bibliographyHtml} />
+        </details>
+        <EssayDownload lang={essay.lang} />
+      </div>
     </article>
   ))}
 </InfoLayout>
@@ -65,7 +68,7 @@ const essays = await Promise.all(languages.map(async language => {
 
   .essay {
     color: #161616;
-    font-size: 18px;
+    font-size: 13px;
     line-height: 1.48;
     hyphens: none;
   }
@@ -75,14 +78,14 @@ const essays = await Promise.all(languages.map(async language => {
   }
 
   .essay-cover h1,
-  .essay :global(.essay-bibliography > summary) {
+  .essay :global(.essay-bibliography summary) {
     font-weight: normal;
     line-height: 1.15;
   }
 
   .essay-cover h1 {
     margin: 0 0 clamp(26px, 4vw, 38px);
-    font-size: clamp(27px, calc(5vw - 4px), 42px);
+    font-size: 17px;
   }
 
   .essay :global(p) {
@@ -95,14 +98,22 @@ const essays = await Promise.all(languages.map(async language => {
     text-align: left;
   }
 
-  .essay :global(.essay-bibliography > summary) {
+  .essay :global(.essay-bibliography summary) {
     margin-bottom: 14px;
-    font-size: 30px;
+    font-size: 13px;
     cursor: pointer;
   }
 
-  .essay :global(.essay-bibliography) {
+  .essay-bibliography {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    align-items: start;
     margin-top: 62px;
+  }
+
+  .essay-bibliography > :global(.essay-download) {
+    margin-top: -6px;
   }
 
   @media (min-width: 800px) {
@@ -116,12 +127,8 @@ const essays = await Promise.all(languages.map(async language => {
       padding-top: 76px;
     }
 
-    .essay {
-      font-size: 17px;
-    }
-
-    .essay :global(.essay-bibliography > summary) {
-      font-size: 25px;
+    .essay :global(.essay-bibliography summary) {
+      font-size: 11px;
     }
   }
 </style>

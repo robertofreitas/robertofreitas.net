@@ -1,24 +1,13 @@
 ---
-import works from "../data/works.json";
-
-type Language = "pt" | "en";
+import { essayCaption, type EssayFigureGroup, type EssayLanguage } from "../lib/about-work";
 
 interface Props {
-  lang: Language;
-  group: {
-    work: string;
-    captionPt: string;
-    captionEnSuffix?: string;
-    images: { src: string; width: number; height: number; columnWidth: number }[];
-  };
+  lang: EssayLanguage;
+  group: EssayFigureGroup;
 }
 
 const { lang, group } = Astro.props;
-const work = works.find(work => work.id === group.work);
-if (!work) throw new Error(`Obra ausente para a legenda do ensaio: ${group.work}`);
-const caption = lang === "en"
-  ? `${work.titleEn || work.title}${group.captionEnSuffix ?? ""}`
-  : group.captionPt;
+const caption = essayCaption(group, lang);
 const columns = group.images.map(photo => `minmax(0, ${photo.width / photo.height}fr)`).join(" ");
 
 function assetUrl(path: string) {

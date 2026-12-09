@@ -18,7 +18,7 @@ function writeText(doc, text, options) {
   });
 }
 
-export async function createCvPdf(language, biography, cv) {
+export async function openPortfolioDocument(language, title) {
   const [latin, cyrillic, portrait] = await Promise.all([
     readFile(new URL(import.meta.resolve("@fontsource/roboto/files/roboto-latin-400-normal.woff"))),
     readFile(new URL(import.meta.resolve("@fontsource/roboto/files/roboto-cyrillic-400-normal.woff"))),
@@ -28,7 +28,7 @@ export async function createCvPdf(language, biography, cv) {
     size: "A4",
     margin,
     lang: language,
-    info: { Title: "CV — Roberto Freitas", Author: "Roberto Freitas" }
+    info: { Title: title, Author: "Roberto Freitas" }
   });
   const chunks = [];
   const output = new Promise((resolve, reject) => {
@@ -39,6 +39,10 @@ export async function createCvPdf(language, biography, cv) {
 
   doc.registerFont("Roboto", latin);
   doc.registerFont("RobotoCyrillic", cyrillic);
+  return { doc, output, portrait };
+}
+
+export function appendCv(doc, biography, cv, portrait) {
   doc.font("Roboto").fontSize(19).text("Roberto Freitas");
   doc.moveDown(0.65);
 
@@ -73,7 +77,11 @@ export async function createCvPdf(language, biography, cv) {
       doc.y += afterParagraph;
     }
   }
+}
 
+export async function createCvPdf(language, biography, cv) {
+  const { doc, output, portrait } = await openPortfolioDocument(language, "CV — Roberto Freitas");
+  appendCv(doc, biography, cv, portrait);
   doc.end();
   return output;
 }
