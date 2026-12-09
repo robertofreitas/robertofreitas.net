@@ -1,0 +1,115 @@
+---
+type Language = "pt" | "en";
+
+interface Props {
+  lang: Language;
+  group: {
+    work: string;
+    caption: Record<Language, string>;
+    images: { src: string; width: number; height: number; columnWidth: number }[];
+  };
+}
+
+const { lang, group } = Astro.props;
+const caption = group.caption[lang];
+const columns = group.images.map(photo => `minmax(0, ${photo.width / photo.height}fr)`).join(" ");
+
+function assetUrl(path: string) {
+  // Git stores these names in NFC. The local macOS filesystem exposes them in NFD.
+  const filename = import.meta.env.DEV && process.platform === "darwin" ? path.normalize("NFD") : path;
+  return filename.split("/").map(encodeURIComponent).join("/");
+}
+---
+
+<figure class:list={["essay-figure", { "essay-single-photo": group.images.length === 1 }]}
+  style={group.images.length === 1 ? `--single-photo-width: ${group.images[0].columnWidth}%` : undefined}>
+  <div class:list={["essay-photo-row", {
+    "essay-photo-group": group.images.length > 1,
+    "essay-photo-trio": group.images.length === 3,
+  }]} style={`--photo-columns: ${columns}`}>
+    {group.images.map(photo => (
+      <div class="essay-photo-cell">
+        <img
+          src={assetUrl(photo.src)}
+          alt={caption}
+          width={photo.width}
+          height={photo.height}
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    ))}
+  </div>
+  <figcaption><a href={`/works/#${group.work}`}>{caption}</a></figcaption>
+</figure>
+
+<style>
+  .essay-figure {
+    margin: 0 0 1.65rem;
+  }
+
+  .essay-single-photo {
+    width: max-content;
+    min-width: var(--single-photo-width);
+    max-width: 100%;
+  }
+
+  .essay-single-photo .essay-photo-row {
+    contain: inline-size;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .essay-photo-row {
+    display: grid;
+    grid-template-columns: var(--photo-columns);
+    align-items: start;
+    gap: 6px;
+  }
+
+  .essay-photo-trio {
+    gap: 12px;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    color: #555;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  figcaption a {
+    color: inherit;
+    text-decoration: none;
+    text-underline-offset: 3px;
+  }
+
+  figcaption a:hover,
+  figcaption a:focus-visible {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 520px) {
+    .essay-single-photo {
+      min-width: min(100%, 22rem);
+    }
+
+    .essay-single-photo img {
+      max-width: none;
+    }
+
+    .essay-photo-row {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 8px;
+    }
+
+    img {
+      max-width: 22rem;
+    }
+  }
+</style>

@@ -1,7 +1,31 @@
 ---
+import { createSatteriMarkdownProcessor } from "@astrojs/markdown-satteri";
 import InfoLayout from "../components/InfoLayout.astro";
-import { Content as PortugueseEssay } from "../content/about-work/pt.md";
-import { Content as EnglishEssay } from "../content/about-work/en.md";
+import EssayFigure from "../components/EssayFigure.astro";
+import figures from "../data/about-work-figures.json";
+import { rawContent as portugueseText } from "../content/about-work/pt.md";
+import { rawContent as englishText } from "../content/about-work/en.md";
+
+const markdown = await createSatteriMarkdownProcessor({ syntaxHighlight: false });
+const languages = [
+  { lang: "pt", locale: "pt-BR", source: portugueseText() },
+  { lang: "en", locale: "en-GB", source: englishText() },
+] as const;
+
+const essays = await Promise.all(languages.map(async language => {
+  const titleEnd = language.source.indexOf("\n");
+  const title = language.source.slice(0, titleEnd).replace(/^#\s+/, "");
+  const parts = language.source.slice(titleEnd).trim().split(/^<!-- figure:([a-z-]+) -->$/m);
+  const blocks = await Promise.all(parts.map(async (part, index) => {
+    if (index % 2 === 0) {
+      return { html: (await markdown.render(part.trim())).code };
+    }
+    const group = figures[part as keyof typeof figures];
+    if (!group) throw new Error(`Figura do ensaio sem dados: ${part}`);
+    return { group };
+  }));
+  return { ...language, title, blocks };
+}));
 ---
 
 <InfoLayout
@@ -11,96 +35,91 @@ import { Content as EnglishEssay } from "../content/about-work/en.md";
   description="A opacidade das coisas, ensaio sobre a produção artística de Roberto Freitas."
   descriptionEn="The Opacity of Things, an essay on Roberto Freitas’s artistic practice."
 >
-  <article class="essay" data-content-language="pt" lang="pt-BR">
-    <PortugueseEssay />
-  </article>
-  <article class="essay" data-content-language="en" lang="en-GB" hidden>
-    <EnglishEssay />
-  </article>
+  {essays.map(essay => (
+    <article class="essay" data-content-language={essay.lang} lang={essay.locale} hidden={essay.lang === "en"}>
+      <div class="essay-cover">
+        <h1>{essay.title}</h1>
+        <EssayFigure lang={essay.lang} group={figures.cover} />
+      </div>
+      {essay.blocks.map(block => block.group
+        ? <EssayFigure lang={essay.lang} group={block.group} />
+        : <Fragment set:html={block.html} />
+      )}
+    </article>
+  ))}
 </InfoLayout>
 
 <style>
+  :global(body:has(main > .essay)) {
+    background: #fff;
+  }
+
+  :global(main:has(> .essay)) {
+    width: min(42rem, calc(100% - 48px));
+    max-width: none;
+    margin-inline: auto;
+    padding-block: 104px 96px;
+  }
+
   .essay {
-    --reading-width: 34rem;
-    font-size: 15px;
-    line-height: 1.75;
+    color: #161616;
+    font-size: 18px;
+    line-height: 1.48;
     hyphens: none;
   }
 
-  .essay :global(h1),
-  .essay :global(p),
-  .essay :global(.essay-bibliography) {
-    max-width: var(--reading-width);
-    margin-inline: auto;
+  .essay-cover {
+    margin-bottom: clamp(48px, 8vw, 100px);
   }
 
-  .essay :global(h1) {
-    font-size: 18px;
+  .essay-cover h1,
+  .essay :global(h2) {
     font-weight: normal;
-    margin-block: 0 32px;
+    line-height: 1.15;
+  }
+
+  .essay-cover h1 {
+    margin: 0 0 clamp(26px, 4vw, 38px);
+    font-size: clamp(27px, calc(5vw - 4px), 42px);
   }
 
   .essay :global(p) {
-    margin-block: 0 1.25em;
+    margin-block: 0 1.12em;
     text-align: justify;
   }
 
-  .essay :global(.essay-images) {
-    max-width: var(--reading-width);
-    margin: 42px auto;
-  }
-
-  .essay :global(.essay-wide) {
-    max-width: 100%;
-  }
-
   .essay :global(p:has(br)) {
+    margin-inline-start: 1.3em;
     text-align: left;
   }
 
-  .essay :global(figure) {
-    margin: 0;
+  .essay :global(h2) {
+    margin: 62px 0 14px;
+    font-size: 30px;
   }
 
-  .essay :global(img) {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-
-  .essay :global(figcaption) {
-    margin-top: 6px;
-    color: #999;
-    font-size: 12px;
-  }
-
-  .essay :global(figcaption a) {
-    color: inherit;
-    text-underline-offset: 3px;
-  }
-
-  .essay :global(.essay-bibliography) {
-    margin-block: 40px 0;
-    color: #999;
+  .essay :global(h2 + p),
+  .essay :global(.essay-image-note) {
+    color: #555;
     font-size: 13px;
+    line-height: 1.5;
   }
 
-  .essay :global(summary) {
-    cursor: pointer;
-  }
-
-  .essay :global(summary + p) {
-    margin-top: 1em;
+  .essay :global(.essay-image-note) {
+    margin-top: 2rem;
   }
 
   @media (max-width: 600px) {
-    .essay {
-      font-size: 14px;
-      line-height: 1.65;
+    :global(main:has(> .essay)) {
+      padding-top: 76px;
     }
 
-    .essay :global(.essay-images) {
-      margin-block: 32px;
+    .essay {
+      font-size: 17px;
+    }
+
+    .essay :global(h2) {
+      font-size: 25px;
     }
   }
 </style>
