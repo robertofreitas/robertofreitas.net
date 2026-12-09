@@ -22,7 +22,7 @@
     "title": "Cedro vs. Caxeta",
     "thumbnail": "cedro-vs-caxeta.jpg",
     "thumbnailWeb": "web/cedro-vs-caxeta.webp",
-    "order": 15,
+    "order": 16,
     "categories": [
       "instalacao"
     ],
@@ -34,7 +34,7 @@
     "title": "Cilindro",
     "thumbnail": "cilindro.jpg",
     "thumbnailWeb": "web/cilindro.webp",
-    "order": 8,
+    "order": 9,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -47,7 +47,7 @@
     "title": "Como Desafinar o Coro dos Contentes",
     "thumbnail": "como-desafinar-o-coro-dos-contentes.jpg",
     "thumbnailWeb": "web/como-desafinar-o-coro-dos-contentes.webp",
-    "order": 18,
+    "order": 19,
     "categories": [
       "instalacao",
       "musica"
@@ -60,7 +60,7 @@
     "title": "Desejo de Preto",
     "thumbnail": "desejo-de-preto.jpg",
     "thumbnailWeb": "web/desejo-de-preto.webp",
-    "order": 19,
+    "order": 20,
     "categories": [
       "pintura"
     ],
@@ -72,7 +72,7 @@
     "title": "Dois Corpos",
     "thumbnail": "dois-corpos.jpg",
     "thumbnailWeb": "web/dois-corpos.webp",
-    "order": 21,
+    "order": 22,
     "categories": [
       "instalacao"
     ],
@@ -84,7 +84,7 @@
     "title": "Dueto Sujo",
     "thumbnail": "dueto-sujo.jpg",
     "thumbnailWeb": "web/dueto-sujo.webp",
-    "order": 14,
+    "order": 15,
     "categories": [
       "musica",
       "instalacao"
@@ -97,7 +97,7 @@
     "title": "Estudos sobre Empatia",
     "thumbnail": "estudos-sobre-empatia.jpg",
     "thumbnailWeb": "web/estudos-sobre-empatia.webp",
-    "order": 17,
+    "order": 18,
     "categories": [
       "pintura",
       "instalacao"
@@ -110,7 +110,7 @@
     "title": "Eu Cachorro",
     "thumbnail": "eu-cachorro.jpg",
     "thumbnailWeb": "web/eu-cachorro.webp",
-    "order": 16,
+    "order": 17,
     "categories": [
       "audiovisual",
       "pintura"
@@ -123,7 +123,7 @@
     "title": "Mira",
     "thumbnail": "mira.png",
     "thumbnailWeb": "web/mira.webp",
-    "order": 6,
+    "order": 7,
     "categories": [
       "audiovisual",
       "pintura",
@@ -137,7 +137,7 @@
     "title": "Máquina Orquestra",
     "thumbnail": "maquina-orquestra.jpg",
     "thumbnailWeb": "web/maquina-orquestra.webp",
-    "order": 5,
+    "order": 6,
     "categories": [
       "instalacao",
       "musica",
@@ -173,7 +173,7 @@
     "title": "Pintura e Projeção",
     "thumbnail": "pintura-e-projecao.jpg",
     "thumbnailWeb": "web/pintura-e-projecao.webp",
-    "order": 9,
+    "order": 10,
     "categories": [
       "pintura",
       "audiovisual"
@@ -200,7 +200,7 @@
     "title": "Rotor",
     "thumbnail": "rotor.jpg",
     "thumbnailWeb": "web/rotor.webp",
-    "order": 7,
+    "order": 8,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -213,7 +213,7 @@
     "title": "Sobre Queda ou Desejo de Flutuação",
     "thumbnail": "sobre-queda.jpg",
     "thumbnailWeb": "web/sobre-queda.webp",
-    "order": 20,
+    "order": 21,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -226,7 +226,7 @@
     "title": "Sonar",
     "thumbnail": "sonar.jpg",
     "thumbnailWeb": "web/sonar.webp",
-    "order": 12,
+    "order": 13,
     "categories": [
       "instalacao",
       "musica",
@@ -244,7 +244,7 @@
     "title": "Travelling",
     "thumbnail": "travelling.jpg",
     "thumbnailWeb": "web/travelling.webp",
-    "order": 10,
+    "order": 11,
     "categories": [
       "instalacao",
       "audiovisual"
@@ -257,7 +257,7 @@
     "title": "Três (gravação)",
     "thumbnail": "tres-disco.jpg",
     "thumbnailWeb": "web/tres-disco.webp",
-    "order": 13,
+    "order": 14,
     "categories": [
       "musica"
     ],
@@ -274,7 +274,7 @@
     "title": "Três",
     "thumbnail": "tres.jpg",
     "thumbnailWeb": "web/tres.webp",
-    "order": 11,
+    "order": 12,
     "categories": [
       "instalacao",
       "musica",
@@ -295,5 +295,18 @@
       "pintura"
     ],
     "yearEn": "2023–present"
+  },
+  {
+    "id": "a-vida-e-o-pensamento-da-terra",
+    "title": "A vida é o pensamento da terra",
+    "titleEn": "A vida é o pensamento da terra — Life Is the Thought of the Earth",
+    "thumbnail": "a-vida-e-o-pensamento-da-terra.webp",
+    "order": 5,
+    "year": "2019–2023",
+    "categories": [
+      "instalacao",
+      "audiovisual",
+      "musica"
+    ]
   }
 ]

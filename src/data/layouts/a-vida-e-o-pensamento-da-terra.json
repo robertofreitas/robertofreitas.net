@@ -1,0 +1,458 @@
+[
+  {
+    "type": "editorial-montage",
+    "width": 12,
+    "subtitle": {
+      "pt": "Concerto audiovisual · 15 minutos",
+      "en": "Audiovisual concert · 15 minutes"
+    },
+    "sections": [
+      {
+        "type": "hero",
+        "image": {
+          "src": "/images/a-vida-e-o-pensamento-da-terra/01.webp",
+          "alt": {
+            "pt": "Imagem de arquivo 75",
+            "en": "Archive image 75"
+          },
+          "width": 990,
+          "height": 1400
+        }
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/02.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 2",
+              "en": "Archive image 2"
+            },
+            "width": 1400,
+            "height": 1104
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/03.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 73",
+              "en": "Archive image 73"
+            },
+            "width": 1400,
+            "height": 992
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/04.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 32",
+              "en": "Archive image 32"
+            },
+            "width": 1400,
+            "height": 1150
+          }
+        ],
+        "crop": "4:3"
+      },
+      {
+        "type": "video",
+        "url": "https://player.mediadelivery.net/embed/820710/a1b14032-10a0-46c3-beb3-b81dda92ac1f?autoplay=true&loop=true&muted=true&preload=true&responsive=true",
+        "title": {
+          "pt": "Excerto do filme em três canais",
+          "en": "Excerpt from the three-channel film"
+        },
+        "caption": {
+          "pt": "Excerto do filme em três canais, 30 segundos. A trilha sonora é executada ao vivo pelos instrumentos da instalação.",
+          "en": "Excerpt from the three-channel film, 30 seconds. The soundtrack is performed live by the instruments of the installation."
+        }
+      },
+      {
+        "type": "poem",
+        "text": {
+          "pt": "Sob seus pés corre um rio que escuta seus passos",
+          "en": "Beneath your feet flows a river that listens to your footsteps"
+        }
+      },
+      {
+        "type": "text",
+        "text": {
+          "pt": "Como criar parentesco?",
+          "en": "How to create kinship?"
+        }
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/05.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 51",
+              "en": "Archive image 51"
+            },
+            "width": 1301,
+            "height": 968
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/06.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 50",
+              "en": "Archive image 50"
+            },
+            "width": 972,
+            "height": 704
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/07.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 52",
+              "en": "Archive image 52"
+            },
+            "width": 1305,
+            "height": 968
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/08.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 59",
+              "en": "Archive image 59"
+            },
+            "width": 1305,
+            "height": 968
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/09.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 53",
+              "en": "Archive image 53"
+            },
+            "width": 704,
+            "height": 968
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/10.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 58",
+              "en": "Archive image 58"
+            },
+            "width": 704,
+            "height": 972
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/11.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 62",
+              "en": "Archive image 62"
+            },
+            "width": 1400,
+            "height": 664
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/12.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 63",
+              "en": "Archive image 63"
+            },
+            "width": 1400,
+            "height": 788
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/13.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 65",
+              "en": "Archive image 65"
+            },
+            "width": 1305,
+            "height": 968
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/14.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 67",
+              "en": "Archive image 67"
+            },
+            "width": 1305,
+            "height": 968
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/15.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 69",
+              "en": "Archive image 69"
+            },
+            "width": 1305,
+            "height": 955
+          }
+        ]
+      },
+      {
+        "type": "caption",
+        "text": {
+          "pt": "Fotografias históricas: Acervo do Arquivo Público da Cidade de Belo Horizonte.",
+          "en": "Historical photographs: Public Archives of the City of Belo Horizonte."
+        }
+      },
+      {
+        "type": "space"
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/16.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 70",
+              "en": "Archive image 70"
+            },
+            "width": 1400,
+            "height": 597
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/17.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 71",
+              "en": "Archive image 71"
+            },
+            "width": 1293,
+            "height": 554
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/18.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 72",
+              "en": "Archive image 72"
+            },
+            "width": 1400,
+            "height": 600
+          }
+        ]
+      },
+      {
+        "type": "caption",
+        "text": {
+          "pt": "Projeto coreográfico de caminhada e olhares com estudo das curvas de nível. Acrílico sobre papel, 475 × 165 cm.",
+          "en": "Choreographic plan for walking and gazes, with a study of contour lines. Acrylic on paper, 475 × 165 cm."
+        }
+      },
+      {
+        "type": "poem",
+        "text": {
+          "pt": "Hoje a terra está viva e nos pensa\nvivemos na brecha da autonomia do seu pensamento.",
+          "en": "Today the earth is alive and thinks us\nwe live in the gap of the autonomy of its thought."
+        }
+      },
+      {
+        "type": "text",
+        "text": {
+          "pt": "A trilha sonora é ao vivo, uma espécie de máquina performativa.",
+          "en": "The soundtrack is live, a kind of performative machine."
+        }
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/19.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 13",
+              "en": "Archive image 13"
+            },
+            "width": 1400,
+            "height": 1150
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/20.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 17",
+              "en": "Archive image 17"
+            },
+            "width": 1400,
+            "height": 1150
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/21.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 25",
+              "en": "Archive image 25"
+            },
+            "width": 1400,
+            "height": 1150
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/22.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 14",
+              "en": "Archive image 14"
+            },
+            "width": 1400,
+            "height": 869
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/23.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 18",
+              "en": "Archive image 18"
+            },
+            "width": 1400,
+            "height": 852
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/24.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 26",
+              "en": "Archive image 26"
+            },
+            "width": 1400,
+            "height": 861
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/25.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 19",
+              "en": "Archive image 19"
+            },
+            "width": 1400,
+            "height": 1150
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/26.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 23",
+              "en": "Archive image 23"
+            },
+            "width": 1400,
+            "height": 1150
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/27.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 20",
+              "en": "Archive image 20"
+            },
+            "width": 1400,
+            "height": 838
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/28.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 24",
+              "en": "Archive image 24"
+            },
+            "width": 1400,
+            "height": 859
+          }
+        ]
+      },
+      {
+        "type": "space"
+      },
+      {
+        "type": "text",
+        "text": {
+          "pt": "Com o apoio do Rumos Itaú Cultural, a pesquisa se desdobrou em um ano de trabalho na Serra da Mantiqueira.",
+          "en": "With the support of Rumos Itaú Cultural, the research unfolded into a year of work in Serra da Mantiqueira."
+        }
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/29.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 35",
+              "en": "Archive image 35"
+            },
+            "width": 986,
+            "height": 665
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/30.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 40",
+              "en": "Archive image 40"
+            },
+            "width": 985,
+            "height": 665
+          },
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/31.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 46",
+              "en": "Archive image 46"
+            },
+            "width": 984,
+            "height": 665
+          }
+        ]
+      },
+      {
+        "type": "image-row",
+        "images": [
+          {
+            "src": "/images/a-vida-e-o-pensamento-da-terra/32.webp",
+            "alt": {
+              "pt": "Imagem de arquivo 1",
+              "en": "Archive image 1"
+            },
+            "width": 1400,
+            "height": 1150
+          }
+        ]
+      },
+      {
+        "type": "poem",
+        "text": {
+          "pt": "Entre nas minhas águas\ne sinta a corrente\nQue é contracorrente do seu mundo\nE quando sair não deixe minha correnteza sair de você",
+          "en": "Enter my waters\nand feel the current\nThat runs counter to your world\nAnd when you leave do not let my current leave you"
+        }
+      }
+    ]
+  }
+]

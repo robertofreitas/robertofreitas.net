@@ -155,7 +155,9 @@ const categories = categoryCatalog.filter(category =>
               </a>
             </p>
           )}
-          <WorkDocumentation workId={work.id} />
+          {!layouts[work.id]?.some(block => block.type === "editorial-montage") && (
+            <WorkDocumentation workId={work.id} />
+          )}
         </article>
       ))}
     </main>

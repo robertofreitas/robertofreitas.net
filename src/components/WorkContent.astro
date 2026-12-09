@@ -3,6 +3,8 @@ import captions from "../data/image-captions.json";
 import AudioPlayer from "./AudioPlayer.astro";
 import ExpandableText from "./ExpandableText.astro";
 import EditorialSequence from "./EditorialSequence.astro";
+import EditorialMontage from "./EditorialMontage.astro";
+import WorkDocumentation from "./WorkDocumentation.astro";
 import dimensions from "../data/image-dimensions.json";
 
 const { work, blocks } = Astro.props;
@@ -361,6 +363,17 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
           previewBlocks={block.previewBlocks}
           interview={block.interview}
         />
+      )}
+
+      {block.type === "editorial-montage" && TextContent && EnglishText && (
+        <EditorialMontage
+          subtitle={block.subtitle}
+          sections={block.sections}
+          Portuguese={TextContent}
+          English={EnglishText}
+        >
+          <WorkDocumentation workId={work.id} />
+        </EditorialMontage>
       )}
 
       {block.type === "editorial-sequence" && (

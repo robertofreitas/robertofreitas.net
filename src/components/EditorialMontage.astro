@@ -1,0 +1,233 @@
+---
+type Bilingual = { pt: string; en: string };
+
+type MontageImage = {
+  src: string;
+  width: number;
+  height: number;
+  alt: Bilingual;
+};
+
+type Section =
+  | { type: "hero"; image: MontageImage }
+  | { type: "image-row"; images: MontageImage[]; crop?: "4:3" }
+  | { type: "video"; url: string; title: Bilingual; caption: Bilingual }
+  | { type: "poem" | "text" | "caption"; text: Bilingual }
+  | { type: "space" };
+
+interface Props {
+  subtitle: Bilingual;
+  sections: Section[];
+  Portuguese: any;
+  English: any;
+}
+
+const { subtitle, sections, Portuguese, English } = Astro.props;
+const videoEnd = sections.findIndex(section => section.type === "video") + 1;
+const groups = videoEnd
+  ? [
+      { container: "div", sections: sections.slice(0, videoEnd) },
+      { container: "details", sections: sections.slice(videoEnd) },
+    ] as const
+  : [{ container: "div", sections }] as const;
+---
+
+<div class="montage">
+  <p class="montage-subtitle">
+    <span data-content-language="pt">{subtitle.pt}</span>
+    <span data-content-language="en" hidden>{subtitle.en}</span>
+  </p>
+
+  {groups.map(({ container: Container, sections: group }, index) => (
+    <Container class:list={[{ "montage-continuation": Container === "details" }]}>
+      {Container === "details" && (
+        <summary>
+          <span class="montage-more">
+            <span data-content-language="pt">Ver mais</span>
+            <span data-content-language="en" hidden>View more</span>
+          </span>
+          <span class="montage-less">
+            <span data-content-language="pt">Recolher</span>
+            <span data-content-language="en" hidden>Collapse</span>
+          </span>
+        </summary>
+      )}
+
+      {group.map(section => (
+        <>
+          {section.type === "hero" && (
+            <div class="montage-hero">
+              <img
+                src={section.image.src}
+                width={section.image.width}
+                height={section.image.height}
+                alt={section.image.alt.pt}
+                data-alt-pt={section.image.alt.pt}
+                data-alt-en={section.image.alt.en}
+                loading="lazy"
+              />
+              <div class="montage-prose">
+                <div data-content-language="pt"><Portuguese /></div>
+                <div data-content-language="en" hidden><English /></div>
+              </div>
+            </div>
+          )}
+
+          {section.type === "image-row" && (
+            <div class:list={["montage-row", { "montage-crop": section.crop === "4:3" }]}>
+              {section.images.map(image => (
+                <img
+                  src={image.src}
+                  width={image.width}
+                  height={image.height}
+                  alt={image.alt.pt}
+                  data-alt-pt={image.alt.pt}
+                  data-alt-en={image.alt.en}
+                  loading="lazy"
+                />
+              ))}
+            </div>
+          )}
+
+          {section.type === "video" && (
+            <figure class="montage-video">
+              <iframe
+                src={section.url}
+                title={section.title.pt}
+                data-title-pt={section.title.pt}
+                data-title-en={section.title.en}
+                loading="lazy"
+                allow="accelerometer; gyroscope; autoplay; encrypted-media; fullscreen; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+              <figcaption class="montage-caption">
+                <span data-content-language="pt">{section.caption.pt}</span>
+                <span data-content-language="en" hidden>{section.caption.en}</span>
+              </figcaption>
+            </figure>
+          )}
+
+          {(section.type === "poem" || section.type === "text" || section.type === "caption") && (
+            <p class={`montage-${section.type}`}>
+              <span data-content-language="pt">{section.text.pt}</span>
+              <span data-content-language="en" hidden>{section.text.en}</span>
+            </p>
+          )}
+
+          {section.type === "space" && <div class="montage-space" aria-hidden="true"></div>}
+        </>
+      ))}
+      {index === groups.length - 1 && <slot />}
+    </Container>
+  ))}
+</div>
+
+<style>
+  .montage {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  .montage img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .montage-subtitle,
+  .montage-caption {
+    color: #999;
+    font-size: 12px;
+  }
+
+  .montage-subtitle {
+    margin: 0;
+  }
+
+  .montage-hero {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: center;
+    margin: 20px 0;
+  }
+
+  .montage-prose {
+    text-align: justify;
+  }
+
+  .montage-prose :global(p) {
+    margin: 0 0 16px;
+  }
+
+  .montage-prose :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .montage-row {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 3px;
+    align-items: start;
+  }
+
+  .montage-row + .montage-row {
+    margin-top: 3px;
+  }
+
+  .montage-crop img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  .montage-video {
+    margin: 18px 0;
+  }
+
+  .montage-video iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
+
+  .montage-caption {
+    margin: 6px 0 0;
+  }
+
+  .montage-continuation > summary {
+    color: #999;
+    font-size: 12px;
+    cursor: pointer;
+  }
+
+  .montage-continuation:not([open]) > :global(:not(summary)),
+  .montage-continuation:not([open]) .montage-less,
+  .montage-continuation[open] .montage-more {
+    display: none;
+  }
+
+  .montage-poem {
+    margin: 0;
+    padding: 45px 10px;
+    text-align: center;
+    white-space: pre-line;
+    line-height: 1.7;
+  }
+
+  .montage-text {
+    margin: 16px 0;
+  }
+
+  .montage-space {
+    height: 25px;
+  }
+
+  @media (max-width: 650px) {
+    .montage-hero {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+  }
+</style>
