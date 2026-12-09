@@ -103,17 +103,6 @@ const essays = await Promise.all(languages.map(async language => {
     margin-top: 62px;
   }
 
-  .essay :global(.essay-bibliography > summary + p),
-  .essay :global(.essay-image-note) {
-    color: #555;
-    font-size: 13px;
-    line-height: 1.5;
-  }
-
-  .essay :global(.essay-image-note) {
-    margin-top: 2rem;
-  }
-
   @media (max-width: 600px) {
     :global(main:has(> .essay)) {
       padding-top: 76px;

@@ -176,8 +176,6 @@ It is not necessarily a matter of making the world more visible. Perhaps it is a
 <details class="essay-bibliography">
 <summary>Reference bibliography</summary>
 
-*Theoretical horizon of the essay. Original publication dates; specific editions and translations to be determined prior to publication.*
-
 **Georges Bataille.** *The Notion of Expenditure* (1933); *The Accursed Share* (1949); *Theory of Religion* (1973).
 
 **Henri Bergson.** *Time and Free Will: An Essay on the Immediate Data of Consciousness* (1889); *Matter and Memory* (1896); *Creative Evolution* (1907); *The Creative Mind: An Introduction to Metaphysics* (1934).
@@ -191,7 +189,5 @@ It is not necessarily a matter of making the world more visible. Perhaps it is a
 **Maurice Merleau-Ponty.** *The Structure of Behavior* (1942); *Phenomenology of Perception* (1945); *Eye and Mind* (1961); *The Visible and the Invisible* (1964); *Nature* (1995).
 
 **Eduardo Viveiros de Castro.** *Cosmological Pronouns and Amerindian Perspectivism* (1996); *A inconstância da alma selvagem e outros ensaios de antropologia* (2002); *Cannibal Metaphysics* (2009).
-
-<div class="essay-image-note">Image note: photographs supplied from the artist’s portfolio and installation documentation. Individual photographic credits and reproduction permissions remain to be confirmed before publication.</div>
 
 </details>

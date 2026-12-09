@@ -176,8 +176,6 @@ Não se trata necessariamente de tornar o mundo mais visível. Talvez se trate d
 <details class="essay-bibliography">
 <summary>Bibliografia de referência</summary>
 
-*Horizonte teórico do ensaio. Datas de publicação original; edições e traduções a definir antes da publicação.*
-
 Georges Bataille. *A noção de dispêndio* (1933); *A parte maldita* (1949); *Teoria da religião* (1973).
 
 Henri Bergson. *Ensaio sobre os dados imediatos da consciência* (1889); *Matéria e memória* (1896); *A evolução criadora* (1907); *O pensamento e o movente* (1934).
@@ -191,7 +189,5 @@ Jacques Derrida. *Gramatologia* (1967); *A escritura e a diferença* (1967); *Ma
 Maurice Merleau-Ponty. *A estrutura do comportamento* (1942); *Fenomenologia da percepção* (1945); *O olho e o espírito* (1961); *O visível e o invisível* (1964); *A natureza* (1995).
 
 Eduardo Viveiros de Castro. *Os pronomes cosmológicos e o perspectivismo ameríndio* (1996); *A inconstância da alma selvagem e outros ensaios de antropologia* (2002); *Metafísicas canibais* (2009).
-
-<div class="essay-image-note">Nota sobre as imagens: fotografias do portfólio do artista e da documentação das instalações. Os créditos fotográficos individuais e as autorizações de reprodução ainda precisam ser confirmados antes da publicação.</div>
 
 </details>
