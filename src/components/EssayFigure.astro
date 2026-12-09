@@ -1,17 +1,24 @@
 ---
+import works from "../data/works.json";
+
 type Language = "pt" | "en";
 
 interface Props {
   lang: Language;
   group: {
     work: string;
-    caption: Record<Language, string>;
+    captionPt: string;
+    captionEnSuffix?: string;
     images: { src: string; width: number; height: number; columnWidth: number }[];
   };
 }
 
 const { lang, group } = Astro.props;
-const caption = group.caption[lang];
+const work = works.find(work => work.id === group.work);
+if (!work) throw new Error(`Obra ausente para a legenda do ensaio: ${group.work}`);
+const caption = lang === "en"
+  ? `${work.titleEn || work.title}${group.captionEnSuffix ?? ""}`
+  : group.captionPt;
 const columns = group.images.map(photo => `minmax(0, ${photo.width / photo.height}fr)`).join(" ");
 
 function assetUrl(path: string) {

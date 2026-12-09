@@ -2,6 +2,7 @@
 import { createSatteriMarkdownProcessor } from "@astrojs/markdown-satteri";
 import InfoLayout from "../components/InfoLayout.astro";
 import EssayFigure from "../components/EssayFigure.astro";
+import EssayWorkMenu from "../components/EssayWorkMenu.astro";
 import figures from "../data/about-work-figures.json";
 import { rawContent as portugueseText } from "../content/about-work/pt.md";
 import { rawContent as englishText } from "../content/about-work/en.md";
@@ -35,6 +36,7 @@ const essays = await Promise.all(languages.map(async language => {
   description="A opacidade das coisas, ensaio sobre a produção artística de Roberto Freitas."
   descriptionEn="The Opacity of Things, an essay on Roberto Freitas’s artistic practice."
 >
+  <EssayWorkMenu />
   {essays.map(essay => (
     <article class="essay" data-content-language={essay.lang} lang={essay.locale} hidden={essay.lang === "en"}>
       <div class="essay-cover">
@@ -101,6 +103,12 @@ const essays = await Promise.all(languages.map(async language => {
 
   .essay :global(.essay-bibliography) {
     margin-top: 62px;
+  }
+
+  @media (min-width: 800px) {
+    :global(main:has(> .essay)) {
+      width: min(42rem, 70vw);
+    }
   }
 
   @media (max-width: 600px) {

@@ -1,0 +1,89 @@
+---
+import works from "../data/works.json";
+import { categoryCatalog, matchesCategory } from "../lib/work-categories";
+
+const sortedWorks = [...works].sort((a, b) => a.order - b.order);
+const categories = categoryCatalog.filter(category =>
+  sortedWorks.some(work => matchesCategory(work.categories, category))
+);
+---
+
+<details class="essay-work-menu" open>
+  <summary data-i18n="works">Trabalhos</summary>
+  <nav>
+    <a class="menu-heading" href="/" data-i18n="works">Trabalhos</a>
+    {sortedWorks.map(work => (
+      <a href={`/works/#${work.id}`} title={work.title} data-title-pt={work.title} data-title-en={work.titleEn || work.title}>
+        <span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span>
+      </a>
+    ))}
+    <div class="menu-heading category-heading" data-i18n="categories">Categorias</div>
+    {categories.map(category => (
+      <a href={`/?categoria=${category.id}`} data-i18n={category.id}>{category.title}</a>
+    ))}
+  </nav>
+</details>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>(".essay-work-menu");
+  const desktop = matchMedia("(min-width: 800px)");
+
+  function updateMenu() {
+    if (menu) menu.open = desktop.matches;
+  }
+
+  updateMenu();
+  desktop.addEventListener("change", updateMenu);
+</script>
+
+<style>
+  .essay-work-menu {
+    color: #000;
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  nav a {
+    display: block;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding-block: 2px;
+  }
+
+  nav a:hover,
+  nav a:focus-visible {
+    text-decoration: underline;
+  }
+
+  .menu-heading {
+    margin-bottom: 6px;
+  }
+
+  .category-heading {
+    margin-top: 22px;
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  @media (min-width: 800px) {
+    .essay-work-menu {
+      box-sizing: border-box;
+      position: fixed;
+      inset: 40px auto 40px 0;
+      width: 15vw;
+      margin: 0;
+      padding: 12px 10px 24px;
+      overflow-y: auto;
+    }
+
+    summary {
+      display: none;
+    }
+  }
+</style>
