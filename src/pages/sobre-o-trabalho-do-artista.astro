@@ -1,0 +1,106 @@
+---
+import InfoLayout from "../components/InfoLayout.astro";
+import { Content as PortugueseEssay } from "../content/about-work/pt.md";
+import { Content as EnglishEssay } from "../content/about-work/en.md";
+---
+
+<InfoLayout
+  title="Sobre o trabalho do artista"
+  titleEn="About the Artist’s Work"
+  current="about-work"
+  description="A opacidade das coisas, ensaio sobre a produção artística de Roberto Freitas."
+  descriptionEn="The Opacity of Things, an essay on Roberto Freitas’s artistic practice."
+>
+  <article class="essay" data-content-language="pt" lang="pt-BR">
+    <PortugueseEssay />
+  </article>
+  <article class="essay" data-content-language="en" lang="en-GB" hidden>
+    <EnglishEssay />
+  </article>
+</InfoLayout>
+
+<style>
+  .essay {
+    --reading-width: 34rem;
+    font-size: 15px;
+    line-height: 1.75;
+    hyphens: none;
+  }
+
+  .essay :global(h1),
+  .essay :global(p),
+  .essay :global(.essay-bibliography) {
+    max-width: var(--reading-width);
+    margin-inline: auto;
+  }
+
+  .essay :global(h1) {
+    font-size: 18px;
+    font-weight: normal;
+    margin-block: 0 32px;
+  }
+
+  .essay :global(p) {
+    margin-block: 0 1.25em;
+    text-align: justify;
+  }
+
+  .essay :global(.essay-images) {
+    max-width: var(--reading-width);
+    margin: 42px auto;
+  }
+
+  .essay :global(.essay-wide) {
+    max-width: 100%;
+  }
+
+  .essay :global(p:has(br)) {
+    text-align: left;
+  }
+
+  .essay :global(figure) {
+    margin: 0;
+  }
+
+  .essay :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .essay :global(figcaption) {
+    margin-top: 6px;
+    color: #999;
+    font-size: 12px;
+  }
+
+  .essay :global(figcaption a) {
+    color: inherit;
+    text-underline-offset: 3px;
+  }
+
+  .essay :global(.essay-bibliography) {
+    margin-block: 40px 0;
+    color: #999;
+    font-size: 13px;
+  }
+
+  .essay :global(summary) {
+    cursor: pointer;
+  }
+
+  .essay :global(summary + p) {
+    margin-top: 1em;
+  }
+
+  @media (max-width: 600px) {
+    .essay {
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .essay :global(.essay-images) {
+      margin-block: 32px;
+    }
+  }
+</style>

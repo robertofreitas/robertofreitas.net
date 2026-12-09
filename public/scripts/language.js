@@ -8,6 +8,7 @@
       instalacao: "Escultura e Instalação",
       pintura: "Pintura e Desenho",
       audiovisual: "Audiovisual",
+      aboutWork: "Sobre o trabalho",
       contact: "Contato",
       index: "Índice",
       sound: "Ative o som"
@@ -20,6 +21,7 @@
       instalacao: "Sculpture and Installation",
       pintura: "Painting and Drawing",
       audiovisual: "Audiovisual",
+      aboutWork: "About the work",
       contact: "Contact",
       index: "Index",
       sound: "Enable sound"

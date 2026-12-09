@@ -3,7 +3,7 @@ import "@fontsource/roboto/400.css";
 import PageMetadata from "./PageMetadata.astro";
 import IndexLink from "./IndexLink.astro";
 
-const { title, current } = Astro.props;
+const { title, titleEn, current, description, descriptionEn } = Astro.props;
 const isContact = current === "contact";
 ---
 
@@ -14,9 +14,9 @@ const isContact = current === "contact";
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <PageMetadata
       title={`${title} — Roberto Freitas`}
-      titleEn={isContact ? "Contact — Roberto Freitas" : undefined}
-      description={isContact ? "Formulário de contato de Roberto Freitas." : "Biografia e currículo de Roberto Freitas."}
-      descriptionEn={isContact ? "Roberto Freitas’s contact form." : "Roberto Freitas’s biography and CV."}
+      titleEn={titleEn ? `${titleEn} — Roberto Freitas` : isContact ? "Contact — Roberto Freitas" : undefined}
+      description={description ?? (isContact ? "Formulário de contato de Roberto Freitas." : "Biografia e currículo de Roberto Freitas.")}
+      descriptionEn={descriptionEn ?? (isContact ? "Roberto Freitas’s contact form." : "Roberto Freitas’s biography and CV.")}
     />
     <script is:inline defer src="/scripts/language.js"></script>
   </head>
@@ -24,6 +24,7 @@ const isContact = current === "contact";
     <header>
       <a href="/">Roberto Freitas</a>
       <nav class="top-links">
+        <a href="/sobre-o-trabalho-do-artista/" aria-current={current === "about-work" ? "page" : undefined} data-i18n="aboutWork">Sobre o trabalho</a>
         <a href="/cv/" aria-current={current === "cv" ? "page" : undefined}>CV</a>
         <a href="/contact/" aria-current={current === "contact" ? "page" : undefined} data-i18n="contact">Contato</a>
         <div class="language-switch">
