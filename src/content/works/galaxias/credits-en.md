@@ -1,1 +1,1 @@
-Ongoing series of gouache paintings on wood, begun in 2023.
+Ongoing series of gouache paintings on wood and cotton paper, begun in 2023.

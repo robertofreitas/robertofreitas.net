@@ -266,8 +266,8 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
 
     <div class="progressive-controls">
       <button class="progressive-more" type="button">
-        <span data-content-language="pt">+ Ver mais pinturas</span>
-        <span data-content-language="en" hidden>+ View more paintings</span>
+        <span data-content-language="pt">{block.moreLabel?.pt ?? "+ Ver mais pinturas"}</span>
+        <span data-content-language="en" hidden>{block.moreLabel?.en ?? "+ View more paintings"}</span>
       </button>
 
       <div class="progressive-count">{block.initial ?? 4} / {block.files.length + (block.initial ?? 4)}</div>

@@ -54,5 +54,50 @@
       "galaxias g3.jpg",
       "galaxias g4.jpg"
     ]
+  },
+  {
+    "type": "progressive-gallery",
+    "width": 12,
+    "initial": 0,
+    "step": 33,
+    "moreLabel": {
+      "pt": "+ Ver nova seleção de pinturas",
+      "en": "+ View the new selection of paintings"
+    },
+    "files": [
+      "galaxias-20-42x59.4cm.webp",
+      "galaxias-22-42x59.4cm.webp",
+      "galaxias-23-42x59.4cm.webp",
+      "galaxias-21-30x40cm.webp",
+      "galaxias-24-30x40cm.webp",
+      "galaxias-25-30x40cm.webp",
+      "galaxias-26-20x30cm.webp",
+      "galaxias-27-20x30cm.webp",
+      "galaxias-28-20x30cm.webp",
+      "galaxias-29-20x30cm.webp",
+      "galaxias-30-20x30cm.webp",
+      "galaxias-31-20x30cm.webp",
+      "galaxias-32-20x30cm.webp",
+      "galaxias-33-20x30cm.webp",
+      "galaxias-34-20x30cm.webp",
+      "galaxias-35-20x30cm.webp",
+      "galaxias-36-20x30cm.webp",
+      "galaxias-37-20x30cm.webp",
+      "galaxias-38-20x30cm.webp",
+      "galaxias-39-20x30cm.webp",
+      "galaxias-40-20x30cm.webp",
+      "galaxias-41-20x30cm.webp",
+      "galaxias-42-20x30cm.webp",
+      "galaxias-43-20x30cm.webp",
+      "galaxias-44-20x30cm.webp",
+      "galaxias-45-20x30cm.webp",
+      "galaxias-46-20x30cm.webp",
+      "galaxias-47-20x30cm.webp",
+      "galaxias-48-20x30cm.webp",
+      "galaxias-49-20x30cm.webp",
+      "galaxias-50-20x30cm.webp",
+      "galaxias-51-20x30cm.webp",
+      "galaxias-52-20x30cm.webp"
+    ]
   }
 ]
