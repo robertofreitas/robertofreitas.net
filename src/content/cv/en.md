@@ -102,7 +102,7 @@ Hiato velado ou Poema no meio — Galeria Dotart, Belo Horizonte, Minas Gerais, 
 
 Três — presentation of the installation, Sesc Palladium, Belo Horizonte, Minas Gerais, Brazil.
 
-Two Bodies — presentation at ArtRio and accession to the collection of the Museu de Arte do Rio (MAR), Rio de Janeiro, Brazil.
+ArtRio — presentation of Studies on Empathy and Two Bodies, Rio de Janeiro, Brazil. Two Bodies entered the collection of the Museu de Arte do Rio (MAR) that same year.
 
 ### 2015
 

@@ -37,6 +37,12 @@
   "desejo-de-preto": [
     { "kind": "exhibition", "year": 2018, "name": "Desejo de Preto ou Como Desafinar o Coro dos Contentes", "nameEn": "Desire for Black or How to Detune the Chorus of the Contented", "institution": "Galeria Dotart", "place": "Belo Horizonte, Minas Gerais, Brasil", "placeEn": "Belo Horizonte, Minas Gerais, Brazil" }
   ],
+  "estudos-sobre-empatia": [
+    { "kind": "presentation", "year": 2016, "institution": "ArtRio", "place": "Rio de Janeiro, Brasil", "placeEn": "Rio de Janeiro, Brazil" }
+  ],
+  "eu-cachorro": [
+    { "kind": "groupExhibition", "year": 2023, "institution": "Centro Cultural Veras", "place": "Florianópolis, Santa Catarina, Brasil", "placeEn": "Florianópolis, Santa Catarina, Brazil" }
+  ],
   "sobre-queda": [
     { "kind": "residency", "institution": "Red Bull Station", "place": "São Paulo", "placeEn": "São Paulo" }
   ]

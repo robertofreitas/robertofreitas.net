@@ -102,7 +102,7 @@ Hiato velado ou Poema no meio — Galeria Dotart, Belo Horizonte, Minas Gerais, 
 
 Três — apresentação da instalação, Sesc Palladium, Belo Horizonte, Minas Gerais, Brasil.
 
-Dois Corpos — apresentação na ArtRio e incorporação ao acervo do Museu de Arte do Rio (MAR), Rio de Janeiro, Brasil.
+ArtRio — apresentação de Estudos sobre Empatia e Dois Corpos, Rio de Janeiro, Brasil. Dois Corpos foi incorporada ao acervo do Museu de Arte do Rio (MAR) no mesmo ano.
 
 ### 2015
 

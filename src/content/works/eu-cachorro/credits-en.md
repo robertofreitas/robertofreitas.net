@@ -1,1 +1,1 @@
-Gouache on 22 wooden panels.
+Gouache on 22 wooden panels. 2023.
