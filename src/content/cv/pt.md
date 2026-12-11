@@ -30,7 +30,7 @@ Centro Cultural Veras — exposição coletiva, Florianópolis, Santa Catarina, 
 
 Dimensão cidade — exposição coletiva, Casa das Rosas, São Paulo, Brasil.
 
-O som que faz fechar os olhos ou toda essa luz que ronda nossas cabeças — exposição, Galeria Dotart, Belo Horizonte, Minas Gerais, Brasil.
+O som que faz fechar os olhos ou toda essa luz que ronda nossas cabeças — exposição individual, Galeria Dotart, Belo Horizonte, Minas Gerais, Brasil.
 
 A vida é o pensamento da terra — instalação no Cine Santa Tereza (MIS), Belo Horizonte, Minas Gerais, Brasil.
 
@@ -52,13 +52,13 @@ Two Sundays Two Mouths A House — Meum, Suwon-si, Gyeonggi-do, República da Co
 
 Além do Traço — exposição coletiva, MamaCadela, Belo Horizonte, Minas Gerais, Brasil.
 
-Prêmio Rumos Itaú Cultural, São Paulo, Brasil.
-
 ### 2019
+
+Rumos Itaú Cultural — projeto A vida é o pensamento da terra.
 
 Circunvizinhança — exposição coletiva, ESPAI, Belo Horizonte, Minas Gerais, Brasil.
 
-3 — concerto de lançamento do CD em parceria com O Grivo, Teatro Marília, Belo Horizonte, Minas Gerais, Brasil.
+Três (gravação) — concerto de lançamento do CD de Roberto Freitas e O Grivo, Teatro Marília, Belo Horizonte, Minas Gerais, Brasil.
 
 Cine Sônico — projeto em parceria com O Grivo, Sesc Guarulhos, São Paulo, Brasil.
 
@@ -66,7 +66,7 @@ Residência artística Circunvizinhanças, ESPAI, Belo Horizonte, Minas Gerais, 
 
 ### 2018
 
-Desejo de Preto ou Como desafinar o coro dos contentes — Galeria Dotart, Belo Horizonte, Minas Gerais, Brasil.
+Desejo de Preto ou Como desafinar o coro dos contentes — exposição individual, Galeria Dotart, Belo Horizonte, Minas Gerais, Brasil.
 
 Partilha — Out of City, exposição coletiva, Ateliê Xakra, Brumadinho, Minas Gerais, Brasil.
 
@@ -84,13 +84,11 @@ Dueto Sujo — MIS Santa Tereza, Belo Horizonte, Minas Gerais, Brasil.
 
 ### 2017
 
-Sonar — Funarte, Belo Horizonte, Minas Gerais, Brasil.
+Sonar — apresentação de Roberto Freitas e O Grivo, Funarte, Belo Horizonte, Minas Gerais, Brasil.
 
-Machines Sensibles — Le Bel Ordinaire, Pau, França.
+Cedro vs. Caxeta — apresentação em Machines Sensibles, exposição coletiva, Le Bel Ordinaire, Pau, França.
 
-Máquina Orquestra — Museu de Arte de Santa Catarina (MASC), Florianópolis, Brasil.
-
-Máquina Orquestra — performance, Museu de Arte de Santa Catarina (MASC), Florianópolis, Brasil.
+Máquina Orquestra — exposição e performance de Roberto Freitas, Marcelo Comparini e O Grivo, Museu de Arte de Santa Catarina (MASC), Florianópolis, Brasil.
 
 ### 2016
 
@@ -102,25 +100,27 @@ Boxe e Barulho — A Casa, Belo Horizonte, Minas Gerais, Brasil.
 
 Hiato velado ou Poema no meio — Galeria Dotart, Belo Horizonte, Minas Gerais, Brasil.
 
-Prêmio Rumos Itaú Cultural, São Paulo, Brasil.
+Três — apresentação da instalação, Sesc Palladium, Belo Horizonte, Minas Gerais, Brasil.
 
-Três — Sesc Palladium, Belo Horizonte, Minas Gerais, Brasil.
+Dois Corpos — apresentação na ArtRio e incorporação ao acervo do Museu de Arte do Rio (MAR), Rio de Janeiro, Brasil.
 
 ### 2015
 
-Três — MIS, Bienal Sesc de Dança, Campinas, São Paulo, Brasil.
+Três — apresentação da instalação, MIS, Bienal Sesc de Dança, Campinas, São Paulo, Brasil.
 
-Cedro vs Caxeta — Sesc Jundiaí, São Paulo, Brasil.
+Cedro vs. Caxeta — apresentação, Sesc Jundiaí, São Paulo, Brasil.
 
-Máquina Orquestra — performance, Galeria Nara Roesler, São Paulo, Brasil.
+Máquina Orquestra — exposição e performance, Galeria Nara Roesler, São Paulo, Brasil.
 
-Máquina Orquestra — performance, Sesc Ipiranga, São Paulo, Brasil.
+Máquina Orquestra — exposição e performance, Sesc Ipiranga, São Paulo, Brasil.
 
-Prêmio Elisabete Anderle de Artes Visuais, Santa Catarina, Brasil.
+Rumos Itaú Cultural — projeto Sonar.
 
 ### 2014
 
-Máquina Orquestra — performance, Pivô, São Paulo, Brasil.
+Prêmio Elisabete Anderle de Artes Visuais — Máquina Orquestra, Santa Catarina, Brasil.
+
+Máquina Orquestra — exposição e performance, Pivô, São Paulo, Brasil.
 
 Máquina Orquestra — performance, Teatro da Reitoria, UFMG, Belo Horizonte, Brasil.
 
@@ -156,21 +156,25 @@ Exposição individual, Galeria Virgílio, São Paulo, Brasil.
 
 Três — exposição individual, Sesc Pompeia, São Paulo, Brasil.
 
-Ninguém é impossível — performance, Sesc Santana, São Paulo, Brasil.
+Ninguém é Impossível — apresentação da trilogia em cocriação, Sesc Santana, São Paulo, Brasil.
 
-Prêmio Rede Nacional Funarte Artes Visuais, 10ª edição.
+Prêmio Rede Nacional Funarte Artes Visuais, 10ª edição — Máquina Orquestra.
 
-SP-Arte, São Paulo, Brasil.
+Cedro vs. Caxeta — apresentação, SP-Arte, São Paulo, Brasil.
 
 Só Depois — performance, Sesc Ipiranga, São Paulo, Brasil.
 
 Somático — performance, Sesc Ipiranga, São Paulo, Brasil.
 
-1A — performance, Sesc Ipiranga, São Paulo, Brasil.
+1A (Uma) — performance em cocriação, Sesc Ipiranga, São Paulo, Brasil.
 
 Circulação da performance Só Depois pela rede de teatros do Sesc-SC, com apresentações em Joinville, Jaraguá do Sul, Lages, Chapecó, Criciúma e Florianópolis, Santa Catarina, Brasil.
 
 ### 2012
+
+Prêmio Elisabete Anderle — Ninguém é Impossível.
+
+Fomento à Dança de São Paulo — apoio à Companhia Flutuante para a instalação Três, realizada por Roberto Freitas a convite da companhia.
 
 Residência com o grupo Cena 11 e Sheila Ribeiro, Florianópolis, Santa Catarina, Brasil.
 
@@ -184,13 +188,15 @@ Curso de videoarte, Festival de Teatro de Puebla, México.
 
 Somático — performance, Sesc Santos, São Paulo, Brasil.
 
-Só Depois — performance, quatro apresentações, Sesc Prainha, Florianópolis, Brasil.
+Só Depois — temporada de estreia, quatro apresentações, Sesc Prainha, Florianópolis, Brasil. Cocriação com Monica Siedler.
 
 Somático — performance, TUCA Arena, São Paulo, Brasil.
 
 ### 2011
 
-Prêmio Iberescena, em parceria com a companhia de dança Cena 11 e a companhia de dança Luis Garay.
+Iberescena — Estudos para Certeza de Incompletude, cocriação com Alejandro Ahmed (Grupo Cena 11) e Luis Garay.
+
+Prêmio Funarte Klauss Vianna de Dança — Só Depois.
 
 Projeto Máquina — exposição coletiva no IPHAN, Laguna, Santa Catarina, com O Grivo, Tiago Romagnani, Roberto Gorgatti, Augusto Beneti e os escritores Carlos H. Schroeder, Victor da Rosa e Manoel Ricardo de Lima.
 
@@ -198,17 +204,17 @@ Projeto Máquina — Museu Willy Zumblick, Tubarão, Santa Catarina, Brasil.
 
 Somático — performance, Teatro Sesc Prainha, Florianópolis, Brasil.
 
-1A (uma) — performance, Festival de Otoño de Paraná, Entre Ríos, Argentina.
+1A (Uma) — performance, Festival de Otoño de Paraná, Entre Ríos, Argentina.
 
 Somático — performance, Festival de Otoño de Paraná, Entre Ríos, Argentina.
 
-Territórios Imaginários — instalação coreográfica, Bienal Sesc de Dança, Santos, São Paulo, Brasil.
+Territórios Imaginários — instalação coreográfica em cocriação, Bienal Sesc de Dança, Santos, São Paulo, Brasil.
 
 Territórios Imaginários — Teatro Santa Roza, João Pessoa, Paraíba, Brasil.
 
 Somático — performance, Festival Internacional Cervantino, Guanajuato, México.
 
-Kurokus — performance, Sesc Belenzinho, São Paulo, Brasil.
+Kurokus — performance em cocriação, Sesc Belenzinho, São Paulo, Brasil.
 
 Circulação da performance Somático por sete cidades de Santa Catarina, Brasil.
 
@@ -228,27 +234,27 @@ Territórios Imaginários — instalação coreográfica, Célula Cultural João
 
 Sobre Desejo ou Pequenas Narrativas da Linha — mostra de videodança, Centro Cultural Recoleta, Buenos Aires, Argentina; Festival de Dança Contemporânea de Ipatinga, Minas Gerais; Festival Conexão Dança Contemporânea, São Luís, Maranhão; Mostra de Processos Rumos Itaú Cultural, categoria Videodança.
 
-Prêmio Elisabete Anderle pela performance Somático, Santa Catarina, Brasil.
+Somático — estreia em 30 de julho e temporada de 30 a 31 de julho, Teatro da UBRO, Florianópolis, Brasil. Cocriação com Monica Siedler, realização ARCO Projetos em Arte.
 
-Prêmio Rumos Itaú Cultural Dança, categoria Videodança.
-
-1A (uma) — performance, apresentações em Florianópolis, Itajaí, Joinville, São Bento do Sul, São Francisco do Sul, Rio do Sul, Jaraguá do Sul, Blumenau, Joaçaba, Concórdia, Chapecó, São Miguel do Oeste, Lages, Tubarão, Criciúma, Xanxerê, Maravilha, Brusque e Laguna, Santa Catarina, Brasil.
+1A (Uma) — performance, apresentações em Florianópolis, Itajaí, Joinville, São Bento do Sul, São Francisco do Sul, Rio do Sul, Jaraguá do Sul, Blumenau, Joaçaba, Concórdia, Chapecó, São Miguel do Oeste, Lages, Tubarão, Criciúma, Xanxerê, Maravilha, Brusque e Laguna, Santa Catarina, Brasil.
 
 Projeto Máquina — circulação da exposição coletiva pela Fundação Cultural de Criciúma, Sesc Lages, Fundação Atílio Fontana (Concórdia) e Sesc São Miguel do Oeste, Santa Catarina, Brasil.
 
 ### 2009
 
-Prêmio Rumos Videodança Itaú Cultural, São Paulo, Brasil.
+Rumos Itaú Cultural Dança/Videodança — Sobre Desejo ou Pequenas Narrativas da Linha, São Paulo, Brasil.
+
+Prêmio Elisabete Anderle — Somático, Santa Catarina, Brasil.
 
 Gabinete — exposição coletiva, Museu Victor Meirelles, Florianópolis, Brasil.
 
 Variaciones del diáfano — exposição coletiva, Barcelona, Espanha.
 
-1A (uma) — performance e residência de videodança, PlayRec, Recife, Pernambuco, Brasil.
+1A (Uma) — performance e residência de videodança, PlayRec, Recife, Pernambuco, Brasil.
 
-1A (uma) — performance e residência artística, Transit Festival, Holstebro, Dinamarca.
+1A (Uma) — performance e residência artística, Transit Festival, Holstebro, Dinamarca.
 
-1A (uma) — performance, Teatro Municipal de Itajaí, Santa Catarina, Brasil.
+1A (Uma) — performance, Teatro Municipal de Itajaí, Santa Catarina, Brasil.
 
 ### 2008
 
@@ -278,9 +284,13 @@ Desvio para o vento — exposição coletiva, Fundação Hassis, Florianópolis,
 
 Salão Victor Meirelles, Museu de Arte de Santa Catarina (MASC), Florianópolis, Brasil.
 
-Prêmio DANS, Bolonha, Itália.
+Prêmio DANS — Quixote, em coautoria com Andras Cia. de Dança, Bolonha, Itália.
+
+Funarte Mergulho no Palco — 1A (Uma).
 
 ### 2006
+
+Prêmio Funarte Myriam Muniz de Teatro — Quixote.
 
 Pretexto — exposição coletiva, Forte Santa Bárbara, Florianópolis, Santa Catarina, Brasil.
 
@@ -345,8 +355,6 @@ Curso A Máquina e seus Aparelhos, acompanhando a circulação do Projeto Máqui
 Curso Produção de Vídeo para Artistas (20 horas), acompanhando a circulação catarinense do VideoBrasil nas cidades de Joinville, Itajaí, Tubarão, Chapecó e Florianópolis.
 
 Curadoria do projeto Pretexto nas cidades de Rio do Sul, Blumenau e Tubarão, Santa Catarina, Brasil.
-
-Prêmio Mergulho no Palco, Funarte.
 
 Curadoria da exposição de Fabíola Scaranto.
 

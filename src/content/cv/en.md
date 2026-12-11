@@ -30,7 +30,7 @@ Centro Cultural Veras — group exhibition, Florianópolis, Santa Catarina, Braz
 
 Dimensão cidade — group exhibition, Casa das Rosas, São Paulo, Brazil.
 
-O som que faz fechar os olhos ou toda essa luz que ronda nossas cabeças — exhibition, Galeria Dotart, Belo Horizonte, Minas Gerais, Brazil.
+O som que faz fechar os olhos ou toda essa luz que ronda nossas cabeças — solo exhibition, Galeria Dotart, Belo Horizonte, Minas Gerais, Brazil.
 
 A vida é o pensamento da terra — installation at Cine Santa Tereza (MIS), Belo Horizonte, Minas Gerais, Brazil.
 
@@ -52,13 +52,13 @@ Two Sundays Two Mouths A House — Meum, Suwon-si, Gyeonggi-do, Republic of Kore
 
 Além do Traço — group exhibition, MamaCadela, Belo Horizonte, Minas Gerais, Brazil.
 
-Rumos Itaú Cultural Award, São Paulo, Brazil.
-
 ### 2019
+
+Rumos Itaú Cultural — A vida é o pensamento da terra — Life Is the Thought of the Earth project.
 
 Circunvizinhança — group exhibition, ESPAI, Belo Horizonte, Minas Gerais, Brazil.
 
-3 — CD release concert in partnership with O Grivo, Teatro Marília, Belo Horizonte, Minas Gerais, Brazil.
+Três (recording) — CD release concert for the recording by Roberto Freitas and O Grivo, Teatro Marília, Belo Horizonte, Minas Gerais, Brazil.
 
 Cine Sônico — project in partnership with O Grivo, Sesc Guarulhos, São Paulo, Brazil.
 
@@ -66,7 +66,7 @@ Circunvizinhanças artist residency, ESPAI, Belo Horizonte, Minas Gerais, Brazil
 
 ### 2018
 
-Desejo de Preto ou Como desafinar o coro dos contentes — Galeria Dotart, Belo Horizonte, Minas Gerais, Brazil.
+Desejo de Preto ou Como desafinar o coro dos contentes — solo exhibition, Galeria Dotart, Belo Horizonte, Minas Gerais, Brazil.
 
 Partilha — Out of City, group exhibition, Ateliê Xakra, Brumadinho, Minas Gerais, Brazil.
 
@@ -84,13 +84,11 @@ Dueto Sujo — MIS Santa Tereza, Belo Horizonte, Minas Gerais, Brazil.
 
 ### 2017
 
-Sonar — Funarte, Belo Horizonte, Minas Gerais, Brazil.
+Sonar — presentation by Roberto Freitas and O Grivo, Funarte, Belo Horizonte, Minas Gerais, Brazil.
 
-Machines Sensibles — Le Bel Ordinaire, Pau, France.
+Cedro vs. Caxeta — presentation in Machines Sensibles, group exhibition, Le Bel Ordinaire, Pau, France.
 
-Máquina Orquestra — Museu de Arte de Santa Catarina (MASC), Florianópolis, Brazil.
-
-Máquina Orquestra performance — Museu de Arte de Santa Catarina (MASC), Florianópolis, Brazil.
+Orchestra Machine — exhibition and performance by Roberto Freitas, Marcelo Comparini and O Grivo, Museu de Arte de Santa Catarina (MASC), Florianópolis, Brazil.
 
 ### 2016
 
@@ -102,31 +100,33 @@ Boxe e Barulho — A Casa, Belo Horizonte, Minas Gerais, Brazil.
 
 Hiato velado ou Poema no meio — Galeria Dotart, Belo Horizonte, Minas Gerais, Brazil.
 
-Rumos Itaú Cultural Award, São Paulo, Brazil.
+Três — presentation of the installation, Sesc Palladium, Belo Horizonte, Minas Gerais, Brazil.
 
-Três — Sesc Palladium, Belo Horizonte, Minas Gerais, Brazil.
+Two Bodies — presentation at ArtRio and accession to the collection of the Museu de Arte do Rio (MAR), Rio de Janeiro, Brazil.
 
 ### 2015
 
-Três — MIS, Sesc Dance Biennial, Campinas, São Paulo, Brazil.
+Três — presentation of the installation, MIS, Sesc Dance Biennial, Campinas, São Paulo, Brazil.
 
-Cedro vs Caxeta — Sesc Jundiaí, São Paulo, Brazil.
+Cedro vs. Caxeta — presentation, Sesc Jundiaí, São Paulo, Brazil.
 
-Máquina Orquestra performance — Galeria Nara Roesler, São Paulo, Brazil.
+Orchestra Machine — exhibition and performance, Galeria Nara Roesler, São Paulo, Brazil.
 
-Máquina Orquestra performance — Sesc Ipiranga, São Paulo, Brazil.
+Orchestra Machine — exhibition and performance, Sesc Ipiranga, São Paulo, Brazil.
 
-Elisabete Anderle Visual Arts Award, Santa Catarina, Brazil.
+Rumos Itaú Cultural — Sonar project.
 
 ### 2014
 
-Máquina Orquestra performance — Pivô, São Paulo, Brazil.
+Elisabete Anderle Visual Arts Award — Orchestra Machine, Santa Catarina, Brazil.
 
-Máquina Orquestra performance — Teatro da Reitoria, UFMG, Belo Horizonte, Brazil.
+Orchestra Machine — exhibition and performance, Pivô, São Paulo, Brazil.
 
-Máquina Orquestra performance — Conservatório Mineiro, Belo Horizonte, Brazil.
+Orchestra Machine — performance, Teatro da Reitoria, UFMG, Belo Horizonte, Brazil.
 
-Máquina Orquestra performance — Célula Cultural, Florianópolis, Brazil.
+Orchestra Machine — performance, Conservatório Mineiro, Belo Horizonte, Brazil.
+
+Orchestra Machine — performance, Célula Cultural, Florianópolis, Brazil.
 
 Máquina Orquestra residency, Belo Horizonte, Brazil.
 
@@ -156,21 +156,25 @@ Solo exhibition, Galeria Virgílio, São Paulo, Brazil.
 
 Três — solo exhibition, Sesc Pompeia, São Paulo, Brazil.
 
-Ninguém é impossível — performance, Sesc Santana, São Paulo, Brazil.
+Ninguém é Impossível — presentation of the co-created trilogy, Sesc Santana, São Paulo, Brazil.
 
-Funarte National Network Visual Arts Award, 10th edition.
+Funarte National Network Visual Arts Award, 10th edition — Orchestra Machine.
 
-SP-Arte, São Paulo, Brazil.
+Cedro vs. Caxeta — presentation, SP-Arte, São Paulo, Brazil.
 
 Só Depois — performance, Sesc Ipiranga, São Paulo, Brazil.
 
 Somático — performance, Sesc Ipiranga, São Paulo, Brazil.
 
-1A — performance, Sesc Ipiranga, São Paulo, Brazil.
+1A (Uma) — co-created performance, Sesc Ipiranga, São Paulo, Brazil.
 
 Tour of the performance Só Depois across the Sesc-SC theater network, with shows in Joinville, Jaraguá do Sul, Lages, Chapecó, Criciúma and Florianópolis, Santa Catarina, Brazil.
 
 ### 2012
+
+Elisabete Anderle Award — Ninguém é Impossível.
+
+Fomento à Dança de São Paulo — support awarded to Companhia Flutuante for the installation Três, which Roberto Freitas created at the company’s invitation.
 
 Residency with the group Cena 11 and Sheila Ribeiro, Florianópolis, Santa Catarina, Brazil.
 
@@ -184,13 +188,15 @@ Video art course, Puebla Theater Festival, Mexico.
 
 Somático — performance, Sesc Santos, São Paulo, Brazil.
 
-Só Depois — performance, four shows, Sesc Prainha, Florianópolis, Brazil.
+Só Depois — opening run of four performances, Sesc Prainha, Florianópolis, Brazil. Co-created with Monica Siedler.
 
 Somático — performance, TUCA Arena, São Paulo, Brazil.
 
 ### 2011
 
-Iberescena Award, in partnership with the dance company Cena 11 and the dance company Luis Garay.
+Iberescena — Estudos para Certeza de Incompletude, co-created with Alejandro Ahmed (Grupo Cena 11) and Luis Garay.
+
+Funarte Klauss Vianna Dance Award — Só Depois.
 
 Projeto Máquina — group exhibition at IPHAN, Laguna, Santa Catarina, with O Grivo, Tiago Romagnani, Roberto Gorgatti, Augusto Beneti and the writers Carlos H. Schroeder, Victor da Rosa and Manoel Ricardo de Lima.
 
@@ -198,17 +204,17 @@ Projeto Máquina — Museu Willy Zumblick, Tubarão, Santa Catarina, Brazil.
 
 Somático — performance, Sesc Prainha Theater, Florianópolis, Brazil.
 
-1A (uma) — performance, Festival de Otoño de Paraná, Entre Ríos, Argentina.
+1A (Uma) — performance, Festival de Otoño de Paraná, Entre Ríos, Argentina.
 
 Somático — performance, Festival de Otoño de Paraná, Entre Ríos, Argentina.
 
-Territórios Imaginários — choreographic installation, Sesc Dance Biennial, Santos, São Paulo, Brazil.
+Territórios Imaginários — co-created choreographic installation, Sesc Dance Biennial, Santos, São Paulo, Brazil.
 
 Territórios Imaginários — Teatro Santa Roza, João Pessoa, Paraíba, Brazil.
 
 Somático — performance, Festival Internacional Cervantino, Guanajuato, Mexico.
 
-Kurokus — performance, Sesc Belenzinho, São Paulo, Brazil.
+Kurokus — co-created performance, Sesc Belenzinho, São Paulo, Brazil.
 
 Tour of the performance Somático across seven cities in Santa Catarina, Brazil.
 
@@ -228,27 +234,27 @@ Territórios Imaginários — choreographic installation, Célula Cultural João
 
 Sobre Desejo ou Pequenas Narrativas da Linha — video dance showcase, Centro Cultural Recoleta, Buenos Aires, Argentina; Ipatinga Contemporary Dance Festival, Minas Gerais; Conexão Dança Contemporânea Festival, São Luís, Maranhão; Rumos Itaú Cultural Showcase of Processes, Video Dance category.
 
-Elisabete Anderle Award for the performance Somático, Santa Catarina, Brazil.
+Somático — premiered on 30 July and ran on 30–31 July, Teatro da UBRO, Florianópolis, Brazil. Co-created with Monica Siedler and produced by ARCO Projetos em Arte.
 
-Rumos Itaú Cultural Dance Award, Video Dance category.
-
-1A (uma) — performance, shows in Florianópolis, Itajaí, Joinville, São Bento do Sul, São Francisco do Sul, Rio do Sul, Jaraguá do Sul, Blumenau, Joaçaba, Concórdia, Chapecó, São Miguel do Oeste, Lages, Tubarão, Criciúma, Xanxerê, Maravilha, Brusque and Laguna, Santa Catarina, Brazil.
+1A (Uma) — performance, shows in Florianópolis, Itajaí, Joinville, São Bento do Sul, São Francisco do Sul, Rio do Sul, Jaraguá do Sul, Blumenau, Joaçaba, Concórdia, Chapecó, São Miguel do Oeste, Lages, Tubarão, Criciúma, Xanxerê, Maravilha, Brusque and Laguna, Santa Catarina, Brazil.
 
 Projeto Máquina — touring of the group exhibition through Fundação Cultural de Criciúma, Sesc Lages, Fundação Atílio Fontana (Concórdia) and Sesc São Miguel do Oeste, Santa Catarina, Brazil.
 
 ### 2009
 
-Rumos Video Dance Itaú Cultural Award, São Paulo, Brazil.
+Rumos Itaú Cultural Dance/Video Dance — Sobre Desejo ou Pequenas Narrativas da Linha, São Paulo, Brazil.
+
+Elisabete Anderle Award — Somático, Santa Catarina, Brazil.
 
 Gabinete — group exhibition, Museu Victor Meirelles, Florianópolis, Brazil.
 
 Variaciones del diáfano — group exhibition, Barcelona, Spain.
 
-1A (uma) — performance and video dance residency, PlayRec, Recife, Pernambuco, Brazil.
+1A (Uma) — performance and video dance residency, PlayRec, Recife, Pernambuco, Brazil.
 
-1A (uma) — performance and artist residency, Transit Festival, Holstebro, Denmark.
+1A (Uma) — performance and artist residency, Transit Festival, Holstebro, Denmark.
 
-1A (uma) — performance, Teatro Municipal de Itajaí, Santa Catarina, Brazil.
+1A (Uma) — performance, Teatro Municipal de Itajaí, Santa Catarina, Brazil.
 
 ### 2008
 
@@ -278,9 +284,13 @@ Desvio para o vento — group exhibition, Fundação Hassis, Florianópolis, San
 
 Salão Victor Meirelles, Museu de Arte de Santa Catarina (MASC), Florianópolis, Brazil.
 
-DANS Award, Bologna, Italy.
+DANS Award — Quixote, co-authored with Andras Cia. de Dança, Bologna, Italy.
+
+Funarte Mergulho no Palco — 1A (Uma).
 
 ### 2006
+
+Funarte Myriam Muniz Theatre Award — Quixote.
 
 Pretexto — group exhibition, Forte Santa Bárbara, Florianópolis, Santa Catarina, Brazil.
 
@@ -345,8 +355,6 @@ Course A Máquina e seus Aparelhos, accompanying the tour of Projeto Máquina th
 Course Video Production for Artists (20 hours), accompanying the Santa Catarina tour of VideoBrasil in the cities of Joinville, Itajaí, Tubarão, Chapecó and Florianópolis.
 
 Curator of the project Pretexto in the cities of Rio do Sul, Blumenau and Tubarão, Santa Catarina, Brazil.
-
-Mergulho no Palco Award, Funarte.
 
 Curator of the exhibition by Fabíola Scaranto.
 
