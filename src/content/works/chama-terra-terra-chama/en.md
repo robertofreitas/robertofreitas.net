@@ -14,9 +14,3 @@ Direction and cinematography — Raquel Versieux and Roberto Freitas\
 Screenplay, text and narration — Raquel Versieux\
 Editing and original score — Roberto Freitas\
 Production — Pantana Filmes
-
-Selected screenings
-
-2024 · Colóquio Internacional Imaginários Comuns, Centro Cultural Justiça Federal, Rio de Janeiro\
-2024 · Mostra Olhos d’Água de Cinema do Maciço, Guaramiranga, Ceará\
-2025 · Beyond Property: Imagining with the Earth, Spore Initiative, Berlin

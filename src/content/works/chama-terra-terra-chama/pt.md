@@ -14,9 +14,3 @@ Direção e fotografia — Raquel Versieux e Roberto Freitas\
 Roteiro, texto e narração — Raquel Versieux\
 Montagem e trilha sonora original — Roberto Freitas\
 Produção — Pantana Filmes
-
-Exibições selecionadas
-
-2024 · Colóquio Internacional Imaginários Comuns, Centro Cultural Justiça Federal, Rio de Janeiro\
-2024 · Mostra Olhos d’Água de Cinema do Maciço, Guaramiranga, Ceará\
-2025 · Beyond Property: Imagining with the Earth, Spore Initiative, Berlim
