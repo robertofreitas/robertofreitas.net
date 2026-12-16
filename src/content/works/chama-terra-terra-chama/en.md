@@ -1,5 +1,5 @@
 Trailer · 2 min 16 sec\
-Documentary / film essay · Brazil, 2023 · DCP, colour, stereo · approx. 31 min
+Documentary / film essay · Brazil, 2023 · DCP, colour, stereo · 31 minutes
 
 I made this film with Raquel Versieux on a trip through the Cariri region. We spent time working on Manejo Movente, Raquel’s community-based art project in rural Crato, Ceará.
 

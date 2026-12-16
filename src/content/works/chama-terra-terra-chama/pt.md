@@ -1,5 +1,5 @@
 Trailer · 2 min 16 s\
-Documentário / ensaio fílmico · Brasil, 2023 · DCP, cor, estéreo · cerca de 31 min
+Documentário / ensaio fílmico · Brasil, 2023 · DCP, cor, estéreo · 31 minutos
 
 Fiz este filme com Raquel Versieux numa viagem pelo Cariri, durante uma imersão no Manejo Movente, projeto de arte de base comunitária que Raquel desenvolve na zona rural do Crato, no Ceará.
 
