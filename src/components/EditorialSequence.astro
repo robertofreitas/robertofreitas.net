@@ -1,4 +1,5 @@
 ---
+import Localized from '../components/Localized.astro';
 import ExpandableText from "./ExpandableText.astro";
 
 const { workId, stages, photos, batchSize = 30 } = Astro.props;
@@ -16,15 +17,14 @@ const galleryPhotos = photos.map(photo => ({
       <ExpandableText
         id={`${workId}-${stage.textStem}`}
         Portuguese={stage.Portuguese}
-        English={stage.English}
+        English={stage.English} editions={stage.editions}
         previewBlocks={stage.previewBlocks}
         interview={stage.interview}
       />
       <div class="editorial-contacts" hidden>
         <div class="photo-gallery"></div>
         <button type="button" class="editorial-next">
-          <span data-content-language="pt">{index < stages.length - 1 ? "+ Mais" : "+ Ver mais fotos"}</span>
-          <span data-content-language="en" hidden>{index < stages.length - 1 ? "+ More" : "+ View more photos"}</span>
+          <Localized pt={index < stages.length - 1 ? "+ Mais" : "+ Ver mais fotos"} en={index < stages.length - 1 ? "+ More" : "+ View more photos"} es={index < stages.length - 1 ? "+ Más" : "+ Ver más fotos"} fr={index < stages.length - 1 ? "+ Plus" : "+ Voir plus de photos"} />
         </button>
       </div>
     </section>

@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { PDFDocument } from "pdfkit";
 
+import { professionalEmail } from './contact.js';
 const margin = 47;
 const bodySize = 10.5;
 const afterParagraph = 5;
@@ -44,7 +45,9 @@ export async function openPortfolioDocument(language, title) {
 
 export function appendCv(doc, biography, cv, portrait) {
   doc.font("Roboto").fontSize(19).text("Roberto Freitas");
-  doc.moveDown(0.65);
+  doc.moveDown(0.2);
+  doc.fontSize(10).text(professionalEmail, {link:'mailto:'+professionalEmail});
+  doc.moveDown(0.8);
 
   const portraitSize = 106;
   const portraitY = doc.y;

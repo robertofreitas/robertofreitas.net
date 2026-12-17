@@ -1,0 +1,77 @@
+---
+import works from '../data/works.json';
+import links from '../data/short-links.json';
+import {translate,absolute, languages, workPath} from '../lib/site';
+
+const {work} = Astro.props;
+const groups = [
+  ['canoa','oco','sonar'],
+  ['psithurism','galaxias','desejo-de-preto'],
+  ['chama-terra-terra-chama','a-vida-e-o-pensamento-da-terra','travelling'],
+  ['maquina-orquestra','tres','sonar'],
+  ['mira','pintura-e-projecao','cilindro'],
+  ['rotor','travelling','sobre-queda'],
+  ['dueto-sujo','cedro-vs-caxeta','estudos-sobre-empatia'],
+  ['eu-cachorro','galaxias','pintura-e-projecao'],
+  ['como-desafinar-o-coro-dos-contentes','sonar','tres-disco'],
+  ['dois-corpos','estudos-sobre-empatia','dueto-sujo']
+];
+const ids = new Set(groups.filter(g => g.includes(work.id)).flat());
+const related = works.filter(w=>ids.has(w.id) && w.id!==work.id && w.id!==work.relatedWork).slice(0,3);
+---
+{languages.map(lang => {
+  const en = lang==='en';
+  const label=(pt:string,english:string)=>lang==='en'?english:lang==='pt'?pt:translate(pt,lang);
+  const address=absolute(workPath(lang,work.id));
+  const short=absolute('/r/'+lang+'/'+links[work.id]);
+  const qr='/qr/'+lang+'/'+work.id+'.svg';
+  return (
+    <div class="work-actions" data-copied={label("Link copiado.","Link copied.")} data-content-language={lang} hidden={(Astro.params.lang || 'pt')!==lang}>
+      <div class="actions">
+        <a href={'/contact/?work='+work.id+'&lang='+lang}>{label('Conversar sobre esta obra','Discuss this work')}</a>
+        <button type="button" data-copy={address}>{label('Copiar link','Copy link')}</button>
+        <details>
+          <summary>{label('Código QR','QR code')}</summary>
+          <div class="qr">
+            <a href={qr} download={work.id+'-'+lang+'.svg'}>
+              <img src={qr} loading="lazy" alt={label('Baixar código QR (SVG)','Download QR code (SVG)')} width="132" height="132" />
+            </a>
+            <a href={short}>{short.slice(8)}</a>
+            <button type="button" data-copy={short}>{label('Copiar link curto','Copy short link')}</button>
+          </div>
+        </details>
+      </div>
+      <div role="status" aria-live="polite"></div>
+      <div class="related">
+        {label('Obras relacionadas','Related works')}
+        {related.map(w=><a href={workPath(lang,w.id)}>{en?w.titleEn:w.title}</a>)}
+      </div>
+    </div>
+  )
+})}
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach(button=>{
+    button.addEventListener('click',async()=>{
+      const area=button.closest('.work-actions');
+      const status=area?.querySelector<HTMLElement>('[role=status]');
+      if(!status) return;
+      const link=button.dataset.copy!;
+      try{
+        await navigator.clipboard.writeText(link);
+        status.textContent=area?.getAttribute('data-copied') || link;
+      } catch {
+        status.textContent=link;
+      }
+    });
+  });
+</script>
+<style>
+  .work-actions{margin-top:24px;color:#aaa;font:12px/1.6 Roboto,Arial,sans-serif;overflow-wrap:anywhere}
+  .actions,.related{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:flex-start}
+  a,button,summary{cursor:pointer;color:inherit;font:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px}
+  a:hover,button:hover,summary:hover{color:white}
+  .related{margin-top:12px}
+  .qr{display:grid;justify-items:start;gap:8px;margin-top:12px}
+  .qr img{display:block;width:132px;height:132px}
+  [role=status]:not(:empty){margin-top:8px}
+</style>

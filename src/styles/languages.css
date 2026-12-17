@@ -1,0 +1,12 @@
+[data-content-language][hidden]{display:none!important}
+@media(max-width:640px){
+ body>header:has(.language-switch){height:66px!important;display:grid!important;grid-template-columns:1fr auto;grid-template-rows:32px 32px;padding:0 10px!important;font-size:12px!important}
+ body>header .top-links{display:contents!important}
+ body>header .language-switch{grid-area:1/2;justify-self:end;display:flex;gap:5px}
+ body>header>a{grid-area:1/1}
+ body>header .top-links>a{grid-area:2/1}
+ body>header .top-links>a:nth-child(2){grid-area:2/2;justify-self:start}
+ body>header .top-links>a:nth-child(3){grid-area:2/2;justify-self:end}
+ body>main{padding-top:72px!important}
+ body>.menu{top:66px!important;height:calc(100vh - 106px)!important}
+}

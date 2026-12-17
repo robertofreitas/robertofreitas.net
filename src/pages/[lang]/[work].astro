@@ -1,0 +1,11 @@
+---
+import Works from '../works.astro';
+import works from '../../data/works.json';
+import {languages} from '../../lib/site';
+
+export function getStaticPaths() {
+  return works.flatMap(work => languages.map(lang => ({params:{lang,work:work.id}})));
+}
+---
+<!doctype html>
+<Works />

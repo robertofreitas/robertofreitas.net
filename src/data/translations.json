@@ -1,0 +1,838 @@
+{
+  "Conversar sobre esta obra": {
+    "es": "Conversar sobre esta obra",
+    "fr": "Parler de cette œuvre"
+  },
+  "Copiar link": {
+    "es": "Copiar enlace",
+    "fr": "Copier le lien"
+  },
+  "Código QR": {
+    "es": "Código QR",
+    "fr": "Code QR"
+  },
+  "Baixar código QR (SVG)": {
+    "es": "Descargar código QR (SVG)",
+    "fr": "Télécharger le code QR (SVG)"
+  },
+  "Copiar link curto": {
+    "es": "Copiar enlace corto",
+    "fr": "Copier le lien court"
+  },
+  "Link copiado.": {
+    "es": "Enlace copiado.",
+    "fr": "Lien copié."
+  },
+  "Obras relacionadas": {
+    "es": "Obras relacionadas",
+    "fr": "Œuvres associées"
+  },
+  "Assunto": {
+    "es": "Asunto",
+    "fr": "Objet"
+  },
+  "Sobre a obra": {
+    "es": "Sobre la obra",
+    "fr": "À propos de l’œuvre"
+  },
+  "Imprensa": {
+    "es": "Prensa",
+    "fr": "Presse"
+  },
+  "Baixar currículo (PDF)": {
+    "es": "Descargar CV (PDF)",
+    "fr": "Télécharger le CV (PDF)"
+  },
+  "Biografia curta": {
+    "es": "Biografía breve",
+    "fr": "Biographie courte"
+  },
+  "Biografia completa": {
+    "es": "Biografía completa",
+    "fr": "Biographie complète"
+  },
+  "Retrato e obras selecionadas": {
+    "es": "Retrato y selección de obras",
+    "fr": "Portrait et sélection d’œuvres"
+  },
+  "Solicitar retrato ou material de imprensa": {
+    "es": "Solicitar retrato o material de prensa",
+    "fr": "Demander un portrait ou un dossier de presse"
+  },
+  "Solicitar imagem": {
+    "es": "Solicitar imagen",
+    "fr": "Demander une image"
+  },
+  "Para publicar, solicite o arquivo em alta resolução, o crédito fotográfico e a autorização de reprodução. Informe o veículo, o formato e o prazo.": {
+    "es": "Para publicar, solicite el archivo en alta resolución, el crédito fotográfico y la autorización de reproducción. Indique el medio, el formato y el plazo.",
+    "fr": "Pour toute publication, demandez le fichier en haute définition, le crédit photographique et l’autorisation de reproduction. Précisez le nom du média, le format et la date limite."
+  },
+  "2026 · Exposição individual · Fondation CAB · Bruxelas, Bélgica": {
+    "es": "2026 · Exposición individual · Fondation CAB · Bruselas, Bélgica",
+    "fr": "2026 · Exposition personnelle · Fondation CAB · Bruxelles, Belgique"
+  },
+  "Da série Galáxias n.º 1. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 1. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 1. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 2. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 2. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 2. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 3. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 3. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 3. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 4. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 4. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 4. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 5. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 5. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 5. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 6. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 6. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 6. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 7. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 7. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 7. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 8. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 8. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 8. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 9. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 9. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 9. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 10. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 10. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 10. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 11. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 11. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 11. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 12. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 12. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 12. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 13. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 13. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 13. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 14. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 14. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 14. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 15. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 15. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 15. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 16. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 16. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 16. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 17. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 17. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 17. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 18. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 18. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 18. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 19. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 19. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 19. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 20. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 20. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 20. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 21. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 21. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 21. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 22. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 22. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 22. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 23. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 23. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 23. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º 24. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º 24. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° 24. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º g1. Guache sobre madeira, 40 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º g1. Gouache sobre madera, 40 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° g1. Gouache sur bois, 40 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º g2. Guache sobre madeira, 40 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º g2. Gouache sobre madera, 40 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° g2. Gouache sur bois, 40 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º g3. Guache sobre madeira, 40 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º g3. Gouache sobre madera, 40 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° g3. Gouache sur bois, 40 × 30 cm. 2023."
+  },
+  "Da série Galáxias n.º g4. Guache sobre madeira, 20 × 30 cm. 2023.": {
+    "es": "De la serie Galáxias n.º g4. Gouache sobre madera, 20 × 30 cm. 2023.",
+    "fr": "De la série Galáxias n° g4. Gouache sur bois, 20 × 30 cm. 2023."
+  },
+  "Da série Galáxias. Guache sobre papel de algodão, 42 × 59,4 cm.": {
+    "es": "De la serie Galáxias. Guache sobre papel de algodão, 42 × 59,4 cm.",
+    "fr": "De la série Galáxias. Guache sobre papel de algodão, 42 × 59,4 cm."
+  },
+  "Da série Galáxias. Guache sobre madeira, 30 × 40 cm.": {
+    "es": "De la serie Galáxias. Gouache sobre madera, 30 × 40 cm.",
+    "fr": "De la série Galáxias. Gouache sur bois, 30 × 40 cm."
+  },
+  "Da série Galáxias. Guache sobre madeira, 20 × 30 cm.": {
+    "es": "De la serie Galáxias. Gouache sobre madera, 20 × 30 cm.",
+    "fr": "De la série Galáxias. Gouache sur bois, 20 × 30 cm."
+  },
+  "+ Ver nova seleção de pinturas": {
+    "es": "+ Ver la nueva selección de pinturas",
+    "fr": "+ Voir la nouvelle sélection de peintures"
+  },
+  "Concerto audiovisual · 15 minutos": {
+    "es": "Concierto audiovisual · 15 minutos",
+    "fr": "Concert audiovisuel · 15 minutes"
+  },
+  "Imagem de arquivo 75": {
+    "es": "Imagen del archivo 75",
+    "fr": "Image d'archives 75"
+  },
+  "Imagem de arquivo 2": {
+    "es": "Imagen del archivo 2",
+    "fr": "Archiver l'image 2"
+  },
+  "Imagem de arquivo 73": {
+    "es": "Imagen del archivo 73",
+    "fr": "Archive l'image 73"
+  },
+  "Imagem de arquivo 32": {
+    "es": "Imagen del archivo 32",
+    "fr": "Archiver l'image 32"
+  },
+  "Excerto do filme em três canais": {
+    "es": "Extracto de la película de tres canales",
+    "fr": "Extrait du film à trois canaux"
+  },
+  "Excerto do filme em três canais, 30 segundos. A trilha sonora é executada ao vivo pelos instrumentos da instalação.": {
+    "es": "Extracto de la película de tres canales, 30 segundos. La banda sonora se realiza en directo por los instrumentos de la instalación.",
+    "fr": "Extrait du film à trois canaux, 30 secondes. La bande son est exécutée en direct par les instruments de l'installation."
+  },
+  "Sob seus pés corre um rio que escuta seus passos": {
+    "es": "Debajo de tus pies fluye un río que escucha tus pasos",
+    "fr": "Sous tes pieds coule une rivière qui écoute tes pas"
+  },
+  "Como criar parentesco?": {
+    "es": "¿Cómo crear parentesco?",
+    "fr": "Comment créer de la parenté?"
+  },
+  "Imagem de arquivo 51": {
+    "es": "Imagen del archivo 51",
+    "fr": "Archiver l'image 51"
+  },
+  "Imagem de arquivo 50": {
+    "es": "Imagen del archivo 50",
+    "fr": "Archiver l'image 50"
+  },
+  "Imagem de arquivo 52": {
+    "es": "Imagen del archivo 52",
+    "fr": "Archiver l'image 52"
+  },
+  "Imagem de arquivo 59": {
+    "es": "Imagen del archivo 59",
+    "fr": "Archiver l'image 59"
+  },
+  "Imagem de arquivo 53": {
+    "es": "Imagen del archivo 53",
+    "fr": "Archiver l'image 53"
+  },
+  "Imagem de arquivo 58": {
+    "es": "Imagen del archivo 58",
+    "fr": "Image d'archives 58"
+  },
+  "Imagem de arquivo 62": {
+    "es": "Imagen del archivo 62",
+    "fr": "Archiver l'image 62"
+  },
+  "Imagem de arquivo 63": {
+    "es": "Imagen del archivo 63",
+    "fr": "Archive l'image 63"
+  },
+  "Imagem de arquivo 65": {
+    "es": "Imagen del archivo 65",
+    "fr": "Image d'archives 65"
+  },
+  "Imagem de arquivo 67": {
+    "es": "Imagen del archivo 67",
+    "fr": "Image d'archives 67"
+  },
+  "Imagem de arquivo 69": {
+    "es": "Imagen del archivo 69",
+    "fr": "Archiver l'image 69"
+  },
+  "Fotografias históricas: Acervo do Arquivo Público da Cidade de Belo Horizonte.": {
+    "es": "Fotografías históricas: Archivos públicos de la ciudad de Belo Horizonte.",
+    "fr": "Photographies historiques : Archives publiques de la ville de Belo Horizonte."
+  },
+  "Imagem de arquivo 70": {
+    "es": "Imagen del archivo 70",
+    "fr": "Archiver l'image 70"
+  },
+  "Imagem de arquivo 71": {
+    "es": "Imagen del archivo 71",
+    "fr": "Archiver l'image 71"
+  },
+  "Imagem de arquivo 72": {
+    "es": "Imagen del archivo 72",
+    "fr": "Image d'archives 72"
+  },
+  "Projeto coreográfico de caminhada e olhares com estudo das curvas de nível. Acrílico sobre papel, 475 × 165 cm.": {
+    "es": "Plan coreográfico para caminar y miradas, con un estudio de líneas de contorno. Acrílico sobre papel, 475 × 165 cm.",
+    "fr": "Plan chorégraphique pour la marche et les regards, avec une étude des lignes de contour. Acrylique sur papier, 475 × 165 cm."
+  },
+  "Hoje a terra está viva e nos pensa vivemos na brecha da autonomia do seu pensamento.": {
+    "es": "Hoy la tierra está viva y nos piensa\nvivimos en la brecha de la autonomía de su pensamiento.",
+    "fr": "Aujourd’hui la terre est vivante et nous pense\nnous vivons dans la brèche de l’autonomie de sa pensée."
+  },
+  "A trilha sonora é ao vivo, uma espécie de máquina performativa.": {
+    "es": "La banda sonora es en vivo, una especie de máquina performativa.",
+    "fr": "La bande son est en direct, une sorte de machine performative."
+  },
+  "Imagem de arquivo 13": {
+    "es": "Imagen del archivo 13",
+    "fr": "Archiver l'image 13"
+  },
+  "Imagem de arquivo 17": {
+    "es": "Imagen del archivo 17",
+    "fr": "Archiver l'image 17"
+  },
+  "Imagem de arquivo 25": {
+    "es": "Imagen del archivo 25",
+    "fr": "Archiver l'image 25"
+  },
+  "Imagem de arquivo 14": {
+    "es": "Imagen del archivo 14",
+    "fr": "Archiver l'image 14"
+  },
+  "Imagem de arquivo 18": {
+    "es": "Imagen del archivo 18",
+    "fr": "Archiver l'image 18"
+  },
+  "Imagem de arquivo 26": {
+    "es": "Imagen del archivo 26",
+    "fr": "Archiver l'image 26"
+  },
+  "Imagem de arquivo 19": {
+    "es": "Imagen del archivo 19",
+    "fr": "Archiver l'image 19"
+  },
+  "Imagem de arquivo 23": {
+    "es": "Imagen del archivo 23",
+    "fr": "Archiver l'image 23"
+  },
+  "Imagem de arquivo 20": {
+    "es": "Imagen del archivo 20",
+    "fr": "Archiver l'image 20"
+  },
+  "Imagem de arquivo 24": {
+    "es": "Imagen del archivo 24",
+    "fr": "Archiver l'image 24"
+  },
+  "Com o apoio do Rumos Itaú Cultural, a pesquisa se desdobrou em um ano de trabalho na Serra da Mantiqueira.": {
+    "es": "Con el apoyo de Rumos Itaú Cultural, la investigación se desarrolló en un año de trabajo en Serra da Mantiqueira.",
+    "fr": "Avec le soutien de Rumos Itaú Cultural, la recherche s'est déroulée en une année de travail à Serra da Mantiqueira."
+  },
+  "Imagem de arquivo 35": {
+    "es": "Imagen del archivo 35",
+    "fr": "Image d'archives 35"
+  },
+  "Imagem de arquivo 40": {
+    "es": "Imagen del archivo 40",
+    "fr": "Image d'archives 40"
+  },
+  "Imagem de arquivo 46": {
+    "es": "Imagen del archivo 46",
+    "fr": "Image d'archives 46"
+  },
+  "Imagem de arquivo 1": {
+    "es": "Imagen del archivo 1",
+    "fr": "Archiver l'image 1"
+  },
+  "Entre nas minhas águas e sinta a corrente Que é contracorrente do seu mundo E quando sair não deixe minha correnteza sair de você": {
+    "es": "Entra en mis aguas\ny siente la corriente\nQue va a contracorriente de tu mundo\nY al salir no dejes que mi corriente salga de ti",
+    "fr": "Entre dans mes eaux\net sens le courant\nQui va à contre-courant de ton monde\nEt quand tu sortiras ne laisse pas mon courant sortir de toi"
+  },
+  "2017 · Exposição · Museu de Arte de Santa Catarina (MASC) · Florianópolis, Brasil": {
+    "es": "2017 · Exposición · Museu de Arte de Santa Catarina (MASC) · Florianópolis, Brasil",
+    "fr": "2017 · Exposition · Museu de Arte de Santa Catarina (MASC) · Florianópolis, Brésil"
+  },
+  "2017 · Performance · Museu de Arte de Santa Catarina (MASC) · Florianópolis, Brasil": {
+    "es": "2017 · Performance · Museu de Arte de Santa Catarina (MASC) · Florianópolis, Brasil",
+    "fr": "2017 · Performance · Museu de Arte de Santa Catarina (MASC) · Florianópolis, Brésil"
+  },
+  "2015 · Performance · Galeria Nara Roesler · São Paulo, Brasil": {
+    "es": "2015 · Performance · Galeria Nara Roesler · São Paulo, Brasil",
+    "fr": "2015 · Performance · Galeria Nara Roesler · São Paulo, Brésil"
+  },
+  "2015 · Performance · Sesc Ipiranga · São Paulo, Brasil": {
+    "es": "2015 · Performance · Sesc Ipiranga · São Paulo, Brasil",
+    "fr": "2015 · Performance · Sesc Ipiranga · São Paulo, Brésil"
+  },
+  "2014 · Performance · Pivô · São Paulo, Brasil": {
+    "es": "2014 · Performance · Pivô · São Paulo, Brasil",
+    "fr": "2014 · Performance · Pivô · São Paulo, Brésil"
+  },
+  "2014 · Performance · Teatro da Reitoria, UFMG · Belo Horizonte, Brasil": {
+    "es": "2014 · Performance · Teatro da Reitoria, UFMG · Belo Horizonte, Brasil",
+    "fr": "2014 · Performance · Teatro da Reitoria, UFMG · Belo Horizonte, Brésil"
+  },
+  "2014 · Performance · Conservatório Mineiro · Belo Horizonte, Brasil": {
+    "es": "2014 · Performance · Conservatório Mineiro · Belo Horizonte, Brasil",
+    "fr": "2014 · Performance · Conservatório Mineiro · Belo Horizonte, Brésil"
+  },
+  "2014 · Performance · Célula Cultural · Florianópolis, Brasil": {
+    "es": "2014 · Performance · Célula Cultural · Florianópolis, Brasil",
+    "fr": "2014 · Performance · Célula Cultural · Florianópolis, Brésil"
+  },
+  "2014 · Residência artística · Belo Horizonte, Brasil": {
+    "es": "2014 · Residencia artística · Belo Horizonte, Brasil",
+    "fr": "2014 · Résidence artistique · Belo Horizonte, Brésil"
+  },
+  "Conservatório Mineiro, 2014": {
+    "es": "Conservatório Mineiro, 2014",
+    "fr": "Conservatório Mineiro, 2014"
+  },
+  "Pivô · São Paulo, 2014": {
+    "es": "Pivô · São Paulo, 2014",
+    "fr": "Pivô · São Paulo, 2014"
+  },
+  "Teatro da Reitoria da UFMG, 2014": {
+    "es": "Teatro da Reitoria da UFMG, 2014",
+    "fr": "Teatro da Reitoria da UFMG, 2014"
+  },
+  "Mira, 2020.": {
+    "es": "Mira, 2020.",
+    "fr": "Mira, 2020."
+  },
+  "Mira 2, 2022.": {
+    "es": "Mira 2, 2022.",
+    "fr": "Mira 2, 2022."
+  },
+  "Mira 3, 2022.": {
+    "es": "Mira 3, 2022.",
+    "fr": "Mira 3, 2022."
+  },
+  "Mira 4, 2022.": {
+    "es": "Mira 4, 2022.",
+    "fr": "Mira 4, 2022."
+  },
+  "Estrutura treliçada comprida com um projetor, diante de uma parede clara.": {
+    "es": "Una larga tregua con un proyector frente a una pared de color claro.",
+    "fr": "Une longue truss avec un projecteur devant un mur de couleur claire."
+  },
+  "Projetor montado no trilho, com um feixe de luz na parede.": {
+    "es": "Un proyector montado en la pista, con un rayo de luz en la pared.",
+    "fr": "Un projecteur monté sur la piste, avec un faisceau de lumière sur le mur."
+  },
+  "Detalhe do projetor de madeira sobre a estrutura treliçada.": {
+    "es": "Detalle del proyector de madera en la truss.",
+    "fr": "Détail du projecteur en bois sur la ferme."
+  },
+  "Pequena figura luminosa acima do projetor de madeira.": {
+    "es": "Una pequeña figura de luz sobre el proyector de madera.",
+    "fr": "Une petite figure de lumière au-dessus du projecteur en bois."
+  },
+  "Detalhe da pequena figura projetada na parede, acima do aparelho.": {
+    "es": "Detalle de la pequeña figura proyectada en la pared sobre el dispositivo.",
+    "fr": "Détail du petit chiffre projeté sur le mur au-dessus de l'appareil."
+  },
+  "Vista lateral do trilho e do projetor, com um cabo no chão.": {
+    "es": "Vista lateral de la pista y proyector, con un cable en el suelo.",
+    "fr": "Vue latérale de la piste et du projecteur, avec un câble sur le sol."
+  },
+  "2016 · Apresentação · Sesc Palladium · Belo Horizonte, Minas Gerais, Brasil": {
+    "es": "2016 · Presentación · Sesc Palladium · Belo Horizonte, Minas Gerais, Brasil",
+    "fr": "2016 · Présentation · Sesc Palladium · Belo Horizonte, Minas Gerais, Brésil"
+  },
+  "2015 · Apresentação · MIS, Bienal Sesc de Dança · Campinas, São Paulo, Brasil": {
+    "es": "2015 · Presentación · MIS, Bienal Sesc de Dança · Campinas, São Paulo, Brasil",
+    "fr": "2015 · Présentation · MIS, Bienal Sesc de Dança · Campinas, São Paulo, Brésil"
+  },
+  "2012 · Exposição individual · Sesc Pompeia · São Paulo, Brasil": {
+    "es": "2012 · Exposición individual · Sesc Pompeia · São Paulo, Brasil",
+    "fr": "2012 · Exposition personnelle · Sesc Pompeia · São Paulo, Brésil"
+  },
+  "2017 · Apresentação · Funarte · Belo Horizonte, Minas Gerais, Brasil": {
+    "es": "2017 · Presentación · Funarte · Belo Horizonte, Minas Gerais, Brasil",
+    "fr": "2017 · Présentation · Funarte · Belo Horizonte, Minas Gerais, Brésil"
+  },
+  "Comissionamento · Itaú Cultural": {
+    "es": "Encargo · Itaú Cultural",
+    "fr": "Commande · Itaú Cultural"
+  },
+  "2019 · Concerto de lançamento do CD · Teatro Marília · Belo Horizonte, Minas Gerais, Brasil": {
+    "es": "2019 · Concierto de presentación del CD · Teatro Marília · Belo Horizonte, Minas Gerais, Brasil",
+    "fr": "2019 · Concert de lancement du CD · Teatro Marília · Belo Horizonte, Minas Gerais, Brésil"
+  },
+  "2018 · Apresentação · MIS Santa Tereza · Belo Horizonte, Minas Gerais, Brasil": {
+    "es": "2018 · Presentación · MIS Santa Tereza · Belo Horizonte, Minas Gerais, Brasil",
+    "fr": "2018 · Présentation · MIS Santa Tereza · Belo Horizonte, Minas Gerais, Brésil"
+  },
+  "2015 · Apresentação · Sesc Jundiaí · São Paulo, Brasil": {
+    "es": "2015 · Presentación · Sesc Jundiaí · São Paulo, Brasil",
+    "fr": "2015 · Présentation · Sesc Jundiaí · São Paulo, Brésil"
+  },
+  "2023 · Exposição coletiva · Centro Cultural Veras · Florianópolis, Santa Catarina, Brasil": {
+    "es": "2023 · Exposición colectiva · Centro Cultural Veras · Florianópolis, Santa Catarina, Brasil",
+    "fr": "2023 · Exposition collective · Centro Cultural Veras · Florianópolis, Santa Catarina, Brésil"
+  },
+  "2016 · Apresentação · ArtRio · Rio de Janeiro, Brasil": {
+    "es": "2016 · Presentación · ArtRio · Rio de Janeiro, Brasil",
+    "fr": "2016 · Présentation · ArtRio · Rio de Janeiro, Brésil"
+  },
+  "2018 · Exposição · Desejo de Preto ou Como Desafinar o Coro dos Contentes · Galeria Dotart · Belo Horizonte, Minas Gerais, Brasil": {
+    "es": "2018 · Exposición · Desejo de Preto ou Como Desafinar o Coro dos Contentes · Galeria Dotart · Belo Horizonte, Minas Gerais, Brasil",
+    "fr": "2018 · Exposition · Desejo de Preto ou Como Desafinar o Coro dos Contentes · Galeria Dotart · Belo Horizonte, Minas Gerais, Brésil"
+  },
+  "Óleo sobre tela, 210 × 160 cm.": {
+    "es": "Óleo sobre lienzo, 210 × 160 cm.",
+    "fr": "Huile sur toile, 210 × 160 cm."
+  },
+  "Óleo sobre tela, 120 × 100 cm.": {
+    "es": "Óleo sobre lienzo, 120 × 100 cm.",
+    "fr": "Huile sur toile, 120 × 100 cm."
+  },
+  "Óleo sobre tela, 300 × 210 cm.": {
+    "es": "Óleo sobre lienzo, 300 × 210 cm.",
+    "fr": "Huile sur toile, 300 × 210 cm."
+  },
+  "Óleo sobre tela, 90 × 50 cm.": {
+    "es": "Óleo sobre lienzo, 90 × 50 cm.",
+    "fr": "Huile sur toile, 90 × 50 cm."
+  },
+  "Óleo sobre tela, 40 × 33 cm.": {
+    "es": "Óleo sobre lienzo, 40 × 33 cm.",
+    "fr": "Huile sur toile, 40 × 33 cm."
+  },
+  "Óleo sobre tela, 24 × 16 cm.": {
+    "es": "Óleo sobre lienzo, 24 × 16 cm.",
+    "fr": "Huile sur toile, 24 × 16 cm."
+  },
+  "Óleo sobre tela, 27 × 22 cm.": {
+    "es": "Óleo sobre lienzo, 27 × 22 cm.",
+    "fr": "Huile sur toile, 27 × 22 cm."
+  },
+  "Óleo sobre tela, 35 × 28 cm.": {
+    "es": "Óleo sobre lienzo, 35 × 28 cm.",
+    "fr": "Huile sur toile, 35 × 28 cm."
+  },
+  "Óleo sobre tela, 33 × 40 cm.": {
+    "es": "Óleo sobre lienzo, 33 × 40 cm.",
+    "fr": "Huile sur toile, 33 × 40 cm."
+  },
+  "Óleo sobre tela, 26 × 21 cm.": {
+    "es": "Óleo sobre lienzo, 26 × 21 cm.",
+    "fr": "Huile sur toile, 26 × 21 cm."
+  },
+  "Residência artística · Red Bull Station · São Paulo": {
+    "es": "Residencia artística · Red Bull Station · São Paulo",
+    "fr": "Résidence artistique · Red Bull Station · São Paulo"
+  },
+  "A vida é o pensamento da terra, 2019–2023": {
+    "es": "A vida é o pensamento da terra, 2019–2023",
+    "fr": "A vida é o pensamento da terra, 2019–2023"
+  },
+  "Rotor": {
+    "es": "Rotor",
+    "fr": "Rotor"
+  },
+  "Mira": {
+    "es": "Mira",
+    "fr": "Mira"
+  },
+  "A vida é o pensamento da terra — pesquisa e território": {
+    "es": "A vida é o pensamento da terra — investigación y territorio",
+    "fr": "A vida é o pensamento da terra — recherche et territoire"
+  },
+  "A vida é o pensamento da terra — relações entre paisagens": {
+    "es": "A vida é o pensamento da terra — relaciones entre paisajes",
+    "fr": "A vida é o pensamento da terra — relations entre paysages"
+  },
+  "A vida é o pensamento da terra — instalação, 2019–2023": {
+    "es": "A vida é o pensamento da terra — instalación, 2019–2023",
+    "fr": "A vida é o pensamento da terra — installation, 2019–2023"
+  },
+  "Sobre Queda ou Desejo de Flutuação": {
+    "es": "Sobre Queda ou Desejo de Flutuação",
+    "fr": "Sobre Queda ou Desejo de Flutuação"
+  },
+  "Canoa — Paloma Bosquê e Roberto Freitas": {
+    "es": "Canoa — Paloma Bosquê y Roberto Freitas",
+    "fr": "Canoa — Paloma Bosquê et Roberto Freitas"
+  },
+  "Oco — Paloma Bosquê e Roberto Freitas": {
+    "es": "Oco — Paloma Bosquê y Roberto Freitas",
+    "fr": "Oco — Paloma Bosquê et Roberto Freitas"
+  },
+  "Galáxias — 2023–presente": {
+    "es": "Galáxias — 2023–actualidad",
+    "fr": "Galáxias — 2023–aujourd’hui"
+  },
+  "Máquina Orquestra — Roberto Freitas, O Grivo e Marcelo Comparini": {
+    "es": "Máquina Orquestra — Roberto Freitas, O Grivo y Marcelo Comparini",
+    "fr": "Máquina Orquestra — Roberto Freitas, O Grivo et Marcelo Comparini"
+  },
+  "Sonar": {
+    "es": "Sonar",
+    "fr": "Sonar"
+  },
+  "Três — registro da performance": {
+    "es": "Três — registro de la performance",
+    "fr": "Três — captation de la performance"
+  },
+  "Três": {
+    "es": "Três",
+    "fr": "Três"
+  },
+  "Cedro vs. Caxeta": {
+    "es": "Cedro vs. Caxeta",
+    "fr": "Cedro vs. Caxeta"
+  },
+  "Dueto Sujo": {
+    "es": "Dueto Sujo",
+    "fr": "Dueto Sujo"
+  },
+  "Como Desafinar o Coro dos Contentes": {
+    "es": "Como Desafinar o Coro dos Contentes",
+    "fr": "Como Desafinar o Coro dos Contentes"
+  },
+  "Eu Cachorro": {
+    "es": "Eu Cachorro",
+    "fr": "Eu Cachorro"
+  },
+  "Estudos sobre Empatia": {
+    "es": "Estudos sobre Empatia",
+    "fr": "Estudos sobre Empatia"
+  },
+  "Desejo de Preto": {
+    "es": "Desejo de Preto",
+    "fr": "Desejo de Preto"
+  },
+  "Dois Corpos": {
+    "es": "Dois Corpos",
+    "fr": "Dois Corpos"
+  },
+  "Exposição": {
+    "es": "Exposición",
+    "fr": "Exposition"
+  },
+  "Exposição coletiva": {
+    "es": "Exposición colectiva",
+    "fr": "Exposition collective"
+  },
+  "Exposição individual": {
+    "es": "Exposición individual",
+    "fr": "Exposition personnelle"
+  },
+  "Apresentação": {
+    "es": "Presentación",
+    "fr": "Présentation"
+  },
+  "Performance": {
+    "es": "Performance",
+    "fr": "Performance"
+  },
+  "Residência artística": {
+    "es": "Residencia artística",
+    "fr": "Résidence artistique"
+  },
+  "Concerto de lançamento do CD": {
+    "es": "Concierto de presentación del CD",
+    "fr": "Concert de lancement du CD"
+  },
+  "Comissionamento": {
+    "es": "Encargo",
+    "fr": "Commande"
+  },
+  "Apoio": {
+    "es": "Apoyo",
+    "fr": "Soutien"
+  },
+  "Financiamento": {
+    "es": "Financiación",
+    "fr": "Financement"
+  },
+  "Acervo": {
+    "es": "Colección",
+    "fr": "Collection"
+  },
+  "Fotografia": {
+    "es": "Fotografía",
+    "fr": "Photographie"
+  },
+  "Produção": {
+    "es": "Producción",
+    "fr": "Production"
+  },
+  "Dimensões": {
+    "es": "Dimensiones",
+    "fr": "Dimensions"
+  },
+  "Duração": {
+    "es": "Duración",
+    "fr": "Durée"
+  },
+  "Nome": {
+    "es": "Nombre",
+    "fr": "Nom"
+  },
+  "E-mail": {
+    "es": "Correo electrónico",
+    "fr": "Adresse e-mail"
+  },
+  "Mensagem": {
+    "es": "Mensaje",
+    "fr": "Message"
+  },
+  "Enviar": {
+    "es": "Enviar",
+    "fr": "Envoyer"
+  },
+  "Mensagem enviada.": {
+    "es": "Mensaje enviado.",
+    "fr": "Message envoyé."
+  },
+  "Não foi possível enviar. Tente novamente.": {
+    "es": "No se pudo enviar el mensaje. Inténtalo de nuevo.",
+    "fr": "Échec de l’envoi. Veuillez réessayer."
+  },
+  "Trabalhos": {
+    "es": "Obras",
+    "fr": "Œuvres"
+  },
+  "Categorias": {
+    "es": "Categorías",
+    "fr": "Catégories"
+  },
+  "Todos": {
+    "es": "Todas",
+    "fr": "Toutes"
+  },
+  "Música": {
+    "es": "Música",
+    "fr": "Musique"
+  },
+  "Escultura e Instalação": {
+    "es": "Escultura e instalación",
+    "fr": "Sculpture et installation"
+  },
+  "Pintura e Desenho": {
+    "es": "Pintura y dibujo",
+    "fr": "Peinture et dessin"
+  },
+  "Audiovisual": {
+    "es": "Audiovisual",
+    "fr": "Audiovisuel"
+  },
+  "Sobre o trabalho": {
+    "es": "Sobre la obra",
+    "fr": "À propos du travail"
+  },
+  "Contato": {
+    "es": "Contacto",
+    "fr": "Contact"
+  },
+  "Índice": {
+    "es": "Índice",
+    "fr": "Index"
+  },
+  "Ative o som": {
+    "es": "Activar el sonido",
+    "fr": "Activer le son"
+  },
+  "Ver mais": {
+    "es": "Ver más",
+    "fr": "Voir plus"
+  },
+  "Recolher": {
+    "es": "Mostrar menos",
+    "fr": "Réduire"
+  },
+  "Histórico e documentação": {
+    "es": "Historial y documentación",
+    "fr": "Historique et documentation"
+  },
+  "Registros e créditos": {
+    "es": "Registros y créditos",
+    "fr": "Archives et crédits"
+  },
+  "− Recolher galeria": {
+    "es": "− Cerrar galería",
+    "fr": "− Fermer la galerie"
+  },
+  "− Recolher": {
+    "es": "− Mostrar menos",
+    "fr": "− Réduire"
+  },
+  "Ver mais imagens": {
+    "es": "Ver más imágenes",
+    "fr": "Voir plus d’images"
+  },
+  "+ Mais informações": {
+    "es": "+ Más información",
+    "fr": "+ Plus d’informations"
+  },
+  "− Menos informações": {
+    "es": "− Menos información",
+    "fr": "− Moins d’informations"
+  },
+  "Continuar lendo": {
+    "es": "Seguir leyendo",
+    "fr": "Lire la suite"
+  },
+  "− Recolher texto": {
+    "es": "− Contraer texto",
+    "fr": "− Réduire le texte"
+  },
+  "Voltar ao índice": {
+    "es": "Volver al índice",
+    "fr": "Retour à l’index"
+  },
+  "Ler texto completo": {
+    "es": "Leer el texto completo",
+    "fr": "Lire le texte intégral"
+  },
+  "Ler entrevista completa": {
+    "es": "Leer la entrevista completa",
+    "fr": "Lire l’entretien intégral"
+  },
+  "Ver mais pinturas": {
+    "es": "Ver más pinturas",
+    "fr": "Voir plus de peintures"
+  },
+  "Ver mais fotos": {
+    "es": "Ver más fotos",
+    "fr": "Voir plus de photos"
+  },
+  "Ver a instalação Três": {
+    "es": "Ver la instalación Três",
+    "fr": "Voir l’installation Três"
+  },
+  "Ouvir Três (gravação)": {
+    "es": "Escuchar Três (grabación)",
+    "fr": "Écouter Três (enregistrement)"
+  },
+  "Baixar PDF": {
+    "es": "Descargar PDF",
+    "fr": "Télécharger le PDF"
+  }
+}

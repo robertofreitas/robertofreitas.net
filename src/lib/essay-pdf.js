@@ -120,7 +120,7 @@ export async function createEssayPortfolioPdf(lang, essay, biography, cv) {
   const groups = [coverFigure, ...essay.blocks.filter(block => block.type === "figure").map(block => block.group)];
   const paths = [...new Set(groups.flatMap(group => group.images.map(photo => photo.src)))];
   const [document, italic, bold, photoFiles] = await Promise.all([
-    openPortfolioDocument(lang === "pt" ? "pt-BR" : "en-GB", `${essay.title} — Roberto Freitas`),
+    openPortfolioDocument(lang === "pt" ? "pt-BR" : lang === "en" ? "en-GB" : lang, `${essay.title} — Roberto Freitas`),
     readFile(new URL(import.meta.resolve("@fontsource/roboto/files/roboto-latin-400-italic.woff"))),
     readFile(new URL(import.meta.resolve("@fontsource/roboto/files/roboto-latin-700-normal.woff"))),
     Promise.all(paths.map(async path => {

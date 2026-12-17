@@ -1,5 +1,7 @@
 (() => {
   const translations = {
+    es: {works:"Obras",categories:"Categorías",all:"Todas",musica:"Música",instalacao:"Escultura e instalación",pintura:"Pintura y dibujo",audiovisual:"Audiovisual",aboutWork:"Sobre la obra",contact:"Contacto",index:"Índice",sound:"Activar el sonido"},
+    fr: {works:"Œuvres",categories:"Catégories",all:"Toutes",musica:"Musique",instalacao:"Sculpture et installation",pintura:"Peinture et dessin",audiovisual:"Audiovisuel",aboutWork:"À propos du travail",contact:"Contact",index:"Index",sound:"Activer le son"},
     pt: {
       works: "Trabalhos",
       categories: "Categorias",
@@ -29,26 +31,30 @@
   };
 
   function setLanguage(lang) {
-    const suffix = lang === "en" ? "en" : "pt";
+    if (!Object.hasOwn(translations,lang)) lang="pt";
+    const suffix=lang;
 
     document.querySelectorAll("span[data-title-pt], title[data-title-pt]").forEach(el => {
-      el.textContent = el.getAttribute("data-title-" + suffix);
+      el.textContent = el.getAttribute("data-title-" + suffix) ?? el.dataset.titlePt;
     });
 
     document.querySelectorAll("meta[data-description-pt]").forEach(el => {
-      el.content = el.getAttribute(`data-description-${suffix}`);
+      el.content = el.getAttribute(`data-description-${suffix}`) ?? el.dataset.descriptionPt;
     });
 
     ["title", "alt", "aria-label"].forEach(attr => {
       document.querySelectorAll(`[data-${attr}-pt]`).forEach(el => {
-        el.setAttribute(attr, el.getAttribute(`data-${attr}-${suffix}`));
+        el.setAttribute(attr, el.getAttribute(`data-${attr}-${suffix}`) ?? el.getAttribute(`data-${attr}-pt`));
       });
     });
 
-    lang = lang === "en" ? "en" : "pt";
 
+
+    document.querySelectorAll('[data-permalink]').forEach(a => {
+      a.href = '/' + lang + '/' + a.dataset.permalink + '/';
+    });
     document.documentElement.lang =
-      lang === "pt" ? "pt-BR" : "en";
+      lang === "pt" ? "pt-BR" : lang;
 
     try {
       localStorage.setItem("site-language", lang);
@@ -79,7 +85,7 @@
     document.querySelectorAll(".return-button").forEach(el => {
       const label = lang === "pt"
         ? "Voltar ao índice"
-        : "Back to index";
+        : {en:"Back to index",fr:"Retour à l’index",es:"Volver al índice"}[lang];
 
       el.title = label;
       el.setAttribute("aria-label", label);
@@ -95,7 +101,19 @@
   function init() {
     document.querySelectorAll("[data-language]").forEach(el => {
       el.addEventListener("click", () => {
+        if (document.documentElement.dataset.workRoute && location.pathname.split('/')[1] !== el.dataset.language) {
+          location.assign('/' + el.dataset.language + '/' + document.documentElement.dataset.workRoute + '/' + location.search + location.hash);
+          return;
+        }
+        const url=new URL(location.href);
+        if(url.searchParams.has("lang")){
+          url.searchParams.set("lang",el.dataset.language);
+          history.replaceState(history.state,"",url);
+        }
+        const current=Array.from(document.querySelectorAll("article")).find(a=>a.getBoundingClientRect().bottom>80);
+        const top=current?.getBoundingClientRect().top;
         setLanguage(el.dataset.language);
+        if(current) scrollBy(0,current.getBoundingClientRect().top-top);
       });
     });
 
@@ -104,7 +122,9 @@
       saved = localStorage.getItem("site-language") || "pt";
     } catch {}
 
-    setLanguage(saved);
+    const requested = new URLSearchParams(location.search).get('lang');
+    const preferred = Object.hasOwn(translations,requested) ? requested : saved;
+    setLanguage(document.documentElement.dataset.workRoute ? location.pathname.split('/')[1] : preferred);
   }
 
   if (document.readyState === "loading") {

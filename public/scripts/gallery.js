@@ -64,10 +64,10 @@
 
   function updateLanguage() {
     const english = document.documentElement.lang === "en";
-    dialog.setAttribute("aria-label", english ? "Image gallery" : "Galeria de imagens");
-    dialog.querySelector("[data-close]").setAttribute("aria-label", english ? "Close" : "Fechar");
-    dialog.querySelector("[data-prev]").setAttribute("aria-label", english ? "Previous" : "Anterior");
-    dialog.querySelector("[data-next]").setAttribute("aria-label", english ? "Next" : "Próxima");
+    dialog.setAttribute("aria-label", document.documentElement.lang==="fr"?"Galerie d’images":document.documentElement.lang==="es"?"Galería de imágenes":english ? "Image gallery" : "Galeria de imagens");
+    dialog.querySelector("[data-close]").setAttribute("aria-label", document.documentElement.lang==="fr"?"Fermer":document.documentElement.lang==="es"?"Cerrar":english ? "Close" : "Fechar");
+    dialog.querySelector("[data-prev]").setAttribute("aria-label", document.documentElement.lang==="fr"?"Précédente":document.documentElement.lang==="es"?"Anterior":english ? "Previous" : "Anterior");
+    dialog.querySelector("[data-next]").setAttribute("aria-label", document.documentElement.lang==="fr"?"Suivante":document.documentElement.lang==="es"?"Siguiente":english ? "Next" : "Próxima");
     if (dialog.open) show(index);
   }
 

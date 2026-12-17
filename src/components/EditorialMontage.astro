@@ -1,4 +1,6 @@
 ---
+import Localized from '../components/Localized.astro';
+import {translate} from '../lib/site';
 type Bilingual = { pt: string; en: string };
 
 type MontageImage = {
@@ -20,9 +22,10 @@ interface Props {
   sections: Section[];
   Portuguese: any;
   English: any;
+  editions: {lang:string;Content:any}[];
 }
 
-const { subtitle, sections, Portuguese, English } = Astro.props;
+const { subtitle, sections, Portuguese, editions, English } = Astro.props;
 const videoEnd = sections.findIndex(section => section.type === "video") + 1;
 const groups = videoEnd
   ? [
@@ -34,8 +37,7 @@ const groups = videoEnd
 
 <div class="montage">
   <p class="montage-subtitle">
-    <span data-content-language="pt">{subtitle.pt}</span>
-    <span data-content-language="en" hidden>{subtitle.en}</span>
+    <Localized pt={subtitle.pt} en={subtitle.en} />
   </p>
 
   {groups.map(({ container: Container, sections: group }, index) => (
@@ -43,12 +45,10 @@ const groups = videoEnd
       {Container === "details" && (
         <summary>
           <span class="montage-more">
-            <span data-content-language="pt">Ver mais</span>
-            <span data-content-language="en" hidden>View more</span>
+            <Localized pt="Ver mais" en="View more" />
           </span>
           <span class="montage-less">
-            <span data-content-language="pt">Recolher</span>
-            <span data-content-language="en" hidden>Collapse</span>
+            <Localized pt="Recolher" en="Collapse" />
           </span>
         </summary>
       )}
@@ -62,13 +62,14 @@ const groups = videoEnd
                 width={section.image.width}
                 height={section.image.height}
                 alt={section.image.alt.pt}
-                data-alt-pt={section.image.alt.pt}
+                data-alt-pt={section.image.alt.pt} data-alt-es={translate(section.image.alt.pt,'es')} data-alt-fr={translate(section.image.alt.pt,'fr')}
                 data-alt-en={section.image.alt.en}
                 loading="lazy"
               />
               <div class="montage-prose">
-                <div data-content-language="pt"><Portuguese /></div>
-                <div data-content-language="en" hidden><English /></div>
+                <div data-content-language="pt" hidden={!!Astro.params.lang && Astro.params.lang !== "pt"}><Portuguese /></div>
+                {editions.map(({lang,Content})=><div data-content-language={lang} lang={lang} hidden={Astro.params.lang!==lang}><Content /></div>)}
+    <div data-content-language="en" hidden={Astro.params.lang !== "en"}><English /></div>
               </div>
             </div>
           )}
@@ -81,7 +82,7 @@ const groups = videoEnd
                   width={image.width}
                   height={image.height}
                   alt={image.alt.pt}
-                  data-alt-pt={image.alt.pt}
+                  data-alt-pt={image.alt.pt} data-alt-es={translate(image.alt.pt,'es')} data-alt-fr={translate(image.alt.pt,'fr')}
                   data-alt-en={image.alt.en}
                   loading="lazy"
                 />
@@ -94,23 +95,21 @@ const groups = videoEnd
               <iframe
                 src={section.url}
                 title={section.title.pt}
-                data-title-pt={section.title.pt}
+                data-title-pt={section.title.pt} data-title-es={translate(section.title.pt,'es')} data-title-fr={translate(section.title.pt,'fr')}
                 data-title-en={section.title.en}
                 loading="lazy"
                 allow="accelerometer; gyroscope; autoplay; encrypted-media; fullscreen; picture-in-picture"
                 allowfullscreen
               ></iframe>
               <figcaption class="montage-caption">
-                <span data-content-language="pt">{section.caption.pt}</span>
-                <span data-content-language="en" hidden>{section.caption.en}</span>
+                <Localized pt={section.caption.pt} en={section.caption.en} />
               </figcaption>
             </figure>
           )}
 
           {(section.type === "poem" || section.type === "text" || section.type === "caption") && (
             <p class={`montage-${section.type}`}>
-              <span data-content-language="pt">{section.text.pt}</span>
-              <span data-content-language="en" hidden>{section.text.en}</span>
+              <Localized pt={section.text.pt} en={section.text.en} />
             </p>
           )}
 

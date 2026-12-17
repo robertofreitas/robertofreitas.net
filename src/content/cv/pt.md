@@ -154,8 +154,6 @@ Residência com Sheila Ribeiro e Cena 11, Bienal Sesc de Dança, Santos, São Pa
 
 Exposição individual, Galeria Virgílio, São Paulo, Brasil.
 
-Três — exposição individual, Sesc Pompeia, São Paulo, Brasil.
-
 Ninguém é Impossível — apresentação da trilogia em cocriação, Sesc Santana, São Paulo, Brasil.
 
 Prêmio Rede Nacional Funarte Artes Visuais, 10ª edição — Máquina Orquestra.
@@ -171,6 +169,8 @@ Somático — performance, Sesc Ipiranga, São Paulo, Brasil.
 Circulação da performance Só Depois pela rede de teatros do Sesc-SC, com apresentações em Joinville, Jaraguá do Sul, Lages, Chapecó, Criciúma e Florianópolis, Santa Catarina, Brasil.
 
 ### 2012
+
+Três — exposição individual, Sesc Pompeia, São Paulo, Brasil.
 
 Prêmio Elisabete Anderle — Ninguém é Impossível.
 

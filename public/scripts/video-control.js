@@ -14,7 +14,7 @@
       if (!v.button) return;
       v.button.hidden = soundEnabled;
       v.button.textContent =
-      document.documentElement.lang === "en"
+      document.documentElement.lang==="fr"?"Activer le son":document.documentElement.lang==="es"?"Activar el sonido":document.documentElement.lang === "en"
         ? "Enable sound"
         : "Ative o som";
 

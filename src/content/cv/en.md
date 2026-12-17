@@ -154,8 +154,6 @@ Residency with Sheila Ribeiro and Cena 11, Sesc Dance Biennial, Santos, São Pau
 
 Solo exhibition, Galeria Virgílio, São Paulo, Brazil.
 
-Três — solo exhibition, Sesc Pompeia, São Paulo, Brazil.
-
 Ninguém é Impossível — presentation of the co-created trilogy, Sesc Santana, São Paulo, Brazil.
 
 Funarte National Network Visual Arts Award, 10th edition — Orchestra Machine.
@@ -171,6 +169,8 @@ Somático — performance, Sesc Ipiranga, São Paulo, Brazil.
 Tour of the performance Só Depois across the Sesc-SC theater network, with shows in Joinville, Jaraguá do Sul, Lages, Chapecó, Criciúma and Florianópolis, Santa Catarina, Brazil.
 
 ### 2012
+
+Três — solo exhibition, Sesc Pompeia, São Paulo, Brazil.
 
 Elisabete Anderle Award — Ninguém é Impossível.
 

@@ -1,4 +1,7 @@
 ---
+import {languages,type Language} from '../lib/site';
+import Localized from '../components/Localized.astro';
+import WorkActions from '../components/WorkActions.astro';
 import PageMetadata from "../components/PageMetadata.astro";
 import "@fontsource/roboto/400.css";
 import "../styles/menu.css";
@@ -19,6 +22,15 @@ const layouts = Object.fromEntries(
   ])
 );
 
+const selectedWork = works.find(w => w.id === Astro.params.work);
+const language = (Astro.params.lang || 'pt') as Language;
+const english = Astro.params.lang === 'en';
+const descriptions = import.meta.glob('../content/works/*/{pt,en,es,fr}.md', {eager:true,query:'?raw',import:'default'});
+function summary(lang: Language) {
+  if (!selectedWork) return '';
+  const text = String(descriptions['../content/works/'+selectedWork.id+'/'+lang+'.md'] || '').replace(/[*#_\\]/g,'').replace(/\s+/g,' ').trim();
+  return text.length > 170 ? text.slice(0,167).replace(/\s+\S*$/,'')+'…' : text;
+}
 const sortedWorks = [...works].sort((a, b) => a.order - b.order);
 
 const categories = categoryCatalog.filter(category =>
@@ -26,22 +38,25 @@ const categories = categoryCatalog.filter(category =>
 );
 ---
 
-<html lang="pt-BR">
+<html lang={language==="pt"?"pt-BR":language} data-work-route={selectedWork?.id}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <PageMetadata
-      title="Trabalhos — Roberto Freitas"
-      titleEn="Works — Roberto Freitas"
-      description="Obras, textos e fichas técnicas do portfólio de Roberto Freitas."
-      descriptionEn="Works, texts and technical notes from Roberto Freitas’s portfolio."
+      title={selectedWork ? selectedWork.title + " — Roberto Freitas" : "Trabalhos — Roberto Freitas"}
+      titleEn={selectedWork ? selectedWork.titleEn + " — Roberto Freitas" : "Works — Roberto Freitas"}
+      description={selectedWork ? summary('pt') : "Obras, textos e fichas técnicas do portfólio de Roberto Freitas."}
+      descriptionEn={selectedWork ? summary('en') : "Works, texts and technical notes from Roberto Freitas’s portfolio."}
+      descriptionEs={selectedWork ? summary('es') : 'Obras, textos y fichas técnicas de Roberto Freitas.'}
+      descriptionFr={selectedWork ? summary('fr') : 'Œuvres, textes et fiches techniques de Roberto Freitas.'}
+      image={selectedWork && "/images/thumbnails/" + (selectedWork.thumbnailWeb || selectedWork.thumbnail)}
     />
-  
     <script is:inline defer src="https://assets.mediadelivery.net/playerjs/player-0.1.0.min.js"></script>
     <script is:inline defer src="/scripts/video-control.js"></script>
   <script is:inline defer src="/scripts/language.js"></script>
   <script is:inline defer src="/scripts/gallery.js"></script>
   <script is:inline defer src="/scripts/circular-scroll.js"></script>
+  <script is:inline defer src="/scripts/work-interest.js"></script>
 </head>
 
   <body>
@@ -55,6 +70,10 @@ const categories = categoryCatalog.filter(category =>
           <button type="button" data-language="pt" aria-pressed="true">PT</button>
           <span>/</span>
           <button type="button" data-language="en" aria-pressed="false">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" lang="es" data-language="es" aria-pressed="false">ES</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" lang="fr" data-language="fr" aria-pressed="false">FR</button>
         </div>
       </nav>
     </header>
@@ -65,7 +84,7 @@ const categories = categoryCatalog.filter(category =>
       <nav class="work-list">
         {sortedWorks.map(work => (
           <a
-            href={`#${work.id}`}
+            href={selectedWork ? "/" + Astro.params.lang + "/" + work.id + "/" : "#" + work.id}
             data-work={work.id}
             title={work.title} data-title-pt={work.title} data-title-en={work.titleEn || work.title}
           ><span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span>
@@ -99,7 +118,7 @@ const categories = categoryCatalog.filter(category =>
                 )
                 .map(work => (
                   <a
-                    href={`#${work.id}`}
+                    href={selectedWork ? "/" + Astro.params.lang + "/" + work.id + "/" : "#" + work.id}
                     data-work={work.id}
                     title={work.title} data-title-pt={work.title} data-title-en={work.titleEn || work.title}
                   ><span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span>
@@ -112,25 +131,23 @@ const categories = categoryCatalog.filter(category =>
     </aside>
 
     <main>
-      <h1 class="page-heading" data-i18n="works">Trabalhos</h1>
-      {sortedWorks.map(work => (
+      <h1 class="page-heading" data-i18n={selectedWork ? undefined : "works"}>{selectedWork ? (english ? selectedWork.titleEn : selectedWork.title) : "Trabalhos"}</h1>
+      {(selectedWork ? [selectedWork] : sortedWorks).map(work => (
         <article id={work.id} class="work" data-categories={workFilterIds(work.categories).join(" ")}>
           {work.id === "galaxias" && <span id="galaxia" aria-hidden="true"></span>}
           <h2>
-            <span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{work.title}</span>
+            <a data-permalink={work.id} href={"/" + language + "/" + work.id + "/"} style="color:inherit;text-decoration:none"><span data-title-pt={work.title} data-title-en={work.titleEn || work.title}>{english ? work.titleEn : work.title}</span></a>
           </h2>
 
           {work.year && (
             <p class="work-year">
-              <span data-content-language="pt">{work.year}</span>
-              <span data-content-language="en" hidden>{work.yearEn ?? work.year}</span>
+              <Localized pt={String(work.year)} en={work.yearEn ?? work.year} es={String(work.year).replace('presente','actualidad')} fr={String(work.year).replace('presente','aujourd’hui')} />
             </p>
           )}
 
           {work.authors?.length && (
             <p class="work-authors">
-              <span data-content-language="pt">{new Intl.ListFormat("pt-BR").format(work.authors)}</span>
-              <span data-content-language="en" hidden>{new Intl.ListFormat("en-GB").format(work.authors)}</span>
+              {languages.map(lang=><span data-content-language={lang} hidden={lang!==(Astro.params.lang||'pt')}>{new Intl.ListFormat(lang).format(work.authors)}</span>)}
             </p>
           )}
 
@@ -150,15 +167,15 @@ const categories = categoryCatalog.filter(category =>
           )}
           {work.relatedWork && (
             <p class="work-related">
-              <a href={`/works/#${work.relatedWork}`}>
-                <span data-content-language="pt">{work.relatedWork === "tres" ? "Ver a instalação Três" : "Ouvir Três (gravação)"}</span>
-                <span data-content-language="en" hidden>{work.relatedWork === "tres" ? "View the installation Três" : "Listen to Três (recording)"}</span>
+              <a href={selectedWork ? "/" + Astro.params.lang + "/" + work.relatedWork + "/" : "/works/#" + work.relatedWork}>
+                <Localized pt={work.relatedWork === "tres" ? "Ver a instalação Três" : "Ouvir Três (gravação)"} en={work.relatedWork === "tres" ? "View the installation Três" : "Listen to Três (recording)"} />
               </a>
             </p>
           )}
           {!layouts[work.id]?.some(block => block.type === "editorial-montage") && (
             <WorkDocumentation workId={work.id} />
           )}
+        <WorkActions work={work} />
         </article>
       ))}
     </main>
@@ -685,7 +702,10 @@ body {
         button.dataset.categoryMembers?.split(" ").includes(requestedCategory ?? "")
       );
       const category = categoryButton?.dataset.category ?? "";
-      const targetMatches = !target || target.dataset.categories?.split(" ").includes(category);
+      const focusWork = document.documentElement.dataset.workRoute
+        ? document.querySelector<HTMLElement>("article.work")
+        : target;
+      const targetMatches = !focusWork || focusWork.dataset.categories?.split(" ").includes(category);
       applyCategory(targetMatches ? category : "");
 
       if (target) {

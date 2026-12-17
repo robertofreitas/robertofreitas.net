@@ -57,8 +57,8 @@ const { url, title } = Astro.props;
     function updatePlayLabel() {
       const english = document.documentElement.lang === 'en';
       const label = wave.isPlaying()
-        ? (english ? 'Pause' : 'Pausar')
-        : (english ? 'Play' : 'Reproduzir');
+        ? (document.documentElement.lang==="fr"?"Pause":document.documentElement.lang==="es"?"Pausa":english ? 'Pause' : 'Pausar')
+        : (document.documentElement.lang==="fr"?"Lire":document.documentElement.lang==="es"?"Reproducir":english ? 'Play' : 'Reproduzir');
       button.setAttribute('aria-label', label);
     }
 

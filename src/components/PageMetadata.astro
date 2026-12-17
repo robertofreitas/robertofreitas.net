@@ -1,21 +1,51 @@
 ---
+import "../styles/languages.css";
+import {absolute, languages, workPath} from '../lib/site';
 interface Props {
+  image?: string;
   title: string;
   titleEn?: string;
+  descriptionEs?: string;
+  descriptionFr?: string;
   description: string;
   descriptionEn: string;
 }
 
-const { title, titleEn = title, description, descriptionEn } = Astro.props;
+const {title:pt, titleEn = pt, description:descPt, descriptionEn, image} = Astro.props;
+const lang = Astro.params.lang || 'pt';
+const en = lang==='en';
+const locales={pt:'pt_BR',en:'en_GB',es:'es_ES',fr:'fr_FR'};
+const {descriptionEs=descPt,descriptionFr=descPt}=Astro.props;
+const titleFr=pt.replace('Contato','Contact').replace('Trabalhos','Œuvres').replace('Sobre o trabalho','À propos du travail');
+const titleEs=pt.replace('Contato','Contacto').replace('Trabalhos','Obras').replace('Sobre o trabalho','Sobre la obra');
+const title = en ? titleEn : pt;
+const description = ({pt:descPt,en:descriptionEn,es:descriptionEs,fr:descriptionFr})[lang];
+const canonical = absolute(Astro.url.pathname.replace(/\/?$/, '/'));
+const work = Astro.params.work;
+const verification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+const beacon = import.meta.env.PUBLIC_CF_WEB_ANALYTICS_TOKEN;
 ---
 
-<title data-title-pt={title} data-title-en={titleEn}>{title}</title>
+<title data-title-pt={pt} data-title-en={titleEn} data-title-es={titleEs} data-title-fr={titleFr}>{title}</title>
 <link rel="icon" type="image/png" sizes="64x64" href="/galaxias-icon.png?v=foto3" />
 <link rel="icon" type="image/png" sizes="32x32" href="/galaxias-32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="/galaxias-16.png" />
-<meta name="description" content={description} data-description-pt={description} data-description-en={descriptionEn} />
+<meta name="description" content={description} data-description-pt={descPt} data-description-en={descriptionEn} data-description-es={descriptionEs} data-description-fr={descriptionFr} />
 <meta property="og:type" content="website" />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:locale:alternate" content="en_GB" />
+<meta property="og:locale" content={locales[lang]} />
+{languages.filter(l=>l!==lang).map(l=><meta property="og:locale:alternate" content={locales[l]} />)}
+
+<link rel="canonical" href={canonical} />
+<meta property="og:url" content={canonical} />
+{work && languages.map(lang => <link rel="alternate" hreflang={lang} href={absolute(workPath(lang,work))} />)}
+{work && <link rel="alternate" hreflang="x-default" href={absolute(workPath('pt',work))} />}
+{image && <>
+  <meta property="og:image" content={absolute(image)} />
+  <meta property="og:image:alt" content={title} />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:image" content={absolute(image)} />
+</>}
+{verification && Astro.url.pathname==='/' && <meta name="google-site-verification" content={verification} />}
+{beacon && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({token:beacon})}></script>}

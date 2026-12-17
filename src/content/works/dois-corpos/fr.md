@@ -1,0 +1,15 @@
+à la mémoire de Raquel Schembri
+
+Deux cubes en bois apparemment identiques se tiennent côte à côte sur une base. Malgré leur similarité, l'un d'eux lévite.
+
+Depuis plusieurs années, je me penche sur la question des corps lévitants. Lors d'une résidence au JA.CA (Centro de Arte e Tecnologia do Jardim Canadá), à Belo Horizonte, j'ai commencé à esquisser des façons d'introduire ce mythologem dans une œuvre. Il était encore très difficile d'imaginer ce que signifiait cet intérêt pour la lévitation, mais c'est là que l'enquête a commencé.
+
+Quelques mois plus tard, je suis retourné au sujet lors d'une résidence à RedBull Station, à São Paulo. Mon studio avait une fenêtre donnant sur l'Edifício Joelma, connu pour la tragédie du feu. À cette résidence, la lévitation m'intéressait comme un moyen de sortir de la condition de chute, comme un espoir de rédemption face à une situation tragique. Je m'imaginais se jeter dans le vide pour échapper au feu comme un acte d'espoir plutôt que de désespoir. C'est une vision romantique de la tragédie, mais c'était une façon de gérer l'immanence de ces 191 morts.
+
+Deux ans se passèrent avant Raquel, que j'ai rencontré à JA.CA, et je suis allé dans un temple hindou en Indonésie, avec notre bébé encore dans l'utérus. Nous étions avec des centaines de personnes locales qui participaient à un rituel pour célébrer la nouvelle année. Il m'est arrivé quelque chose de nouveau. Je ne pouvais m'empêcher de remarquer un homme qui se détachait dans la foule: il semblait être comme nous autres, mais il était plus lumineux, plus léger, comme s'il lévitait. J'ai découvert plus tard qu'il était considéré comme un homme saint.
+
+Trois mois plus tard, notre fille est née, et Raquel est décédé. Au milieu de la confusion que ma vie était devenue, je ne pouvais m'empêcher de penser à ce qui était différent de cet homme qui lévitait presque dans le temple en Indonésie. Je ne peux pas m'empêcher de penser à Mère Teresa lévitant dans ses extases, et à Shāntideva, qui a quitté le monastère bouddhiste en lévitant juste après avoir donné le célèbre discours « La Voie de la Bodhisattva ». Je pensais aussi à l'Assomption de Marie, aux extases de saint Joseph de Cupertino et à tous les autres hommes qui étaient comme nous mais qui, à leur façon, flottaient.
+
+Deux corps est une tentative de comprendre la légèreté des choses et des gens. Tout autour de nous peut être ordinaire ou flotter. Cela dépend de la façon dont nous regardons le monde et, je soupçonne, un regard qui fait que les choses lévite finissent par faire la personne qui semble léviter aussi.
+
+La sculpture est la première œuvre que j'ai faite depuis que c'est arrivé, depuis la mort de mon amour et la naissance de ma fille. Il n'y a que trois mois que ça s'est passé. Revenir au travail pendant que le bébé dort m'aide à rester calme et à mettre ma vie et mes sentiments en ordre. Quand je pense à Raquel, je me souviens de sa lumière, sa présence vive et brillante. Pour moi Raquel était un corps comme les autres, mais elle était plus légère, et je suis sûr qu'elle flotte maintenant.

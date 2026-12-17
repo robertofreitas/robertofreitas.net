@@ -1,19 +1,19 @@
 ---
-const { id, Portuguese, English, previewBlocks, interview } = Astro.props;
+import Localized from '../components/Localized.astro';
+const { id, Portuguese, editions, English, previewBlocks, interview } = Astro.props;
 ---
 
 <div class="editorial-text" data-preview-blocks={previewBlocks}>
   <div id={id} class="editorial-body">
-    <div data-content-language="pt" lang="pt-BR"><Portuguese /></div>
-    <div data-content-language="en" lang="en" hidden><English /></div>
+    <div data-content-language="pt" lang="pt-BR" hidden={!!Astro.params.lang && Astro.params.lang !== "pt"}><Portuguese /></div>
+    {editions.map(({lang,Content})=><div data-content-language={lang} lang={lang} hidden={Astro.params.lang!==lang}><Content /></div>)}
+    <div data-content-language="en" lang="en" hidden={Astro.params.lang !== "en"}><English /></div>
   </div>
   <button type="button" class="editorial-more" aria-controls={id} aria-expanded="false" hidden>
-    <span data-content-language="pt">{interview ? "+ Ler entrevista completa" : "+ Ler texto completo"}</span>
-    <span data-content-language="en" hidden>{interview ? "+ Read full interview" : "+ Read full text"}</span>
+    <Localized pt={interview ? "+ Ler entrevista completa" : "+ Ler texto completo"} en={interview ? "+ Read full interview" : "+ Read full text"} es={interview ? "+ Leer la entrevista completa" : "+ Leer el texto completo"} fr={interview ? "+ Lire l’entretien intégral" : "+ Lire le texte intégral"} />
   </button>
   <button type="button" class="editorial-less" aria-controls={id} hidden>
-    <span data-content-language="pt">− Recolher texto</span>
-    <span data-content-language="en" hidden>− Collapse text</span>
+    <Localized pt="− Recolher texto" en="− Collapse text" />
   </button>
 </div>
 

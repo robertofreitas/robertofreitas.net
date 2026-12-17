@@ -5,12 +5,20 @@ import { Content as EnglishBio, rawContent as englishBioText } from "../content/
 import { Content as PortugueseCV } from "../content/cv/pt.md";
 import { Content as EnglishCV } from "../content/cv/en.md";
 
+import {professionalEmail} from '../lib/contact.js';
+import {Content as BioES} from '../content/cv/bio-es.md';
+import {Content as BioFR} from '../content/cv/bio-fr.md';
+import {Content as CvES} from '../content/cv/es.md';
+import {Content as CvFR} from '../content/cv/fr.md';
 const hasPortugueseBio = Boolean(portugueseBioText().trim());
 const hasEnglishBio = Boolean(englishBioText().trim());
 ---
 
 <InfoLayout title="CV" current="cv">
   <div class="cv-download">
+    <a href={'mailto:'+professionalEmail}>{professionalEmail}</a>
+    <a href="/cv/roberto-freitas-cv-es.pdf" download data-content-language="es" hidden>Descargar CV (PDF)</a>
+    <a href="/cv/roberto-freitas-cv-fr.pdf" download data-content-language="fr" hidden>Télécharger le CV (PDF)</a>
     <a href="/cv/roberto-freitas-cv-pt.pdf" download data-content-language="pt">Baixar CV (PDF)</a>
     <a href="/cv/roberto-freitas-cv-en.pdf" download data-content-language="en" hidden>Download CV (PDF)</a>
   </div>
@@ -18,6 +26,8 @@ const hasEnglishBio = Boolean(englishBioText().trim());
   <div class="cv-intro">
     {hasPortugueseBio && <div class="cv-bio" data-content-language="pt" lang="pt-BR"><PortugueseBio /></div>}
     {hasEnglishBio && <div class="cv-bio" data-content-language="en" lang="en" hidden><EnglishBio /></div>}
+    <div class="cv-bio" data-content-language="es" lang="es" hidden><BioES /></div>
+    <div class="cv-bio" data-content-language="fr" lang="fr" hidden><BioFR /></div>
     <div class="portrait-frame">
       <img
         class="portrait"
@@ -25,7 +35,7 @@ const hasEnglishBio = Boolean(englishBioText().trim());
         width="960"
         height="720"
         alt="Retrato de Roberto Freitas"
-        data-alt-pt="Retrato de Roberto Freitas"
+        data-alt-es="Retrato de Roberto Freitas" data-alt-fr="Portrait de Roberto Freitas" data-alt-pt="Retrato de Roberto Freitas"
         data-alt-en="Portrait of Roberto Freitas"
         decoding="async"
       />
@@ -33,10 +43,13 @@ const hasEnglishBio = Boolean(englishBioText().trim());
   </div>
   <div class="cv-text" data-content-language="pt" lang="pt-BR"><PortugueseCV /></div>
   <div class="cv-text" data-content-language="en" lang="en" hidden><EnglishCV /></div>
+  <div class="cv-text" data-content-language="es" lang="es" hidden><CvES /></div>
+  <div class="cv-text" data-content-language="fr" lang="fr" hidden><CvFR /></div>
 </InfoLayout>
 
 <style>
   .cv-download {
+    display:flex;flex-wrap:wrap;gap:8px 24px;
     margin-bottom: 20px;
   }
 
@@ -128,6 +141,7 @@ const hasEnglishBio = Boolean(englishBioText().trim());
     :global(body > footer),
     :global(.return-button),
     .cv-download {
+    display:flex;flex-wrap:wrap;gap:8px 24px;
       display: none !important;
     }
 

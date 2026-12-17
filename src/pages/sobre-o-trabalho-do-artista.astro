@@ -8,10 +8,14 @@ import { coverFigure, parseEssay } from "../lib/about-work";
 import { rawContent as portugueseText } from "../content/about-work/pt.md";
 import { rawContent as englishText } from "../content/about-work/en.md";
 
+import { rawContent as spanishText } from '../content/about-work/es.md';
+import { rawContent as frenchText } from '../content/about-work/fr.md';
 const markdown = await createSatteriMarkdownProcessor({ syntaxHighlight: false });
 const languages = [
   { lang: "pt", locale: "pt-BR", source: portugueseText() },
   { lang: "en", locale: "en-GB", source: englishText() },
+  {lang:'es',locale:'es',source:spanishText()},
+  {lang:'fr',locale:'fr',source:frenchText()},
 ] as const;
 
 const essays = await Promise.all(languages.map(async language => {
@@ -34,7 +38,7 @@ const essays = await Promise.all(languages.map(async language => {
 >
   <EssayWorkMenu />
   {essays.map(essay => (
-    <article class="essay" data-content-language={essay.lang} lang={essay.locale} hidden={essay.lang === "en"}>
+    <article class="essay" data-content-language={essay.lang} lang={essay.locale} hidden={essay.lang !== "pt"}>
       <div class="essay-cover">
         <h1>{essay.title}</h1>
         <EssayFigure lang={essay.lang} group={coverFigure} />

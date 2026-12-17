@@ -6,7 +6,7 @@ interface Props {
 }
 
 const { lang } = Astro.props;
-const label = lang === "pt"
+const label = lang === 'es' ? 'Descargar ensayo, biografía y CV en PDF' : lang === 'fr' ? 'Télécharger l’essai, la biographie et le CV en PDF' : lang === 'pt'
   ? "Baixar ensaio, mini bio e CV em PDF"
   : "Download essay, short biography and CV as a PDF";
 ---
@@ -21,7 +21,7 @@ const label = lang === "pt"
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
     <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
   </svg>
-  <span>{lang === "pt" ? "Baixar PDF" : "Download PDF"}</span>
+  <span>{({pt:'Baixar PDF',en:'Download PDF',es:'Descargar PDF',fr:'Télécharger le PDF'})[lang]}</span>
 </a>
 
 <style>

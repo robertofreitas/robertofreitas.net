@@ -1,4 +1,5 @@
 ---
+import Localized from '../components/Localized.astro';
 import documentation from "../data/work-documentation.json";
 
 const { workId } = Astro.props;
@@ -9,6 +10,7 @@ const english = credits[`../content/works/${workId}/credits-en.md`];
 const Portuguese = portuguese?.rawContent().trim() ? portuguese.Content : undefined;
 const English = english?.rawContent().trim() ? english.Content : Portuguese;
 
+const editions = ['es','fr'].map(lang=>({lang,Content:credits[`../content/works/${workId}/credits-${lang}.md`]?.Content})).filter(item=>item.Content);
 const labels = {
   exhibition: { pt: "Exposição", en: "Exhibition" },
   groupExhibition: { pt: "Exposição coletiva", en: "Group exhibition" },
@@ -46,29 +48,23 @@ const RecordsContainer = collapseRecords ? "details" : "div";
 {(Portuguese || English || records.length > 0) && (
   <section class="work-documentation">
     <h3>
-      <span data-content-language="pt">Histórico e documentação</span>
-      <span data-content-language="en" hidden>Exhibition history and documentation</span>
+      <Localized pt="Histórico e documentação" en="Exhibition history and documentation" />
     </h3>
-    {Portuguese && <div class="work-credits" data-content-language="pt"><Portuguese /></div>}
-    {English && <div class="work-credits" data-content-language="en" hidden><English /></div>}
+    {Portuguese && <div class="work-credits" data-content-language="pt" hidden={!!Astro.params.lang && Astro.params.lang !== "pt"}><Portuguese /></div>}
+    {editions.map(({lang,Content})=><div class="work-credits" data-content-language={lang} lang={lang} hidden={Astro.params.lang!==lang}><Content /></div>)}
+    {English && <div class="work-credits" data-content-language="en" hidden={Astro.params.lang !== "en"}><English /></div>}
 
     {records.length > 0 && (
       <RecordsContainer class="documentation-records">
         {collapseRecords && (
           <summary>
-            <span data-content-language="pt">Registros e créditos</span>
-            <span data-content-language="en" hidden>Records and credits</span>
+            <Localized pt="Registros e créditos" en="Records and credits" />
           </summary>
         )}
         <ul>
           {records.map(record => (
             <li>
-              <span data-content-language="pt">
-                {[record.year, labels[record.kind].pt, record.name, record.institution, record.place].filter(Boolean).join(" · ")}
-              </span>
-              <span data-content-language="en" hidden>
-                {[record.year, labels[record.kind].en, record.nameEn ?? record.name, record.institutionEn ?? record.institution, record.placeEn ?? record.place].filter(Boolean).join(" · ")}
-              </span>
+              <Localized pt={[record.year, labels[record.kind].pt, record.name, record.institution, record.place].filter(Boolean).join(" · ")} en={[record.year, labels[record.kind].en, record.nameEn ?? record.name, record.institutionEn ?? record.institution, record.placeEn ?? record.place].filter(Boolean).join(" · ")} />
             </li>
           ))}
         </ul>

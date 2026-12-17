@@ -1,0 +1,6 @@
+---
+import {languages,translate} from '../lib/site';
+const {pt,en,es,fr}=Astro.props;
+const labels={pt,en,es:es??translate(pt,'es'),fr:fr??translate(pt,'fr')};
+---
+{languages.map(lang=><span data-content-language={lang} hidden={(Astro.params.lang||'pt')!==lang}>{labels[lang]}</span>)}

@@ -1,14 +1,28 @@
 ---
+import Localized from '../components/Localized.astro';
 import captions from "../data/image-captions.json";
 import AudioPlayer from "./AudioPlayer.astro";
 import ExpandableText from "./ExpandableText.astro";
 import EditorialSequence from "./EditorialSequence.astro";
 import EditorialMontage from "./EditorialMontage.astro";
 import WorkDocumentation from "./WorkDocumentation.astro";
+import responsive from '../data/responsive.json';
 import dimensions from "../data/image-dimensions.json";
 
 const { work, blocks } = Astro.props;
 
+
+function smallerImage(file: string, deferred = false) {
+  const key = work.id + '/' + file;
+  const variant = responsive[key];
+  if (!variant) return {};
+  const original = '/works/' + key.split('/').map(encodeURIComponent).join('/');
+  return {
+    [deferred ? 'data-srcset' : 'srcset']: variant[0] + ' 800w, ' + original + ' ' + variant[1] + 'w',
+    sizes: '(max-width: 600px) 85vw, 70vw',
+    decoding: 'async'
+  };
+}
 
 function mosaicColumns(columns) {
   const gap = 3;
@@ -81,6 +95,9 @@ const texts = import.meta.glob(
 );
 const photoArchives = import.meta.glob("../data/*-photos.json", { eager: true, import: "default" });
 
+const editions = (stem = '') => ['es','fr'].map(lang=>({
+  lang, Content: texts[`../content/works/${work.id}/${stem}${lang}.md`]?.Content
+})).filter(item=>item.Content);
 const textModule =
   texts[`../content/works/${work.id}/pt.md`];
 
@@ -118,6 +135,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
         )}
         <img
           src={`/works/${work.id}/${image.file}`}
+          {...smallerImage(image.file)}
           alt={image.alt?.pt || work.title}
           data-alt-pt={image.alt?.pt || work.title}
           data-alt-en={image.alt?.en || work.titleEn || work.title}
@@ -128,12 +146,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
         />
         {captions[`${work.id}/${image.file}`] && (
           <div class="painting-caption">
-            <span data-content-language="pt">
-              {captions[`${work.id}/${image.file}`].pt}
-            </span>
-            <span data-content-language="en" hidden>
-              {captions[`${work.id}/${image.file}`].en}
-            </span>
+            <Localized pt={captions[`${work.id}/${image.file}`].pt} en={captions[`${work.id}/${image.file}`].en} />
           </div>
         )}
       </div>
@@ -153,6 +166,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
       {block.type === "image" && (
         <img
           src={`/works/${work.id}/${block.file}`}
+          {...smallerImage(block.file)}
           alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
           loading="lazy"
         />
@@ -168,6 +182,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
               {files.map(file => (
                 <img
                   src={`/works/${work.id}/${encodeURIComponent(file)}`}
+                  {...smallerImage(file)}
                   alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
                   width={dimensions[`${work.id}/${file}`]?.width}
                   height={dimensions[`${work.id}/${file}`]?.height}
@@ -184,6 +199,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
         <div class="centered-photo" style={block.background ? { background: block.background } : undefined}>
           <img
             src={`/works/${work.id}/${encodeURIComponent(block.file)}`}
+            {...smallerImage(block.file)}
             alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
             width={dimensions[`${work.id}/${block.file}`]?.width}
             height={dimensions[`${work.id}/${block.file}`]?.height}
@@ -198,20 +214,10 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
   <details class="expandable-gallery">
     <summary>
       <span class="gallery-more">
-        <span data-content-language="pt">
-          + Ver outras {block.files.length} pinturas
-        </span>
-        <span data-content-language="en" hidden>
-          + View {block.files.length} more paintings
-        </span>
+        <Localized pt={`+ Ver outras ${block.files.length} pinturas`} en={`+ View ${block.files.length} more paintings`} es={`+ Ver otras ${block.files.length} pinturas`} fr={`+ Voir ${block.files.length} autres peintures`} />
       </span>
       <span class="gallery-less">
-        <span data-content-language="pt">
-          − Recolher galeria
-        </span>
-        <span data-content-language="en" hidden>
-          − Collapse gallery
-        </span>
+        <Localized pt="− Recolher galeria" en="− Collapse gallery" />
       </span>
     </summary>
 
@@ -225,6 +231,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
           data-aria-label-en={`Painting ${index + 1}`}>
           <img
             src={`/works/${work.id}/${encodeURIComponent(file)}`}
+            {...smallerImage(file)}
             alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
             loading="lazy"
             decoding="async"
@@ -245,6 +252,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
       <div class="progressive-image" hidden>
         <img
           data-src={`/works/${work.id}/${encodeURIComponent(file)}`}
+          {...smallerImage(file, true)}
           alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
           width={dimensions[`${work.id}/${file}`]?.width}
           height={dimensions[`${work.id}/${file}`]?.height}
@@ -252,12 +260,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
         />
         {captions[`${work.id}/${file}`] && (
           <div class="painting-caption">
-            <span data-content-language="pt">
-              {captions[`${work.id}/${file}`].pt}
-            </span>
-            <span data-content-language="en" hidden>
-              {captions[`${work.id}/${file}`].en}
-            </span>
+            <Localized pt={captions[`${work.id}/${file}`].pt} en={captions[`${work.id}/${file}`].en} />
           </div>
         )}
     
@@ -266,15 +269,13 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
 
     <div class="progressive-controls">
       <button class="progressive-more" type="button">
-        <span data-content-language="pt">{block.moreLabel?.pt ?? "+ Ver mais pinturas"}</span>
-        <span data-content-language="en" hidden>{block.moreLabel?.en ?? "+ View more paintings"}</span>
+        <Localized pt={block.moreLabel?.pt ?? "+ Ver mais pinturas"} en={block.moreLabel?.en ?? "+ View more paintings"} />
       </button>
 
       <div class="progressive-count">{block.initial ?? 4} / {block.files.length + (block.initial ?? 4)}</div>
 
       <button class="progressive-less" type="button" hidden>
-        <span data-content-language="pt">− Recolher</span>
-        <span data-content-language="en" hidden>− Collapse</span>
+        <Localized pt="− Recolher" en="− Collapse" />
       </button>
     </div>
   </div>
@@ -293,6 +294,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
               data-aria-label-en={`Photo ${index + 1}`}>
               <img
                 src={`/works/${work.id}/${encodeURIComponent(file)}`}
+                {...smallerImage(file)}
                 alt={work.title} data-alt-pt={work.title} data-alt-en={work.titleEn || work.title}
                 loading="lazy"
                 decoding="async"
@@ -303,8 +305,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
       )}
       {block.type === "gallery" && block.previewRows && (
         <button class="work-text-toggle" data-gallery-toggle type="button" aria-expanded="false">
-          <span data-content-language="pt">Ver mais imagens</span>
-          <span data-content-language="en" hidden>View more images</span>
+          <Localized pt="Ver mais imagens" en="View more images" />
         </button>
       )}
 
@@ -323,16 +324,15 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
     <summary>
       <img
         src={`/works/${work.id}/${encodeURIComponent(block.file)}`}
+        {...smallerImage(block.file)}
         alt="Catálogo"
         loading="lazy"
       />
       <span class="catalog-more">
-        <span data-content-language="pt">+ Mais informações</span>
-        <span data-content-language="en" hidden>+ More information</span>
+        <Localized pt="+ Mais informações" en="+ More information" />
       </span>
       <span class="catalog-less">
-        <span data-content-language="pt">− Menos informações</span>
-        <span data-content-language="en" hidden>− Less information</span>
+        <Localized pt="− Menos informações" en="− Less information" />
       </span>
     </summary>
   </details>
@@ -358,6 +358,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
       {block.type === "expandable-text" && (
         <ExpandableText
           id={`${work.id}-${block.textStem}`}
+          editions={editions(block.textStem+"-")}
           Portuguese={texts[`../content/works/${work.id}/${block.textStem}-pt.md`].Content}
           English={texts[`../content/works/${work.id}/${block.textStem}-en.md`].Content}
           previewBlocks={block.previewBlocks}
@@ -369,6 +370,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
         <EditorialMontage
           subtitle={block.subtitle}
           sections={block.sections}
+          editions={editions()}
           Portuguese={TextContent}
           English={EnglishText}
         >
@@ -383,6 +385,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
           batchSize={block.batchSize}
           stages={block.stages.map(stage => ({
             ...stage,
+            editions: editions(stage.textStem+"-"),
             Portuguese: texts[`../content/works/${work.id}/${stage.textStem}-pt.md`].Content,
             English: texts[`../content/works/${work.id}/${stage.textStem}-en.md`].Content
           }))}
@@ -392,11 +395,12 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
       {block.type === "text" && TextContent && (
         <>
           <div class="work-text-preview" id={`${work.id}-text-${rowIndex}`}>
-            <div data-content-language="pt">
+            <div data-content-language="pt" hidden={!!Astro.params.lang && Astro.params.lang !== "pt"}>
               <TextContent />
             </div>
+            {editions().map(({lang,Content})=><div data-content-language={lang} lang={lang} hidden={Astro.params.lang!==lang}><Content /></div>)}
             {EnglishText && (
-              <div data-content-language="en" hidden>
+              <div data-content-language="en" hidden={Astro.params.lang !== "en"}>
                 <EnglishText />
               </div>
             )}
@@ -408,8 +412,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
             aria-expanded="false"
             hidden
           >
-            <span data-content-language="pt">Continuar lendo</span>
-            <span data-content-language="en" hidden>Read more</span>
+            <Localized pt="Continuar lendo" en="Read more" />
           </button>
         </>
       )}
@@ -818,13 +821,15 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
     const items = button.closest(".work-content")?.querySelectorAll<HTMLElement>("[data-gallery-reveal]");
     const labels = {
       pt: ["Ver mais imagens", "Recolher imagens"],
-      en: ["View more images", "Collapse images"]
+      en: ["View more images", "Collapse images"],
+      es: ["Ver más imágenes","Mostrar menos imágenes"],
+      fr: ["Voir plus d’images","Réduire la galerie"]
     };
 
     function setExpanded(expanded: boolean) {
       items?.forEach(item => item.hidden = !expanded);
       button.setAttribute("aria-expanded", String(expanded));
-      for (const language of ["pt", "en"] as const) {
+      for (const language of ["pt", "en","es","fr"] as const) {
         const label = button.querySelector(`[data-content-language="${language}"]`);
         if (label) label.textContent = labels[language][Number(expanded)];
       }
@@ -898,6 +903,7 @@ const EnglishText = englishTextModule?.rawContent().trim() ? englishTextModule.C
           const img = item.querySelector("img");
 
           if (!img.hasAttribute("src")) {
+            if (img.dataset.srcset) img.srcset = img.dataset.srcset;
             img.src = img.dataset.src;
           }
         }

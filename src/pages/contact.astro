@@ -1,4 +1,5 @@
 ---
+import Localized from '../components/Localized.astro';
 import InfoLayout from "../components/InfoLayout.astro";
 ---
 
@@ -6,41 +7,58 @@ import InfoLayout from "../components/InfoLayout.astro";
   <h1 data-i18n="contact">Contato</h1>
   <form method="POST" action="https://formspree.io/f/xvkaepbb">
     <label>
-      <span data-content-language="pt">Nome</span>
-      <span data-content-language="en" hidden>Name</span>
+      <Localized pt="Nome" en="Name" />
       <input type="text" name="name" autocomplete="name" required />
     </label>
 
     <label>
-      <span data-content-language="pt">E-mail</span>
-      <span data-content-language="en" hidden>Email</span>
+      <Localized pt="E-mail" en="Email" />
       <input type="email" name="email" autocomplete="email" required />
     </label>
 
+    <label id="subject-label" hidden>
+      <Localized pt="Assunto" en="Subject" />
+      <input type="text" name="subject" disabled />
+    </label>
     <label>
-      <span data-content-language="pt">Mensagem</span>
-      <span data-content-language="en" hidden>Message</span>
+      <Localized pt="Mensagem" en="Message" />
       <textarea name="message" rows="7" required></textarea>
     </label>
 
     <button type="submit">
-      <span data-content-language="pt">Enviar</span>
-      <span data-content-language="en" hidden>Send</span>
+      <Localized pt="Enviar" en="Send" />
     </button>
     <div role="status" aria-live="polite">
       <div data-result="success" hidden>
-        <span data-content-language="pt">Mensagem enviada.</span>
-        <span data-content-language="en" hidden>Message sent.</span>
+        <Localized pt="Mensagem enviada." en="Message sent." />
       </div>
       <div data-result="error" hidden>
-        <span data-content-language="pt">Não foi possível enviar. Tente novamente.</span>
-        <span data-content-language="en" hidden>Unable to send. Please try again.</span>
+        <Localized pt="Não foi possível enviar. Tente novamente." en="Unable to send. Please try again." />
       </div>
     </div>
   </form>
 </InfoLayout>
 
 <script>
+  import works from '../data/works.json';
+  const params=new URLSearchParams(location.search);
+  const work=works.find(w=>w.id===params.get('work'));
+  const press=params.get('press')==='1';
+  const subject=document.querySelector<HTMLInputElement>('input[name=subject]')!;
+  if (work || press) {
+    document.getElementById('subject-label')!.hidden=false;
+    subject.disabled=false;
+    function preset(){
+      if(subject.value!==subject.defaultValue) return;
+      const en=document.documentElement.lang==='en';
+      const lang=document.documentElement.lang;
+      const topic=lang==='fr'?(press?'Presse':'À propos de l’œuvre'):lang==='es'?(press?'Prensa':'Sobre la obra'):press?(en?'Press enquiry':'Imprensa'):(en?'About the work':'Sobre a obra');
+      subject.defaultValue=topic+(work?' — '+(en?work.titleEn:work.title):'');
+      subject.value=subject.defaultValue;
+    }
+    preset();
+    document.addEventListener('languagechange',preset);
+  }
   const form = document.querySelector("form");
   const submit = form?.querySelector("button");
   const success = form?.querySelector<HTMLElement>('[data-result="success"]');
@@ -88,6 +106,8 @@ import InfoLayout from "../components/InfoLayout.astro";
     gap: 16px;
     max-width: 480px;
   }
+
+  label[hidden] { display:none }
 
   label {
     display: grid;
